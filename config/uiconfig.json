@@ -1,0 +1,36 @@
+{
+  "output_folder": "output/gradio",
+  "no_UI_output_folder": "output/no_UI",
+  "model_weight": "models/bestds.pt",
+
+  "datasets": {
+    "LDI": {
+      "collection": "LDI_0807",
+      "image_folder": "img/LDI_PDF",
+      "workflow_folder": "img/LDI_workflow",
+      "pdf_list": [
+        "INPREX_IP3600SM_Jpn20090216_p",
+        "QD75MH形位置決めユニットユーザーズマニュアル（詳細編）",
+        "電気回路図リスト_INPREX_rev46_EN",
+        "電気回路図リスト_薄板AC_rev70",
+        "Camtek algorithm training_2022",
+        "Eagle SOP 2D-ver9.3",
+        "Shuttle Service Process Flow & AOI Function_20241129 1"
+      ]
+    },
+
+    "PVD": {
+      "collection": "PVD",
+      "image_folder": "img/PVD_PDF",
+      "workflow_folder": "img/LDI_workflow",
+      "pdf_list": [
+        "Nexda PVD 操作手冊",
+        "Nexda Transfer with Degas 操作手冊",
+        "Nexda_PreBake_操作手冊",
+        "Preclean製程說明",
+        "Prelean chamber 操作手冊",
+        "Skytech PVD Preclean製程說明"
+      ]
+    }
+  }
+}

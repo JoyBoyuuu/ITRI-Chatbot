@@ -1,0 +1,1051 @@
+{
+  "Page 1": {
+    "text": "C A M T E K\nA L G O R I T H M  \nT R A I N I N G\nEthan\n1",
+    "image": "### 1. /rdtd_result/page_1/img/dsfig/img_.jpg\n這是一張顯示半導體晶圓的圖片。圖片中可以看到晶圓表面上排列整齊的矩形圖案，這些圖案是集成電路芯片的佈局。晶圓呈現出一種金黃色的色調，這可能是由於光照或是製造過程中的材料特性。每個矩形圖案之間有明顯的分隔線，這些分隔線是用來在後續製造過程中切割晶圓以獲得單個芯片。整個圖案呈現出一種規則的網格狀排列，顯示出半導體製造過程中的精密性和高密度特徵。圖片的左上角有一個白色的區域，這可能是圖片的邊緣或是背景的一部分。\n### 2. /rdtd_result/page_1/img/eeMedian/img_.jpg\n這張圖片是一個簡報封面或標題頁。圖片的背景是淺色，頂部有一個圖形標誌，標誌由兩個相交的深藍色和淺藍色的圓形組成。標誌下方是公司名稱“Camtek”，字體為深藍色，並且有一個標語“See Beyond”，字體較小。中間部分有大字體的文字“CAMTEK ALGORITHM TRAINING”，表示這是一個關於Camtek公司算法訓練的簡報或文件。底部有一個名字“Ethan”，可能是簡報的作者或演講者的名字。整體設計簡潔，重點突出。\n### 3. /rdtd_result/page_1/img/eeMedian/img_2.jpg\n這張圖片是一個展示Camtek公司算法訓練的封面設計。圖片的上方有一個金色背景，可能是微芯片或電路板的圖案。中間部分有Camtek公司的標誌，標誌由一個藍色和灰色的圓形圖案組成，旁邊是“Camtek”字樣，下面有公司的口號“See Beyond”。在標誌下方，有大字體的文字“CAMTEK ALGORITHM TRAINING”，表示這是Camtek公司的算法訓練材料。最下方有一個名字“Ethan”，可能是參與訓練的人員或負責人的名字。整體設計簡潔，主要使用藍色和金色作為主色調。\n### 4. /rdtd_result/page_1/img/eeMedian/img_3.jpg\n這張圖片是一個展示頁面，主要內容是關於Camtek公司的算法訓練。圖片上方有一個帶有幾何圖案的橫幅，背景是金色和黑色的交錯設計。下方是Camtek公司的標誌，標誌由一個藍色的圓形圖案和“Camtek”字樣組成，字樣下方有小字“See Beyond”。在標誌下方，以大寫字母顯示“CAMTEK ALGORITHM TRAINING”，字體顏色為深藍色。再往下是名字“Ethan”，字體較小，顏色同樣是深藍色。整體設計簡潔，主要以藍色和金色為主色調。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_1/img/dsfig/img_.jpg",
+        "title": "半導體晶圓上的集成電路布局",
+        "content": "這是一張顯示半導體晶圓的圖片。圖片中可以看到晶圓表面上排列整齊的矩形圖案，這些圖案是集成電路芯片的佈局。晶圓呈現出一種金黃色的色調，這可能是由於光照或是製造過程中的材料特性。每個矩形圖案之間有明顯的分隔線，這些分隔線是用來在後續製造過程中切割晶圓以獲得單個芯片。整個圖案呈現出一種規則的網格狀排列，顯示出半導體製造過程中的精密性和高密度特徵。圖片的左上角有一個白色的區域，這可能是圖片的邊緣或是背景的一部分。"
+      },
+      {
+        "path": "rdtd_result/page_1/img/eeMedian/img_.jpg",
+        "title": "Camtek算法訓練簡報封面",
+        "content": "這張圖片是一個簡報封面或標題頁。圖片的背景是淺色，頂部有一個圖形標誌，標誌由兩個相交的深藍色和淺藍色的圓形組成。標誌下方是公司名稱“Camtek”，字體為深藍色，並且有一個標語“See Beyond”，字體較小。中間部分有大字體的文字“CAMTEK ALGORITHM TRAINING”，表示這是一個關於Camtek公司算法訓練的簡報或文件。底部有一個名字“Ethan”，可能是簡報的作者或演講者的名字。整體設計簡潔，重點突出。"
+      },
+      {
+        "path": "rdtd_result/page_1/img/eeMedian/img_2.jpg",
+        "title": "Camtek算法訓練封面設計展示",
+        "content": "這張圖片是一個展示Camtek公司算法訓練的封面設計。圖片的上方有一個金色背景，可能是微芯片或電路板的圖案。中間部分有Camtek公司的標誌，標誌由一個藍色和灰色的圓形圖案組成，旁邊是“Camtek”字樣，下面有公司的口號“See Beyond”。在標誌下方，有大字體的文字“CAMTEK ALGORITHM TRAINING”，表示這是Camtek公司的算法訓練材料。最下方有一個名字“Ethan”，可能是參與訓練的人員或負責人的名字。整體設計簡潔，主要使用藍色和金色作為主色調。"
+      },
+      {
+        "path": "rdtd_result/page_1/img/eeMedian/img_3.jpg",
+        "title": "Camtek算法訓練展示頁面设计",
+        "content": "這張圖片是一個展示頁面，主要內容是關於Camtek公司的算法訓練。圖片上方有一個帶有幾何圖案的橫幅，背景是金色和黑色的交錯設計。下方是Camtek公司的標誌，標誌由一個藍色的圓形圖案和“Camtek”字樣組成，字樣下方有小字“See Beyond”。在標誌下方，以大寫字母顯示“CAMTEK ALGORITHM TRAINING”，字體顏色為深藍色。再往下是名字“Ethan”，字體較小，顏色同樣是深藍色。整體設計簡潔，主要以藍色和金色為主色調。"
+      }
+    ]
+  },
+  "Page 3": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 3\nALIGNMENT HIERARCHY",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 3\n對齊層次結構",
+    "image": "### 1. /rdtd_result/page_3/img/eeLarge/img_.jpg\n這張圖片的標題是“ALIGNMENT HIERARCHY”，展示了ME AOI系統使用的不同對齊類型。內容分為三個主要部分：\n\n1. **Physical Alignment**：\n   - 用於裸晶圓的預對準或框架晶圓的註冊，精度為±5σ，±1厘米。\n\n2. **Wafer Alignment (by software)**：\n   - 晶圓級對齊，精度為±10000微米。\n   - 網格對齊，精度為±½框架/晶粒間距。\n\n3. **Alignments while scanning**：\n   - 晶粒對齊，具有亞像素精度。\n\n圖片的右上角有Camtek公司的標誌，左下角有版權信息：“Copyright of Camtek Ltd © 2017. All rights reserved”。\n### 2. /rdtd_result/page_3/img/eeMedian/img_.jpg\n這張圖片展示了ME AOI系統使用的不同對齊類型。主要分為三類：\n\n1. **Physical Alignment**：\n   - 用於裸晶圓的預對齊或有框晶圓的註冊，精度為±5度，±1厘米。\n\n2. **Wafer Alignment (by software)**：\n   - 晶圓級對齊，精度為±10000微米。\n   - 網格對齊，精度為±½框架/晶片間距。\n\n3. **Alignments while scanning**：\n   - 晶片對齊，具有子像素精度。\n### 3. /rdtd_result/page_3/img/eeMedian/img_2.jpg\n這張圖片展示了ME AOI系統使用的不同對齊類型。內容分為三個主要部分：\n\n1. **Physical Alignment**：\n   - 涉及裸晶圓的預對齊或框架晶圓的重新對齊。\n\n2. **Wafer Alignment (by software)**：\n   - 晶圓層級對齊，精度為±10000微米。\n   - 網格對齊，精度為±½框架/晶片間距。\n\n3. **Alignments while scanning**：\n   - 晶片對齊，具有子像素精度。\n\n這些對齊方法是用於確保在製造或檢測過程中晶圓和晶片的精確定位。\n### 4. /rdtd_result/page_3/img/eeMedian/img_3.jpg\n這張圖片展示了一個標題「ALIGNMENT HIERARCHY」，使用深藍色粗體字體顯示，背景是淺灰色。標題下方有一個水平的色條，從左到右依次呈現深藍色、綠色到黃色的漸變。整體設計簡潔，可能用於展示某種層級或結構的概念。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_3/img/eeLarge/img_.jpg",
+        "title": "ME AOI系統對齊層次結構解析",
+        "content": "這張圖片的標題是“ALIGNMENT HIERARCHY”，展示了ME AOI系統使用的不同對齊類型。內容分為三個主要部分：\n\n1. **Physical Alignment**：\n   - 用於裸晶圓的預對準或框架晶圓的註冊，精度為±5σ，±1厘米。\n\n2. **Wafer Alignment (by software)**：\n   - 晶圓級對齊，精度為±10000微米。\n   - 網格對齊，精度為±½框架/晶粒間距。\n\n3. **Alignments while scanning**：\n   - 晶粒對齊，具有亞像素精度。\n\n圖片的右上角有Camtek公司的標誌，左下角有版權信息：“Copyright of Camtek Ltd © 2017. All rights reserved”。"
+      },
+      {
+        "path": "rdtd_result/page_3/img/eeMedian/img_.jpg",
+        "title": "ME AOI系統的三種對齊類型分析",
+        "content": "這張圖片展示了ME AOI系統使用的不同對齊類型。主要分為三類：\n\n1. **Physical Alignment**：\n   - 用於裸晶圓的預對齊或有框晶圓的註冊，精度為±5度，±1厘米。\n\n2. **Wafer Alignment (by software)**：\n   - 晶圓級對齊，精度為±10000微米。\n   - 網格對齊，精度為±½框架/晶片間距。\n\n3. **Alignments while scanning**：\n   - 晶片對齊，具有子像素精度。"
+      },
+      {
+        "path": "rdtd_result/page_3/img/eeMedian/img_2.jpg",
+        "title": "ME AOI系統的三種對齊方法解析",
+        "content": "這張圖片展示了ME AOI系統使用的不同對齊類型。內容分為三個主要部分：\n\n1. **Physical Alignment**：\n   - 涉及裸晶圓的預對齊或框架晶圓的重新對齊。\n\n2. **Wafer Alignment (by software)**：\n   - 晶圓層級對齊，精度為±10000微米。\n   - 網格對齊，精度為±½框架/晶片間距。\n\n3. **Alignments while scanning**：\n   - 晶片對齊，具有子像素精度。\n\n這些對齊方法是用於確保在製造或檢測過程中晶圓和晶片的精確定位。"
+      },
+      {
+        "path": "rdtd_result/page_3/img/eeMedian/img_3.jpg",
+        "title": "ALIGNMENT HIERARCHY 設計概念展示",
+        "content": "這張圖片展示了一個標題「ALIGNMENT HIERARCHY」，使用深藍色粗體字體顯示，背景是淺灰色。標題下方有一個水平的色條，從左到右依次呈現深藍色、綠色到黃色的漸變。整體設計簡潔，可能用於展示某種層級或結構的概念。"
+      }
+    ]
+  },
+  "Page 4": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 4\nALIGNMENT TYPE AND HIERARCHY",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \n\n4  \nALIGNMENT TYPE AND HIERARCHY\n\n對齊類型與層次結構",
+    "image": "### 1. /rdtd_result/page_4/img/eeLarge/img_.jpg\n這張圖片展示了一個流程圖，描述了ME AOI（自動光學檢測）系統中硬件和軟件對齊的過程。流程圖分為兩個主要部分：Where & How和Types。\n\n1. **Where & How**：\n   - **Pre Aligner**：這是流程的第一步，涉及預對齊。\n   - **Frame Registration**：接下來是框架註冊。\n   - **Pre scan**：在進行物理檢查之前的預掃描。\n\n2. **Types**：\n   - **Physical**：這是流程的第一個步驟，涉及物理對齊。\n   - **Wafer**：接下來是晶圓的對齊。\n   - **Die**：然後是芯片的對齊。\n   - **Frame**：最後是框架的對齊。\n\n在流程圖中有兩個黃色的註解框：\n- 第一個註解框指出：“Minimize placement error of framed and unframed wafers”，表示要最小化有框和無框晶圓的放置誤差。\n- 第二個註解框指出：“Improve tolerance according to die placement error (reconstructed)”，表示要根據芯片放置誤差（重建）來改善容差。\n\n底部的文字說明：“ME AOI systems use hardware and software alignment”，表示ME AOI系統使用硬件和軟件對齊技術。\n\n圖片的左下角有版權標記：“Copyright of Camtek”，表明圖片的版權屬於Camtek公司。\n### 2. /rdtd_result/page_4/img/eeLarge/img_2.jpg\n這張圖片展示了Camtek公司的「ALIGNMENT TYPE AND HIERARCHY」(對齊類型和層次結構)。圖片中有一個流程圖，描述了不同的對齊類型和方法。\n\n- 在「Where & How」(位置和方法)部分，有兩個步驟：\n  - Pre Aligner (預對齊器)\n  - Pre scan (預掃描)\n  - Frame Registration (框架註冊)\n\n- 在「Types」(類型)部分，流程圖展示了四個主要的對齊類型：\n  - Physical (物理)\n  - Wafer (晶圓)\n  - Die (芯片)\n  - Frame (框架)\n\n- 圖片中有兩個黃色的註解框：\n  - 第一個註解框與「Physical」對齊類型相關，內容為「Minimize placement error of framed and unframed wafers」(最小化有框和無框晶圓的放置誤差)。\n  - 第二個註解框與「Die」對齊類型相關，內容為「Improve tolerance according to die placement error (reconstructed)」(根據芯片放置誤差（重建）提高容差)。\n\n- 底部的文字說明「ME AOI systems use hardware and software alignment」(ME AOI系統使用硬件和軟件對齊)。\n\n右上角有Camtek公司的標誌，左下角有「Copyright of Camtek」(Camtek版權)的字樣。\n### 3. /rdtd_result/page_4/img/eeMedian/img_.jpg\n這張圖片展示了一個流程圖，描述了ME AOI（自動光學檢測）系統如何使用硬體和軟體進行對齊。流程圖分為兩個主要部分：Where & How和Types。\n\n1. **Where & How**：\n   - **Pre Aligner**：這是流程的第一步，涉及預對齊。\n   - **Frame Registration**：接下來是框架註冊。\n   - **Pre Scan**：最後是預掃描。\n\n2. **Types**：\n   - **Physical**：這是流程中的第一個類型。\n   - **Wafer**：接下來是晶圓。\n   - **Die**：然後是芯片。\n   - **Frame**：最後是框架。\n\n在流程圖中，有兩個黃色的註解框：\n- 第一個註解框指出：“Minimize placement error of framed and unframed wafers”，意思是最小化有框和無框晶圓的放置誤差。\n- 第二個註解框指出：“Improve tolerance according to die placement error (reconstructed)”，意思是根據芯片放置誤差（重建）來提高容差。\n\n底部的文字說明：“ME AOI systems use hardware and software alignment”，表示ME AOI系統使用硬體和軟體進行對齊。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_4/img/eeLarge/img_.jpg",
+        "title": "ME AOI系統硬件與軟件對齊流程图",
+        "content": "這張圖片展示了一個流程圖，描述了ME AOI（自動光學檢測）系統中硬件和軟件對齊的過程。流程圖分為兩個主要部分：Where & How和Types。\n\n1. **Where & How**：\n   - **Pre Aligner**：這是流程的第一步，涉及預對齊。\n   - **Frame Registration**：接下來是框架註冊。\n   - **Pre scan**：在進行物理檢查之前的預掃描。\n\n2. **Types**：\n   - **Physical**：這是流程的第一個步驟，涉及物理對齊。\n   - **Wafer**：接下來是晶圓的對齊。\n   - **Die**：然後是芯片的對齊。\n   - **Frame**：最後是框架的對齊。\n\n在流程圖中有兩個黃色的註解框：\n- 第一個註解框指出：“Minimize placement error of framed and unframed wafers”，表示要最小化有框和無框晶圓的放置誤差。\n- 第二個註解框指出：“Improve tolerance according to die placement error (reconstructed)”，表示要根據芯片放置誤差（重建）來改善容差。\n\n底部的文字說明：“ME AOI systems use hardware and software alignment”，表示ME AOI系統使用硬件和軟件對齊技術。\n\n圖片的左下角有版權標記：“Copyright of Camtek”，表明圖片的版權屬於Camtek公司。"
+      },
+      {
+        "path": "rdtd_result/page_4/img/eeLarge/img_2.jpg",
+        "title": "Camtek對齊類型與層次結構流程圖",
+        "content": "這張圖片展示了Camtek公司的「ALIGNMENT TYPE AND HIERARCHY」(對齊類型和層次結構)。圖片中有一個流程圖，描述了不同的對齊類型和方法。\n\n- 在「Where & How」(位置和方法)部分，有兩個步驟：\n  - Pre Aligner (預對齊器)\n  - Pre scan (預掃描)\n  - Frame Registration (框架註冊)\n\n- 在「Types」(類型)部分，流程圖展示了四個主要的對齊類型：\n  - Physical (物理)\n  - Wafer (晶圓)\n  - Die (芯片)\n  - Frame (框架)\n\n- 圖片中有兩個黃色的註解框：\n  - 第一個註解框與「Physical」對齊類型相關，內容為「Minimize placement error of framed and unframed wafers」(最小化有框和無框晶圓的放置誤差)。\n  - 第二個註解框與「Die」對齊類型相關，內容為「Improve tolerance according to die placement error (reconstructed)」(根據芯片放置誤差（重建）提高容差)。\n\n- 底部的文字說明「ME AOI systems use hardware and software alignment」(ME AOI系統使用硬件和軟件對齊)。\n\n右上角有Camtek公司的標誌，左下角有「Copyright of Camtek」(Camtek版權)的字樣。"
+      },
+      {
+        "path": "rdtd_result/page_4/img/eeMedian/img_.jpg",
+        "title": "ME AOI系統流程圖：對齊與類型分析",
+        "content": "這張圖片展示了一個流程圖，描述了ME AOI（自動光學檢測）系統如何使用硬體和軟體進行對齊。流程圖分為兩個主要部分：Where & How和Types。\n\n1. **Where & How**：\n   - **Pre Aligner**：這是流程的第一步，涉及預對齊。\n   - **Frame Registration**：接下來是框架註冊。\n   - **Pre Scan**：最後是預掃描。\n\n2. **Types**：\n   - **Physical**：這是流程中的第一個類型。\n   - **Wafer**：接下來是晶圓。\n   - **Die**：然後是芯片。\n   - **Frame**：最後是框架。\n\n在流程圖中，有兩個黃色的註解框：\n- 第一個註解框指出：“Minimize placement error of framed and unframed wafers”，意思是最小化有框和無框晶圓的放置誤差。\n- 第二個註解框指出：“Improve tolerance according to die placement error (reconstructed)”，意思是根據芯片放置誤差（重建）來提高容差。\n\n底部的文字說明：“ME AOI systems use hardware and software alignment”，表示ME AOI系統使用硬體和軟體進行對齊。"
+      }
+    ]
+  },
+  "Page 5": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 5\nPHYSICAL ALIGNMENT",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n5  \nPHYSICAL ALIGNMENT",
+    "image": "### 1. /rdtd_result/page_5/img/dsfig/img_.jpg\n這張圖片展示了兩種不同的圓形物體的特徵，這些物體可能是晶圓或類似的圓形結構。左側的圓形物體在右邊緣有一個平坦的部分，這部分被標記為“flat”。右側的圓形物體在底部有一個凹口，這部分被標記為“notch”。每個圓形內部都有規則排列的方形圖案，這些方形圖案可能代表晶片上的單元或區域。兩個圓形的外部都有箭頭指示的坐標軸，顯示了水平和垂直方向。這些特徵可能用於識別或定位圓形物體在製造或處理過程中的方向。\n### 2. /rdtd_result/page_5/img/dsfig/img_2.jpg\n這是一張示意圖，圖中主要顯示了一個圓形的物體，該圓形內部被劃分為許多小的正方形格子。圓形的右側有一個平坦的邊緣，這部分被標註為“flat”，並用紅色橢圓形圈出來。圓形的背景是兩條相互垂直的黑色箭頭線，分別指向上方和右方，這可能代表坐標軸。整體圖像可能用於展示某種圓形物體的結構或特性，特別是其平坦的一邊。\n### 3. /rdtd_result/page_5/img/dsfig/img_3.jpg\n這張圖片展示了一個圓形的晶圓（wafer），其表面上排列著許多小方格，這些方格代表晶圓上的芯片或單元。晶圓的底部有一個凹口（notch），用紅色圓圈標示出來。這個凹口通常用來指示晶圓的方向或定位。圖片的左側和底部有箭頭，分別指向上方和右方，這可能代表坐標軸或方向指示。整體上，這張圖片似乎是在展示晶圓的結構和方向標識。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_5/img/dsfig/img_.jpg",
+        "title": "晶圓識別特徵：平坦與凹口比較",
+        "content": "這張圖片展示了兩種不同的圓形物體的特徵，這些物體可能是晶圓或類似的圓形結構。左側的圓形物體在右邊緣有一個平坦的部分，這部分被標記為“flat”。右側的圓形物體在底部有一個凹口，這部分被標記為“notch”。每個圓形內部都有規則排列的方形圖案，這些方形圖案可能代表晶片上的單元或區域。兩個圓形的外部都有箭頭指示的坐標軸，顯示了水平和垂直方向。這些特徵可能用於識別或定位圓形物體在製造或處理過程中的方向。"
+      },
+      {
+        "path": "rdtd_result/page_5/img/dsfig/img_2.jpg",
+        "title": "圓形物體結構示意圖",
+        "content": "這是一張示意圖，圖中主要顯示了一個圓形的物體，該圓形內部被劃分為許多小的正方形格子。圓形的右側有一個平坦的邊緣，這部分被標註為“flat”，並用紅色橢圓形圈出來。圓形的背景是兩條相互垂直的黑色箭頭線，分別指向上方和右方，這可能代表坐標軸。整體圖像可能用於展示某種圓形物體的結構或特性，特別是其平坦的一邊。"
+      },
+      {
+        "path": "rdtd_result/page_5/img/dsfig/img_3.jpg",
+        "title": "晶圓結構與方向標識展示",
+        "content": "這張圖片展示了一個圓形的晶圓（wafer），其表面上排列著許多小方格，這些方格代表晶圓上的芯片或單元。晶圓的底部有一個凹口（notch），用紅色圓圈標示出來。這個凹口通常用來指示晶圓的方向或定位。圖片的左側和底部有箭頭，分別指向上方和右方，這可能代表坐標軸或方向指示。整體上，這張圖片似乎是在展示晶圓的結構和方向標識。"
+      }
+    ]
+  },
+  "Page 6": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 6\nWAFER ALIGNMENT - GRID",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n6  \n晶圓對準 - 網格",
+    "image": "### 1. /rdtd_result/page_6/img/eeLarge/img_.jpg\n這是一張關於晶圓對齊的圖片，標題為「WAFER ALIGNMENT - GRID」。圖片的左側有一段文字說明，描述了在工作設置期間，使用者需要定義一個晶片的邊緣。根據這些尺寸，ME AOI（自動光學檢測）系統會進行對齊並學習周圍環境。具體步驟包括：\n\n1. 設置參考圖像（Setup reference Image）\n2. 系統檢查晶片圖案（System checks die patterns）\n3. 全自動（All auto）\n\n右側是一個示意圖，顯示了一個圓形的晶圓，上面有許多小方格，代表晶片的排列。圖中有一個放大的方格，突出顯示了一個特定的晶片，並用綠色框標示出來。圖片的右上角有Camtek公司的標誌，底部有版權聲明，標示為「Copyright of Camtek Ltd © 2017. All rights reserved」。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_6/img/eeLarge/img_.jpg",
+        "title": "晶圓對齊與自動光學檢測流程",
+        "content": "這是一張關於晶圓對齊的圖片，標題為「WAFER ALIGNMENT - GRID」。圖片的左側有一段文字說明，描述了在工作設置期間，使用者需要定義一個晶片的邊緣。根據這些尺寸，ME AOI（自動光學檢測）系統會進行對齊並學習周圍環境。具體步驟包括：\n\n1. 設置參考圖像（Setup reference Image）\n2. 系統檢查晶片圖案（System checks die patterns）\n3. 全自動（All auto）\n\n右側是一個示意圖，顯示了一個圓形的晶圓，上面有許多小方格，代表晶片的排列。圖中有一個放大的方格，突出顯示了一個特定的晶片，並用綠色框標示出來。圖片的右上角有Camtek公司的標誌，底部有版權聲明，標示為「Copyright of Camtek Ltd © 2017. All rights reserved」。"
+      }
+    ]
+  },
+  "Page 7": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 7\nWAFER ALIGNMENT – FIRST DIE INTEGRITY",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \n7  \n晶圓對準 – 第一顆晶粒完整性",
+    "image": "### 1. /rdtd_result/page_7/img/dsfig/img_.jpg\n這張圖片顯示了一個圓形的晶圓圖，通常用於半導體製造過程中的晶圓檢測或分析。圖中有一個大圓形，內部填充著綠色的小方格，代表晶圓上的各個芯片或單元。每個小方格可能代表一個獨立的芯片或電路。\n\n在圓形的兩側，有兩個黑色的方塊，並且有藍色的箭頭指向這些方塊，這可能表示這些區域有特別需要注意的地方，例如缺陷或異常。\n\n圖片的底部有一些控制按鈕，通常用於導航或調整視圖，可能包括放大、縮小或移動視圖的功能。這些按鈕的具體功能不明，但通常在這類圖像分析工具中用於操作視圖。整個背景是灰色的，突出顯示了綠色和黑色的區域。\n### 2. /rdtd_result/page_7/img/dsfig/img_2.jpg\n這張圖片顯示了一個用於半導體製造或檢測設備的軟體界面。界面上方有一排圖標，分別標示為 \"Job Select\"、\"Setup\"、\"Scan\"、\"Verify\"、\"SPC\" 和 \"Exit\"。這些圖標可能用於選擇工作、設置參數、掃描、驗證、統計過程控制（SPC）和退出程序。\n\n在界面中間部分，有一個標題為 \"Wafer Geometry\" 的區域，包含以下選項和數據輸入框：\n\n- \"Scan Diameter\"：選擇了12英寸。\n- \"Die Index X (mm)\"：顯示的數值是20.3123。\n- \"Die Index Y (mm)\"：顯示的數值是21.3333。\n- 兩個按鈕：\"Add Unique Area\" 和 \"Del Unique Area\"，這些按鈕可能用於添加或刪除特定的區域。\n- 右側有一個紅色按鈕標示為 \"Clear Ref\"。\n\n在界面下方，有一個選項 \"Train Wafer Center\" 和一個標示為 \"EBR (mm)\" 的輸入框，當前值為0，旁邊有一個 \"Apply\" 按鈕。\n\n整個界面似乎是用於設置和調整晶圓掃描或檢測的參數。\n### 3. /rdtd_result/page_7/img/dsfig/img_3.jpg\n這是一個軟體界面的截圖，顯示了一個與晶圓掃描相關的設置面板。界面上方有幾個按鈕，包括“Job Select”、“Setup”、“Scan”、“Verify”、“SPC”和“Exit”，這些按鈕可能用於不同的操作或設置。\n\n在界面中間部分，有一個標題為“Wafer Geometry”的區域，包含以下設置選項：\n- “Scan Diameter”選項，設置為“12\"”。\n- “Die Index X (mm)”和“Die Index Y (mm)”，分別顯示為“20.3123”和“21.0935”。\n\n在這些設置下方，有兩個按鈕：“Add Unique Area”和“Del Unique Area”，這些按鈕可能用於添加或刪除某些特定的區域。\n\n右側有一個紅色按鈕標記為“Clear Ref”，可能用於清除某些參考設置。\n\n在界面底部，有一個“Train Wafer Center”選項和“EBR (mm)”設置，後者的值為“0”，旁邊有一個“Apply”按鈕。\n\n圖片底部有一個標題“Add \\ Delete Unique pattern”，這可能是對界面中某些功能的描述。\n### 4. /rdtd_result/page_7/img/eeLarge/img_.jpg\n這張圖片的主題是「晶圓對準——第一顆晶粒完整性」。圖片的內容分為文字說明和圖示兩部分。\n\n文字說明部分：\n- 使用預定義的晶圓級獨特結構進行全球晶圓定位。\n- 僅在晶粒映射後添加圖案。\n- 在小晶粒的情況下，用於克服行或列的不準確性（第一顆晶粒）。\n- 帶有偏移晶粒的框架晶圓。\n- 如果晶圓級別沒有獨特結構（測試晶粒、角落等），使用凹槽/平面進行第一顆晶粒完整性。\n- 在拉伸晶圓中情況不同，需要將WLUP（Wafer Level Unique Pattern）靠近添加。\n\n圖示部分：\n- 左下角是一個顯示晶圓的圖像，標示出需要選擇2到3個獨特圖案以確保第一顆晶粒的完整性。\n- 右側是一個軟體界面的截圖，顯示了「添加/刪除獨特圖案」的選項，並指出在晶圓對準之前，ME AOI（自動光學檢測）系統會檢查並修正處理不準確性。\n\n圖片的版權屬於Camtek Ltd，2017年。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_7/img/dsfig/img_.jpg",
+        "title": "半導體晶圓檢測圖示分析",
+        "content": "這張圖片顯示了一個圓形的晶圓圖，通常用於半導體製造過程中的晶圓檢測或分析。圖中有一個大圓形，內部填充著綠色的小方格，代表晶圓上的各個芯片或單元。每個小方格可能代表一個獨立的芯片或電路。\n\n在圓形的兩側，有兩個黑色的方塊，並且有藍色的箭頭指向這些方塊，這可能表示這些區域有特別需要注意的地方，例如缺陷或異常。\n\n圖片的底部有一些控制按鈕，通常用於導航或調整視圖，可能包括放大、縮小或移動視圖的功能。這些按鈕的具體功能不明，但通常在這類圖像分析工具中用於操作視圖。整個背景是灰色的，突出顯示了綠色和黑色的區域。"
+      },
+      {
+        "path": "rdtd_result/page_7/img/dsfig/img_2.jpg",
+        "title": "半導體製造軟體界面功能概覽",
+        "content": "這張圖片顯示了一個用於半導體製造或檢測設備的軟體界面。界面上方有一排圖標，分別標示為 \"Job Select\"、\"Setup\"、\"Scan\"、\"Verify\"、\"SPC\" 和 \"Exit\"。這些圖標可能用於選擇工作、設置參數、掃描、驗證、統計過程控制（SPC）和退出程序。\n\n在界面中間部分，有一個標題為 \"Wafer Geometry\" 的區域，包含以下選項和數據輸入框：\n\n- \"Scan Diameter\"：選擇了12英寸。\n- \"Die Index X (mm)\"：顯示的數值是20.3123。\n- \"Die Index Y (mm)\"：顯示的數值是21.3333。\n- 兩個按鈕：\"Add Unique Area\" 和 \"Del Unique Area\"，這些按鈕可能用於添加或刪除特定的區域。\n- 右側有一個紅色按鈕標示為 \"Clear Ref\"。\n\n在界面下方，有一個選項 \"Train Wafer Center\" 和一個標示為 \"EBR (mm)\" 的輸入框，當前值為0，旁邊有一個 \"Apply\" 按鈕。\n\n整個界面似乎是用於設置和調整晶圓掃描或檢測的參數。"
+      },
+      {
+        "path": "rdtd_result/page_7/img/dsfig/img_3.jpg",
+        "title": "晶圓掃描設置面板功能概覽",
+        "content": "這是一個軟體界面的截圖，顯示了一個與晶圓掃描相關的設置面板。界面上方有幾個按鈕，包括“Job Select”、“Setup”、“Scan”、“Verify”、“SPC”和“Exit”，這些按鈕可能用於不同的操作或設置。\n\n在界面中間部分，有一個標題為“Wafer Geometry”的區域，包含以下設置選項：\n- “Scan Diameter”選項，設置為“12\"”。\n- “Die Index X (mm)”和“Die Index Y (mm)”，分別顯示為“20.3123”和“21.0935”。\n\n在這些設置下方，有兩個按鈕：“Add Unique Area”和“Del Unique Area”，這些按鈕可能用於添加或刪除某些特定的區域。\n\n右側有一個紅色按鈕標記為“Clear Ref”，可能用於清除某些參考設置。\n\n在界面底部，有一個“Train Wafer Center”選項和“EBR (mm)”設置，後者的值為“0”，旁邊有一個“Apply”按鈕。\n\n圖片底部有一個標題“Add \\ Delete Unique pattern”，這可能是對界面中某些功能的描述。"
+      },
+      {
+        "path": "rdtd_result/page_7/img/eeLarge/img_.jpg",
+        "title": "晶圓對準與第一顆晶粒完整性技術解析",
+        "content": "這張圖片的主題是「晶圓對準——第一顆晶粒完整性」。圖片的內容分為文字說明和圖示兩部分。\n\n文字說明部分：\n- 使用預定義的晶圓級獨特結構進行全球晶圓定位。\n- 僅在晶粒映射後添加圖案。\n- 在小晶粒的情況下，用於克服行或列的不準確性（第一顆晶粒）。\n- 帶有偏移晶粒的框架晶圓。\n- 如果晶圓級別沒有獨特結構（測試晶粒、角落等），使用凹槽/平面進行第一顆晶粒完整性。\n- 在拉伸晶圓中情況不同，需要將WLUP（Wafer Level Unique Pattern）靠近添加。\n\n圖示部分：\n- 左下角是一個顯示晶圓的圖像，標示出需要選擇2到3個獨特圖案以確保第一顆晶粒的完整性。\n- 右側是一個軟體界面的截圖，顯示了「添加/刪除獨特圖案」的選項，並指出在晶圓對準之前，ME AOI（自動光學檢測）系統會檢查並修正處理不準確性。\n\n圖片的版權屬於Camtek Ltd，2017年。"
+      }
+    ]
+  },
+  "Page 9": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 9\nALIGNMENT - MODEL",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \n9  \nALIGNMENT - MODEL",
+    "image": "### 1. /rdtd_result/page_9/img/dsfig/img_.jpg\n這張圖片展示了一個方形的網格圖案，背景顏色為深灰色。網格由白色線條組成，形成九個小方格。網格的四個角落有弧形的灰色邊框，邊框內部有白色的三角形。左上角的弧形邊框被紅色方框標記出來，突出顯示。整體設計看起來像是一個裝飾性的圖案，可能用於地毯或瓷磚設計。\n### 2. /rdtd_result/page_9/img/dsfig/img_2.jpg\n這是一張顯示一個圓角矩形的圖片。圖片的背景是灰白色，具有一些模糊的紋理。圓角矩形的邊緣由兩條線組成，內側是黑色線條，外側是紅色線條。這些線條形成了一個圓滑的90度轉角，位於圖片的右上角。整體看起來像是一個設計圖或是某種圖形界面的元素。沒有其他文字或標識出現在圖片中。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_9/img/dsfig/img_.jpg",
+        "title": "深灰背景白色網格裝飾設計",
+        "content": "這張圖片展示了一個方形的網格圖案，背景顏色為深灰色。網格由白色線條組成，形成九個小方格。網格的四個角落有弧形的灰色邊框，邊框內部有白色的三角形。左上角的弧形邊框被紅色方框標記出來，突出顯示。整體設計看起來像是一個裝飾性的圖案，可能用於地毯或瓷磚設計。"
+      },
+      {
+        "path": "rdtd_result/page_9/img/dsfig/img_2.jpg",
+        "title": "灰白背景上的圓角矩形設計图",
+        "content": "這是一張顯示一個圓角矩形的圖片。圖片的背景是灰白色，具有一些模糊的紋理。圓角矩形的邊緣由兩條線組成，內側是黑色線條，外側是紅色線條。這些線條形成了一個圓滑的90度轉角，位於圖片的右上角。整體看起來像是一個設計圖或是某種圖形界面的元素。沒有其他文字或標識出現在圖片中。"
+      }
+    ]
+  },
+  "Page 10": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 10\nDIE ALIGNMENT – DIE UNIQUE MODEL",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n10  \nDIE ALIGNMENT – DIE UNIQUE MODEL",
+    "image": "### 1. /rdtd_result/page_10/img/dsfig/img_.jpg\n這張圖片展示了兩個不同的設計圖案，分別位於左側和右側。\n\n左側的圖案是一個方形結構，內部有網格狀的線條。方形的四個角落被紅色框框標示出來，框內有白色的三角形。這些三角形可能代表某種設計特徵或功能。\n\n右側的圖案也是一個方形，但內部沒有網格線。方形的四個角落被黃色框框標示出來，框內有藍色的扇形。這些扇形可能代表另一種設計特徵或功能。\n\n兩個圖案的角落都被箭頭指向，可能是在強調這些角落的設計差異或特定功能。整體上，這張圖片似乎是在比較或展示兩種不同的設計方案。\n### 2. /rdtd_result/page_10/img/eeLarge/img_.jpg\n這張圖片來自Camtek，標題為「DIE ALIGNMENT – DIE UNIQUE MODEL」，主要展示了半導體芯片（die）的對齊模型。圖片中有兩個圖示：\n\n1. 左側圖示：顯示了一個芯片的俯視圖，芯片上有網格狀的線條，並在左上角和右下角用紅色框標記了兩個角落。這些角落似乎是用來識別芯片的獨特特徵。\n\n2. 右側圖示：顯示了一個簡化的芯片模型，四個角落用藍色和黃色標記，並有箭頭指向這些角落，強調這些角落在模型中的重要性。\n\n圖片下方的文字說明：「Not repeatable feature on the active die area. Recommended to use 4 corners for models」，意思是建議在模型中使用芯片的四個角落作為不重複的特徵來進行對齊。\n\n圖片的右下角有Camtek的版權標示，顯示這是2017年的版權所有。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_10/img/dsfig/img_.jpg",
+        "title": "比較兩種方形設計圖案",
+        "content": "這張圖片展示了兩個不同的設計圖案，分別位於左側和右側。\n\n左側的圖案是一個方形結構，內部有網格狀的線條。方形的四個角落被紅色框框標示出來，框內有白色的三角形。這些三角形可能代表某種設計特徵或功能。\n\n右側的圖案也是一個方形，但內部沒有網格線。方形的四個角落被黃色框框標示出來，框內有藍色的扇形。這些扇形可能代表另一種設計特徵或功能。\n\n兩個圖案的角落都被箭頭指向，可能是在強調這些角落的設計差異或特定功能。整體上，這張圖片似乎是在比較或展示兩種不同的設計方案。"
+      },
+      {
+        "path": "rdtd_result/page_10/img/eeLarge/img_.jpg",
+        "title": "半導體芯片對齊模型展示",
+        "content": "這張圖片來自Camtek，標題為「DIE ALIGNMENT – DIE UNIQUE MODEL」，主要展示了半導體芯片（die）的對齊模型。圖片中有兩個圖示：\n\n1. 左側圖示：顯示了一個芯片的俯視圖，芯片上有網格狀的線條，並在左上角和右下角用紅色框標記了兩個角落。這些角落似乎是用來識別芯片的獨特特徵。\n\n2. 右側圖示：顯示了一個簡化的芯片模型，四個角落用藍色和黃色標記，並有箭頭指向這些角落，強調這些角落在模型中的重要性。\n\n圖片下方的文字說明：「Not repeatable feature on the active die area. Recommended to use 4 corners for models」，意思是建議在模型中使用芯片的四個角落作為不重複的特徵來進行對齊。\n\n圖片的右下角有Camtek的版權標示，顯示這是2017年的版權所有。"
+      }
+    ]
+  },
+  "Page 11": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 11\nMANUAL ALIGNMENT",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 11\n手動對齊",
+    "image": "### 1. /rdtd_result/page_11/img/eeLarge/img_.jpg\n這張圖片來自Camtek公司，標題為“MANUAL ALIGNMENT”，描述了手動對準的過程。左側的文字說明了如何使用滑鼠右鍵來定義對準晶粒（Alignment Die）的位置。當選擇手動對準按鈕時，系統會要求用戶移動到對準晶粒的位置，然後嘗試對晶圓進行對準。\n\n圖片右側顯示了一個圓形的晶圓圖案，其中包含多個方形的晶粒。這些晶粒中有一個被標記為“Alignment Die”，用紅色箭頭指向，並用藍色突出顯示。左側還有一個工具欄，其中一個按鈕被紅色圓圈標記，可能是用於選擇手動對準功能的按鈕。\n\n整體來看，這張圖片是用於指導用戶如何在Camtek的系統中進行手動對準操作。\n### 2. /rdtd_result/page_11/img/eeLarge/img_2.jpg\n這張圖片展示了手動對準（Manual Alignment）的過程，並提供了相關指導。左側有文字說明，右側有圖示。\n\n文字說明部分：\n- 使用滑鼠右鍵點擊，使用者可以定義對準晶片（Alignment Die）的位置。\n- 當選擇手動對準按鈕時，系統要求使用者移動到對準晶片的位置，然後嘗試對齊晶圓。\n\n圖示部分：\n- 圖片右側顯示了一個圓形的晶圓，上面排列著許多小方格，代表晶片。\n- 其中一個方格被標記為“Alignment Die”，並用紅色箭頭指向。\n- 左側有一列工具圖標，其中一個圖標被紅色圓圈標記，可能是用於選擇手動對準功能的按鈕。\n\n圖片的右下角有Camtek公司的標誌，並註明版權歸Camtek Ltd所有，年份為2017。\n### 3. /rdtd_result/page_11/img/eeMedian/img_.jpg\n這張圖片展示了一個關於半導體晶圓對準的操作界面和說明。左側是操作說明文字，右側是圖形界面。\n\n左側文字說明：\n- 使用者可以通過鼠標右鍵點擊來定義對準晶粒（Alignment Die）的位置。\n- 當選擇手動對準按鈕時，系統會要求使用者移動到對準晶粒的位置，然後嘗試對晶圓進行對準。\n\n右側圖形界面：\n- 圖中顯示了一個圓形的晶圓，上面有多個方形的晶粒。\n- 其中一個晶粒被標記為“Alignment Die”，用紅色箭頭指向，並用藍色高亮顯示。\n- 左側有一個工具欄，底部有一個被紅色圓圈標記的圖標，這可能是用於選擇或設置對準晶粒的工具。\n\n整體來看，這張圖片是用於指導使用者如何在半導體製造過程中進行晶圓對準的操作說明。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_11/img/eeLarge/img_.jpg",
+        "title": "Camtek系統手動對準操作指南",
+        "content": "這張圖片來自Camtek公司，標題為“MANUAL ALIGNMENT”，描述了手動對準的過程。左側的文字說明了如何使用滑鼠右鍵來定義對準晶粒（Alignment Die）的位置。當選擇手動對準按鈕時，系統會要求用戶移動到對準晶粒的位置，然後嘗試對晶圓進行對準。\n\n圖片右側顯示了一個圓形的晶圓圖案，其中包含多個方形的晶粒。這些晶粒中有一個被標記為“Alignment Die”，用紅色箭頭指向，並用藍色突出顯示。左側還有一個工具欄，其中一個按鈕被紅色圓圈標記，可能是用於選擇手動對準功能的按鈕。\n\n整體來看，這張圖片是用於指導用戶如何在Camtek的系統中進行手動對準操作。"
+      },
+      {
+        "path": "rdtd_result/page_11/img/eeLarge/img_2.jpg",
+        "title": "手動對準晶圓過程圖解",
+        "content": "這張圖片展示了手動對準（Manual Alignment）的過程，並提供了相關指導。左側有文字說明，右側有圖示。\n\n文字說明部分：\n- 使用滑鼠右鍵點擊，使用者可以定義對準晶片（Alignment Die）的位置。\n- 當選擇手動對準按鈕時，系統要求使用者移動到對準晶片的位置，然後嘗試對齊晶圓。\n\n圖示部分：\n- 圖片右側顯示了一個圓形的晶圓，上面排列著許多小方格，代表晶片。\n- 其中一個方格被標記為“Alignment Die”，並用紅色箭頭指向。\n- 左側有一列工具圖標，其中一個圖標被紅色圓圈標記，可能是用於選擇手動對準功能的按鈕。\n\n圖片的右下角有Camtek公司的標誌，並註明版權歸Camtek Ltd所有，年份為2017。"
+      },
+      {
+        "path": "rdtd_result/page_11/img/eeMedian/img_.jpg",
+        "title": "半導體晶圓對準操作界面指南",
+        "content": "這張圖片展示了一個關於半導體晶圓對準的操作界面和說明。左側是操作說明文字，右側是圖形界面。\n\n左側文字說明：\n- 使用者可以通過鼠標右鍵點擊來定義對準晶粒（Alignment Die）的位置。\n- 當選擇手動對準按鈕時，系統會要求使用者移動到對準晶粒的位置，然後嘗試對晶圓進行對準。\n\n右側圖形界面：\n- 圖中顯示了一個圓形的晶圓，上面有多個方形的晶粒。\n- 其中一個晶粒被標記為“Alignment Die”，用紅色箭頭指向，並用藍色高亮顯示。\n- 左側有一個工具欄，底部有一個被紅色圓圈標記的圖標，這可能是用於選擇或設置對準晶粒的工具。\n\n整體來看，這張圖片是用於指導使用者如何在半導體製造過程中進行晶圓對準的操作說明。"
+      }
+    ]
+  },
+  "Page 12": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 12\nALIGNMENT METHOD",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n12  \n對齊方法",
+    "image": "### 1. /rdtd_result/page_12/img/eeMedian/img_.jpg\n這張圖片是一個橫幅，背景是淺色的。左側有大寫字母的文字「ALIGNMENT METHOD」，字體顏色是深藍色。文字下方有一個水平的色條，色條由左至右呈現漸變色，從深藍色過渡到綠色，再到黃色。右側有一個圓形的標誌，標誌內部有漸變色的設計，主要顏色是綠色和藍色。標誌旁邊有「Camtek」字樣，字體顏色是綠色。這可能是Camtek公司的某種對齊方法的介紹或標題。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_12/img/eeMedian/img_.jpg",
+        "title": "Camtek公司對齊方法橫幅設計",
+        "content": "這張圖片是一個橫幅，背景是淺色的。左側有大寫字母的文字「ALIGNMENT METHOD」，字體顏色是深藍色。文字下方有一個水平的色條，色條由左至右呈現漸變色，從深藍色過渡到綠色，再到黃色。右側有一個圓形的標誌，標誌內部有漸變色的設計，主要顏色是綠色和藍色。標誌旁邊有「Camtek」字樣，字體顏色是綠色。這可能是Camtek公司的某種對齊方法的介紹或標題。"
+      }
+    ]
+  },
+  "Page 13": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 13\nADVANCE SETUP PARAMETER - WAFER",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 13\n進階設定參數 - 晶圓",
+    "image": "### 1. /rdtd_result/page_13/img/dstable/img_.jpg\n這張圖片展示了一個名為「Alignment Setup」的設定介面，主要涉及半導體晶圓的對準和映射分數的設定。左側是文字說明，右側是設定介面。\n\n左側文字說明：\n1. **Die Mapping Score**：這是映射模型的最低可接受分數。\n2. **Wafer Alignment**：\n   - **Min Score**：晶圓層級對準成功的最低可接受分數，建議值為85。\n   - **Min Target Score**：在使用基於邊緣的晶圓對準時，晶圓層級對準成功的最低可接受目標分數，建議值為85。\n   - **Select Pattern**：重新選擇晶圓層級對準的獨特模式。\n3. **Wafer Level UP**：\n   - **Min Score**：晶圓層級獨特模式對準成功的最低可接受分數（默認情況下禁用）。\n   - **Limit Search Area**：限制模型的搜索範圍，以確保所有部分都在框架內找到。\n\n右側設定介面：\n- 包含「Die Mapping Score」的輸入框，預設值為50。\n- 「Wafer Alignment」部分有「Min Score」和「Min Target Score」的輸入框，預設值均為85，並有一個「Select Pattern」按鈕。\n- 「Wafer Level UP」部分有「Min Score」的輸入框，預設值為75，並有一個「Limit Search Area」的選項框。\n- 底部有「Revert」、「Cancel」、「Apply」和「OK」按鈕，用於操作設定。\n### 2. /rdtd_result/page_13/img/eeMedian/img_.jpg\n這是一張圖片，背景為淺色，中央有一行深藍色的大寫文字，內容為「ADVANCE SETUP PARAMETER - WAFER」。這行文字可能是某個技術文件或設定界面的標題，涉及到「進階設置參數」和「晶圓」的內容。沒有其他圖像或文字信息。\n### 3. /rdtd_result/page_13/img/table/img_.jpg\n這張圖片顯示了一個用於設定半導體製造或檢測過程中參數的界面。界面分為三個主要部分：\n\n1. **Die Mapping Score**:\n   - 這部分有一個標籤 \"Die Mapping Score\" 和一個數字框，數字框中顯示的值是 50。這可能是用來設定或顯示晶片映射的分數。\n\n2. **Wafer Alignment**:\n   - 這部分有兩個標籤 \"Min Score\" 和 \"Min Target Score\"，每個標籤旁邊都有一個數字框，兩個框中顯示的值都是 85。這些可能是用來設定晶圓對準的最低分數和最低目標分數。\n   - 下面有一個按鈕 \"Select Pattern\"，可能是用來選擇對準的圖案或模式。\n\n3. **Wafer Level UP**:\n   - 這部分有一個標籤 \"Min Score\" 和一個數字框，框中顯示的值是 75。這可能是用來設定晶圓提升的最低分數。\n   - 旁邊有一個選項 \"Limit Search Area\"，但沒有顯示任何值或選擇。\n\n整個界面看起來是用於設定和調整半導體製造或檢測過程中的一些參數，以確保晶片和晶圓的精確對準和映射。界面設計簡單，主要以數字框和按鈕組成。\n### 4. /rdtd_result/page_13/img/table/img_2.jpg\n這張圖片顯示了一個用於設定的界面，標題為「Wafer Level UP」。界面中有兩個選項：\n\n1. **Min Score**: 這是一個數字輸入框，目前顯示的數值是75。這可能是用來設定某種最低分數或閾值。\n\n2. **Limit Search Area**: 這是一個選擇框，目前未被選中。這可能是用來限制搜索範圍的選項。\n\n整個界面背景是灰色的，文字和框線是白色和黑色的。這種界面通常出現在工業或技術應用中，用於設定或調整某些參數。\n### 5. /rdtd_result/page_13/img/table/img_3.jpg\n這是一張顯示四個按鈕的圖片，按鈕排列在一行上。從左到右，按鈕上分別標有「Revert」、「Cancel」、「Apply」和「OK」。這些按鈕通常出現在電腦軟體的對話框或設置窗口中，用於執行不同的操作：\n\n1. 「Revert」按鈕通常用於恢復到之前的狀態或設置。\n2. 「Cancel」按鈕用於取消當前操作或關閉窗口而不保存更改。\n3. 「Apply」按鈕用於應用當前的設置或更改，但不關閉窗口。\n4. 「OK」按鈕用於確認並保存更改，然後關閉窗口。\n\n這些按鈕的背景顏色是淺灰色，字體顏色是深色，字體樣式為無襯線字體。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_13/img/dstable/img_.jpg",
+        "title": "半導體晶圓對準設定介面解析",
+        "content": "這張圖片展示了一個名為「Alignment Setup」的設定介面，主要涉及半導體晶圓的對準和映射分數的設定。左側是文字說明，右側是設定介面。\n\n左側文字說明：\n1. **Die Mapping Score**：這是映射模型的最低可接受分數。\n2. **Wafer Alignment**：\n   - **Min Score**：晶圓層級對準成功的最低可接受分數，建議值為85。\n   - **Min Target Score**：在使用基於邊緣的晶圓對準時，晶圓層級對準成功的最低可接受目標分數，建議值為85。\n   - **Select Pattern**：重新選擇晶圓層級對準的獨特模式。\n3. **Wafer Level UP**：\n   - **Min Score**：晶圓層級獨特模式對準成功的最低可接受分數（默認情況下禁用）。\n   - **Limit Search Area**：限制模型的搜索範圍，以確保所有部分都在框架內找到。\n\n右側設定介面：\n- 包含「Die Mapping Score」的輸入框，預設值為50。\n- 「Wafer Alignment」部分有「Min Score」和「Min Target Score」的輸入框，預設值均為85，並有一個「Select Pattern」按鈕。\n- 「Wafer Level UP」部分有「Min Score」的輸入框，預設值為75，並有一個「Limit Search Area」的選項框。\n- 底部有「Revert」、「Cancel」、「Apply」和「OK」按鈕，用於操作設定。"
+      },
+      {
+        "path": "rdtd_result/page_13/img/eeMedian/img_.jpg",
+        "title": "晶圓進階設置參數標題",
+        "content": "這是一張圖片，背景為淺色，中央有一行深藍色的大寫文字，內容為「ADVANCE SETUP PARAMETER - WAFER」。這行文字可能是某個技術文件或設定界面的標題，涉及到「進階設置參數」和「晶圓」的內容。沒有其他圖像或文字信息。"
+      },
+      {
+        "path": "rdtd_result/page_13/img/table/img_.jpg",
+        "title": "半導體製造參數設定界面解析",
+        "content": "這張圖片顯示了一個用於設定半導體製造或檢測過程中參數的界面。界面分為三個主要部分：\n\n1. **Die Mapping Score**:\n   - 這部分有一個標籤 \"Die Mapping Score\" 和一個數字框，數字框中顯示的值是 50。這可能是用來設定或顯示晶片映射的分數。\n\n2. **Wafer Alignment**:\n   - 這部分有兩個標籤 \"Min Score\" 和 \"Min Target Score\"，每個標籤旁邊都有一個數字框，兩個框中顯示的值都是 85。這些可能是用來設定晶圓對準的最低分數和最低目標分數。\n   - 下面有一個按鈕 \"Select Pattern\"，可能是用來選擇對準的圖案或模式。\n\n3. **Wafer Level UP**:\n   - 這部分有一個標籤 \"Min Score\" 和一個數字框，框中顯示的值是 75。這可能是用來設定晶圓提升的最低分數。\n   - 旁邊有一個選項 \"Limit Search Area\"，但沒有顯示任何值或選擇。\n\n整個界面看起來是用於設定和調整半導體製造或檢測過程中的一些參數，以確保晶片和晶圓的精確對準和映射。界面設計簡單，主要以數字框和按鈕組成。"
+      },
+      {
+        "path": "rdtd_result/page_13/img/table/img_2.jpg",
+        "title": "工業界面設定：分數與搜索範圍选项",
+        "content": "這張圖片顯示了一個用於設定的界面，標題為「Wafer Level UP」。界面中有兩個選項：\n\n1. **Min Score**: 這是一個數字輸入框，目前顯示的數值是75。這可能是用來設定某種最低分數或閾值。\n\n2. **Limit Search Area**: 這是一個選擇框，目前未被選中。這可能是用來限制搜索範圍的選項。\n\n整個界面背景是灰色的，文字和框線是白色和黑色的。這種界面通常出現在工業或技術應用中，用於設定或調整某些參數。"
+      },
+      {
+        "path": "rdtd_result/page_13/img/table/img_3.jpg",
+        "title": "電腦軟體對話框常見按鈕功能解析",
+        "content": "這是一張顯示四個按鈕的圖片，按鈕排列在一行上。從左到右，按鈕上分別標有「Revert」、「Cancel」、「Apply」和「OK」。這些按鈕通常出現在電腦軟體的對話框或設置窗口中，用於執行不同的操作：\n\n1. 「Revert」按鈕通常用於恢復到之前的狀態或設置。\n2. 「Cancel」按鈕用於取消當前操作或關閉窗口而不保存更改。\n3. 「Apply」按鈕用於應用當前的設置或更改，但不關閉窗口。\n4. 「OK」按鈕用於確認並保存更改，然後關閉窗口。\n\n這些按鈕的背景顏色是淺灰色，字體顏色是深色，字體樣式為無襯線字體。"
+      }
+    ]
+  },
+  "Page 14": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 14\nADVANCE SETUP PARAMETER – DIE (1)",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n14  \n進階設定參數 – DIE (1)",
+    "image": "### 1. /rdtd_result/page_14/img/dstable/img_.jpg\n這張圖片包含兩個部分：左側是文字說明，右側是名為“Alignment Setup”的設定視窗。\n\n左側文字說明：\n- **Model Size**: 指定用作die alignment模型的最小模型尺寸，所有模型都用於frame alignment。\n- **Search mode**: 用於選擇die alignment的方法，有三種模式：\n  - **As Frame**: 使用來自Frame參數的設置（默認）。\n  - **Edge**: 使用基於邊緣的alignment。\n  - **Area**: 使用基於區域的alignment。\n- **Score**: die alignment模型的最低可接受分數。\n- **Search**: 定義die alignment模型的最大搜索區域。默認情況下，X和Y方向使用相同的值，但如果選中X,Y的複選框，則使用這些文本框中的值。\n\n右側的“Alignment Setup”視窗：\n- **General**部分：\n  - **Model Size**: 設定為128。\n- **Search**部分：\n  - **Search Mode**: 設定為“As Frame”。\n  - **Min Score**: 設定為80。\n  - **Search (um)**: 設定為500，並有X和Y的選項框。\n- **Advanced**部分：\n  - **Min Target Score**: 設定為-1。\n  - **Line Variation**: 設定為Low。\n  - **Line Contrast**: 設定為Medium。\n  - **Contrast Sensitivity**: 設定為Medium。\n  - 還有兩個選項：**Similar Close Models**和**Lock Scale**。\n\n視窗底部有四個按鈕：Revert、Cancel、Apply和OK。\n\n圖片底部有版權信息：“Copyright of Camtek Ltd © 2017. All rights reserved”。\n### 2. /rdtd_result/page_14/img/eeLarge/img_.jpg\n這張圖片展示了一個名為“Alignment Setup”的介面截圖，旁邊有一些文字說明。介面截圖中包含以下選項和設置：\n\n1. **General**:\n   - **Model Size**: 設置為128。\n\n2. **Search**:\n   - **Search Mode**: 設置為“As Frame”。\n   - **Min Score**: 設置為80。\n   - **Search (um)**: \n     - **X**: 未選中，值為500。\n     - **Y**: 未選中，值為500。\n\n3. **Advanced**:\n   - **Min Target Score**: 設置為-1。\n   - **Line Variation**: 設置為“Low”。\n   - **Line Contrast**: 設置為“Medium”。\n   - **Contrast Sensitivity**: 設置為“Medium”。\n   - **Similar Close Models**: 未選中。\n   - **Lock Scale**: 未選中。\n\n底部有四個按鈕：Revert、Cancel、Apply、OK。\n\n旁邊的文字說明了各個選項的功能：\n- **Model Size**: 用於作為die alignment model的最小模型尺寸，所有模型都用於frame alignment。\n- **Search mode**: 用於選擇die alignment的方法。\n  - **As Frame**: 使用來自Frame參數的設置（默認）。\n  - **Edge**: 使用基於邊緣的alignment。\n  - **Area**: 使用基於區域的alignment。\n- **Score**: die alignment模型的最低可接受分數。\n- **Search**: 定義die alignment模型的最大搜索區域。默認情況下，X和Y方向使用相同的值，但如果選中X,Y的復選框，則使用文本框中的值。\n\n圖片底部有版權信息：“Copyright of Camtek Ltd © 2017. All rights reserved”。\n### 3. /rdtd_result/page_14/img/table/img_.jpg\n這張圖片顯示了一個用於設定和調整參數的用戶界面，可能是某種檢測或分析軟件的配置窗口。界面分為三個主要部分：General、Search和Advanced。\n\n1. **General部分**：\n   - **Model Size**：設置為128，這可能指的是模型的大小或分辨率。\n\n2. **Search部分**：\n   - **Search Mode**：選擇框中顯示為\"As Frame\"，這可能是搜索模式的選擇。\n   - **Min Score**：設置為80，這可能是搜索的最低分數或匹配度要求。\n   - **Search (um)**：設置為500，這可能指的是搜索範圍或距離。\n   - **X和Y**：旁邊有選擇框，可能是用於啟用或禁用X和Y方向的搜索，並且旁邊有灰色的500數字框，可能是當選擇框被選中時可以調整的參數。\n\n3. **Advanced部分**：\n   - **Min Target Score**：設置為-1，這可能是目標分數的最低值。\n   - **Line Variation**：設置為\"Low\"，這可能指的是線條變化的程度。\n   - **Line Contrast**：設置為\"Medium\"，這可能指的是線條的對比度。\n   - **Contrast Sensitivity**：設置為\"Medium\"，這可能指的是對比度的敏感度。\n   - **Similar Close Models**：旁邊有選擇框，可能是用於啟用或禁用相似模型的選項。\n   - **Lock Scale**：旁邊有選擇框，可能是用於啟用或禁用比例鎖定的選項。\n\n界面上方有四個選項卡：Wafer、Die、Frame和3D，當前選擇的是\"Die\"選項卡。這些選項卡可能代表不同的配置或分析模式。整體界面設計簡單，主要以文本框和下拉選單為主，用於輸入和選擇不同的參數。\n### 4. /rdtd_result/page_14/img/table/img_2.jpg\n這是一個名為“Alignment Setup”的設定視窗，用於調整對齊參數。視窗中有四個選項卡：Wafer、Die、Frame 和 3D，目前選擇的是“Die”選項卡。\n\n1. **General（一般）**：\n   - **Model Size**：設置為128。\n\n2. **Search（搜索）**：\n   - **Search Mode（搜索模式）**：選擇為“As Frame”。\n   - **Min Score（最低分數）**：設置為80。\n   - **Search (um)（搜索範圍，微米）**：設置為500。\n   - **X 和 Y**：旁邊有選擇框，但目前未選中，且下方的數值框顯示為500，但不可編輯。\n\n3. **Advanced（高級）**：\n   - **Min Target Score（最低目標分數）**：設置為-1。\n   - **Line Variation（線條變化）**：設置為Low。\n   - **Line Contrast（線條對比度）**：設置為Medium。\n   - **Contrast Sensitivity（對比度靈敏度）**：設置為Medium。\n   - **Similar Close Models（相似的近距模型）**：旁邊有選擇框，但未選中。\n   - **Lock Scale（鎖定比例）**：旁邊有選擇框，但未選中。\n\n底部有四個按鈕：Revert（恢復）、Cancel（取消）、Apply（應用）和 OK（確定）。目前，Apply按鈕顯示為灰色，可能不可用。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_14/img/dstable/img_.jpg",
+        "title": "Die Alignment 設定與參數說明",
+        "content": "這張圖片包含兩個部分：左側是文字說明，右側是名為“Alignment Setup”的設定視窗。\n\n左側文字說明：\n- **Model Size**: 指定用作die alignment模型的最小模型尺寸，所有模型都用於frame alignment。\n- **Search mode**: 用於選擇die alignment的方法，有三種模式：\n  - **As Frame**: 使用來自Frame參數的設置（默認）。\n  - **Edge**: 使用基於邊緣的alignment。\n  - **Area**: 使用基於區域的alignment。\n- **Score**: die alignment模型的最低可接受分數。\n- **Search**: 定義die alignment模型的最大搜索區域。默認情況下，X和Y方向使用相同的值，但如果選中X,Y的複選框，則使用這些文本框中的值。\n\n右側的“Alignment Setup”視窗：\n- **General**部分：\n  - **Model Size**: 設定為128。\n- **Search**部分：\n  - **Search Mode**: 設定為“As Frame”。\n  - **Min Score**: 設定為80。\n  - **Search (um)**: 設定為500，並有X和Y的選項框。\n- **Advanced**部分：\n  - **Min Target Score**: 設定為-1。\n  - **Line Variation**: 設定為Low。\n  - **Line Contrast**: 設定為Medium。\n  - **Contrast Sensitivity**: 設定為Medium。\n  - 還有兩個選項：**Similar Close Models**和**Lock Scale**。\n\n視窗底部有四個按鈕：Revert、Cancel、Apply和OK。\n\n圖片底部有版權信息：“Copyright of Camtek Ltd © 2017. All rights reserved”。"
+      },
+      {
+        "path": "rdtd_result/page_14/img/eeLarge/img_.jpg",
+        "title": "Alignment Setup介面截圖與選項說明",
+        "content": "這張圖片展示了一個名為“Alignment Setup”的介面截圖，旁邊有一些文字說明。介面截圖中包含以下選項和設置：\n\n1. **General**:\n   - **Model Size**: 設置為128。\n\n2. **Search**:\n   - **Search Mode**: 設置為“As Frame”。\n   - **Min Score**: 設置為80。\n   - **Search (um)**: \n     - **X**: 未選中，值為500。\n     - **Y**: 未選中，值為500。\n\n3. **Advanced**:\n   - **Min Target Score**: 設置為-1。\n   - **Line Variation**: 設置為“Low”。\n   - **Line Contrast**: 設置為“Medium”。\n   - **Contrast Sensitivity**: 設置為“Medium”。\n   - **Similar Close Models**: 未選中。\n   - **Lock Scale**: 未選中。\n\n底部有四個按鈕：Revert、Cancel、Apply、OK。\n\n旁邊的文字說明了各個選項的功能：\n- **Model Size**: 用於作為die alignment model的最小模型尺寸，所有模型都用於frame alignment。\n- **Search mode**: 用於選擇die alignment的方法。\n  - **As Frame**: 使用來自Frame參數的設置（默認）。\n  - **Edge**: 使用基於邊緣的alignment。\n  - **Area**: 使用基於區域的alignment。\n- **Score**: die alignment模型的最低可接受分數。\n- **Search**: 定義die alignment模型的最大搜索區域。默認情況下，X和Y方向使用相同的值，但如果選中X,Y的復選框，則使用文本框中的值。\n\n圖片底部有版權信息：“Copyright of Camtek Ltd © 2017. All rights reserved”。"
+      },
+      {
+        "path": "rdtd_result/page_14/img/table/img_.jpg",
+        "title": "檢測分析軟件配置界面介紹",
+        "content": "這張圖片顯示了一個用於設定和調整參數的用戶界面，可能是某種檢測或分析軟件的配置窗口。界面分為三個主要部分：General、Search和Advanced。\n\n1. **General部分**：\n   - **Model Size**：設置為128，這可能指的是模型的大小或分辨率。\n\n2. **Search部分**：\n   - **Search Mode**：選擇框中顯示為\"As Frame\"，這可能是搜索模式的選擇。\n   - **Min Score**：設置為80，這可能是搜索的最低分數或匹配度要求。\n   - **Search (um)**：設置為500，這可能指的是搜索範圍或距離。\n   - **X和Y**：旁邊有選擇框，可能是用於啟用或禁用X和Y方向的搜索，並且旁邊有灰色的500數字框，可能是當選擇框被選中時可以調整的參數。\n\n3. **Advanced部分**：\n   - **Min Target Score**：設置為-1，這可能是目標分數的最低值。\n   - **Line Variation**：設置為\"Low\"，這可能指的是線條變化的程度。\n   - **Line Contrast**：設置為\"Medium\"，這可能指的是線條的對比度。\n   - **Contrast Sensitivity**：設置為\"Medium\"，這可能指的是對比度的敏感度。\n   - **Similar Close Models**：旁邊有選擇框，可能是用於啟用或禁用相似模型的選項。\n   - **Lock Scale**：旁邊有選擇框，可能是用於啟用或禁用比例鎖定的選項。\n\n界面上方有四個選項卡：Wafer、Die、Frame和3D，當前選擇的是\"Die\"選項卡。這些選項卡可能代表不同的配置或分析模式。整體界面設計簡單，主要以文本框和下拉選單為主，用於輸入和選擇不同的參數。"
+      },
+      {
+        "path": "rdtd_result/page_14/img/table/img_2.jpg",
+        "title": "Die選項卡對齊參數設置詳解",
+        "content": "這是一個名為“Alignment Setup”的設定視窗，用於調整對齊參數。視窗中有四個選項卡：Wafer、Die、Frame 和 3D，目前選擇的是“Die”選項卡。\n\n1. **General（一般）**：\n   - **Model Size**：設置為128。\n\n2. **Search（搜索）**：\n   - **Search Mode（搜索模式）**：選擇為“As Frame”。\n   - **Min Score（最低分數）**：設置為80。\n   - **Search (um)（搜索範圍，微米）**：設置為500。\n   - **X 和 Y**：旁邊有選擇框，但目前未選中，且下方的數值框顯示為500，但不可編輯。\n\n3. **Advanced（高級）**：\n   - **Min Target Score（最低目標分數）**：設置為-1。\n   - **Line Variation（線條變化）**：設置為Low。\n   - **Line Contrast（線條對比度）**：設置為Medium。\n   - **Contrast Sensitivity（對比度靈敏度）**：設置為Medium。\n   - **Similar Close Models（相似的近距模型）**：旁邊有選擇框，但未選中。\n   - **Lock Scale（鎖定比例）**：旁邊有選擇框，但未選中。\n\n底部有四個按鈕：Revert（恢復）、Cancel（取消）、Apply（應用）和 OK（確定）。目前，Apply按鈕顯示為灰色，可能不可用。"
+      }
+    ]
+  },
+  "Page 15": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 15\nADVANCE SETUP PARAMETER – DIE (2)",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 15\n進階設定參數 – DIE (2)",
+    "image": "### 1. /rdtd_result/page_15/img/eeLarge/img_.jpg\n這張圖片展示了「ADVANCE SETUP PARAMETER – DIE (2)」的設定界面和相關說明，主要涉及在使用基於邊緣的對齊時的參數設置。\n\n左側的文字部分詳細描述了各個參數的功能：\n- **Min Target Score**：設定在使用基於邊緣的晶圓級對齊時，成功所需的最低目標分數（默認情況下禁用）。\n- **Line Variation**：定義檢測模型相對於參考模型的尺寸變化程度（擬合誤差）。\n- **Line Contrast**：定義對比度的水平（細節水平）。\n- **Contrast Sensitivity**：邊緣提取的敏感度水平（細節水平）。\n- **Similar Close Models**：在對齊模型非常接近且形狀相似時使用（將減少TPT）。\n- **Lock Scale**：鎖定模型的比例。\n\n右側的界面是「Alignment Setup」窗口，包含以下選項：\n- **General**：包括模型尺寸（128）。\n- **Search**：包括搜索模式（As Frame）、最低分數（80）、搜索範圍（X和Y方向均為500微米）。\n- **Advanced**：包括最小目標分數、線條變化（設為Low）、線條對比度（設為Medium）、對比度敏感度（設為Medium）、相似的近距模型和鎖定比例。\n\n底部的兩個小窗口展示了「Line Contrast」和「Line Variation」的選項，分別包括不同的設置級別，如Low、Medium、High等。\n### 2. /rdtd_result/page_15/img/table/img_.jpg\n這張圖片顯示了一個名為 \"Alignment Setup\" 的設定窗口，主要用於配置對齊參數。窗口中有四個選項卡：Wafer、Die、Frame 和 3D，目前選中的選項卡是 \"Die\"。\n\n在 \"General\" 部分，有一個 \"Model Size\" 設定，值為 128。\n\n在 \"Search\" 部分，有以下設定：\n- \"Search Mode\" 設定為 \"As Frame\"。\n- \"Min Score\" 設定為 80。\n- \"Search (um)\" 設定為 500。\n- \"X\" 和 \"Y\" 的選項框未被選中，並且它們的值都顯示為 500，但不可編輯。\n\n在 \"Advanced\" 部分，有以下設定：\n- \"Min Target Score\" 設定為 -1。\n- \"Line Variation\" 設定為 \"Low\"。\n- \"Line Contrast\" 設定為 \"Medium\"。\n- \"Contrast Sensitivity\" 設定為 \"Medium\"。\n- \"Similar Close Models\" 和 \"Lock Scale\" 的選項框未被選中。\n\n底部有四個按鈕：\"Revert\"、\"Cancel\"、\"Apply\" 和 \"OK\"。\n### 3. /rdtd_result/page_15/img/table/img_2.jpg\n這張圖片顯示了一個用於設定和調整參數的軟體介面。介面分為三個主要部分：General、Search和Advanced。\n\n1. **General**:\n   - **Model Size**: 設定為128。\n\n2. **Search**:\n   - **Search Mode**: 設定為\"As Frame\"。\n   - **Min Score**: 設定為80。\n   - **Search (um)**: 設定為500。\n   - **X**和**Y**: 旁邊有選擇框，但目前未被選中，並且各自的數值框顯示為500。\n\n3. **Advanced**:\n   - **Min Target Score**: 設定為-1。\n   - **Line Variation**: 設定為\"Low\"。\n   - **Line Contrast**: 設定為\"Medium\"。\n   - **Contrast Sensitivity**: 設定為\"Medium\"。\n   - **Similar Close Models**和**Lock Scale**: 旁邊有選擇框，但目前未被選中。\n\n整個介面似乎是用於調整圖像分析或檢測的參數設置，可能涉及到模型大小、搜索模式、分數閾值、搜索範圍以及圖像對比度和敏感度等方面的設定。\n### 4. /rdtd_result/page_15/img/table/img_3.jpg\n這張圖片顯示了一個用於選擇不同選項的下拉選單界面。界面左側有三個標籤，分別是「Line Variation」、「Line Contrast」和「Similar Close Models」。右側是一個下拉選單，目前選擇的是「Low」。下拉選單中列出了多個選項，包括「Default」、「Low」、「Medium」、「High」、「Very High」、「Huge」和「Unstable」。這些選項可能用於調整某些參數或設置，具體功能不明。背景是淺灰色，文字為黑色。\n### 5. /rdtd_result/page_15/img/table/img_4.jpg\n這張圖片顯示了一個用於調整「Line Contrast」的下拉選單。選單中有多個選項，分別是：\n\n1. Default\n2. Low\n3. Medium\n4. High\n5. Very High\n6. Huge\n\n目前選擇的選項是「Medium」，並且在選單中以藍色背景和白色文字顯示。選單的右側有一個向下的箭頭，表示可以點擊以查看或選擇其他選項。選單的背景是灰色的，文字是黑色的。\n### 6. /rdtd_result/page_15/img/table/img_5.jpg\n這是一個用於調整圖像或圖形設置的高級選項面板。面板中包含以下選項：\n\n1. **Min Target Score**：這是一個數值輸入框，目前設置為-1，可能用於設定某種評分的最低目標值。\n\n2. **Line Variation**：這是一個下拉選單，目前選擇為“Low”，可能用於調整線條的變化程度。\n\n3. **Line Contrast**：這是一個下拉選單，目前選擇為“Medium”，可能用於調整線條的對比度。\n\n4. **Contrast Sensitivity**：這是一個下拉選單，目前選擇為“Medium”，可能用於調整對比度的敏感度。\n\n5. **Similar Close Models**：這是一個選擇框，目前未被選中，可能用於啟用或禁用某種相似模型的功能。\n\n6. **Lock Scale**：這是一個選擇框，目前未被選中，可能用於鎖定比例尺或比例。\n\n這些選項通常用於圖像處理或分析軟件中，以便用戶可以根據需要調整圖像的顯示或分析參數。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_15/img/eeLarge/img_.jpg",
+        "title": "晶圓對齊參數設置指南",
+        "content": "這張圖片展示了「ADVANCE SETUP PARAMETER – DIE (2)」的設定界面和相關說明，主要涉及在使用基於邊緣的對齊時的參數設置。\n\n左側的文字部分詳細描述了各個參數的功能：\n- **Min Target Score**：設定在使用基於邊緣的晶圓級對齊時，成功所需的最低目標分數（默認情況下禁用）。\n- **Line Variation**：定義檢測模型相對於參考模型的尺寸變化程度（擬合誤差）。\n- **Line Contrast**：定義對比度的水平（細節水平）。\n- **Contrast Sensitivity**：邊緣提取的敏感度水平（細節水平）。\n- **Similar Close Models**：在對齊模型非常接近且形狀相似時使用（將減少TPT）。\n- **Lock Scale**：鎖定模型的比例。\n\n右側的界面是「Alignment Setup」窗口，包含以下選項：\n- **General**：包括模型尺寸（128）。\n- **Search**：包括搜索模式（As Frame）、最低分數（80）、搜索範圍（X和Y方向均為500微米）。\n- **Advanced**：包括最小目標分數、線條變化（設為Low）、線條對比度（設為Medium）、對比度敏感度（設為Medium）、相似的近距模型和鎖定比例。\n\n底部的兩個小窗口展示了「Line Contrast」和「Line Variation」的選項，分別包括不同的設置級別，如Low、Medium、High等。"
+      },
+      {
+        "path": "rdtd_result/page_15/img/table/img_.jpg",
+        "title": "對齊設置窗口詳解：Die選項卡配置",
+        "content": "這張圖片顯示了一個名為 \"Alignment Setup\" 的設定窗口，主要用於配置對齊參數。窗口中有四個選項卡：Wafer、Die、Frame 和 3D，目前選中的選項卡是 \"Die\"。\n\n在 \"General\" 部分，有一個 \"Model Size\" 設定，值為 128。\n\n在 \"Search\" 部分，有以下設定：\n- \"Search Mode\" 設定為 \"As Frame\"。\n- \"Min Score\" 設定為 80。\n- \"Search (um)\" 設定為 500。\n- \"X\" 和 \"Y\" 的選項框未被選中，並且它們的值都顯示為 500，但不可編輯。\n\n在 \"Advanced\" 部分，有以下設定：\n- \"Min Target Score\" 設定為 -1。\n- \"Line Variation\" 設定為 \"Low\"。\n- \"Line Contrast\" 設定為 \"Medium\"。\n- \"Contrast Sensitivity\" 設定為 \"Medium\"。\n- \"Similar Close Models\" 和 \"Lock Scale\" 的選項框未被選中。\n\n底部有四個按鈕：\"Revert\"、\"Cancel\"、\"Apply\" 和 \"OK\"。"
+      },
+      {
+        "path": "rdtd_result/page_15/img/table/img_2.jpg",
+        "title": "圖像分析軟體參數設置介面",
+        "content": "這張圖片顯示了一個用於設定和調整參數的軟體介面。介面分為三個主要部分：General、Search和Advanced。\n\n1. **General**:\n   - **Model Size**: 設定為128。\n\n2. **Search**:\n   - **Search Mode**: 設定為\"As Frame\"。\n   - **Min Score**: 設定為80。\n   - **Search (um)**: 設定為500。\n   - **X**和**Y**: 旁邊有選擇框，但目前未被選中，並且各自的數值框顯示為500。\n\n3. **Advanced**:\n   - **Min Target Score**: 設定為-1。\n   - **Line Variation**: 設定為\"Low\"。\n   - **Line Contrast**: 設定為\"Medium\"。\n   - **Contrast Sensitivity**: 設定為\"Medium\"。\n   - **Similar Close Models**和**Lock Scale**: 旁邊有選擇框，但目前未被選中。\n\n整個介面似乎是用於調整圖像分析或檢測的參數設置，可能涉及到模型大小、搜索模式、分數閾值、搜索範圍以及圖像對比度和敏感度等方面的設定。"
+      },
+      {
+        "path": "rdtd_result/page_15/img/table/img_3.jpg",
+        "title": "下拉選單界面選項與標籤介紹",
+        "content": "這張圖片顯示了一個用於選擇不同選項的下拉選單界面。界面左側有三個標籤，分別是「Line Variation」、「Line Contrast」和「Similar Close Models」。右側是一個下拉選單，目前選擇的是「Low」。下拉選單中列出了多個選項，包括「Default」、「Low」、「Medium」、「High」、「Very High」、「Huge」和「Unstable」。這些選項可能用於調整某些參數或設置，具體功能不明。背景是淺灰色，文字為黑色。"
+      },
+      {
+        "path": "rdtd_result/page_15/img/table/img_4.jpg",
+        "title": "調整行對比度的選單選項",
+        "content": "這張圖片顯示了一個用於調整「Line Contrast」的下拉選單。選單中有多個選項，分別是：\n\n1. Default\n2. Low\n3. Medium\n4. High\n5. Very High\n6. Huge\n\n目前選擇的選項是「Medium」，並且在選單中以藍色背景和白色文字顯示。選單的右側有一個向下的箭頭，表示可以點擊以查看或選擇其他選項。選單的背景是灰色的，文字是黑色的。"
+      },
+      {
+        "path": "rdtd_result/page_15/img/table/img_5.jpg",
+        "title": "高級圖像設置選項面板介紹",
+        "content": "這是一個用於調整圖像或圖形設置的高級選項面板。面板中包含以下選項：\n\n1. **Min Target Score**：這是一個數值輸入框，目前設置為-1，可能用於設定某種評分的最低目標值。\n\n2. **Line Variation**：這是一個下拉選單，目前選擇為“Low”，可能用於調整線條的變化程度。\n\n3. **Line Contrast**：這是一個下拉選單，目前選擇為“Medium”，可能用於調整線條的對比度。\n\n4. **Contrast Sensitivity**：這是一個下拉選單，目前選擇為“Medium”，可能用於調整對比度的敏感度。\n\n5. **Similar Close Models**：這是一個選擇框，目前未被選中，可能用於啟用或禁用某種相似模型的功能。\n\n6. **Lock Scale**：這是一個選擇框，目前未被選中，可能用於鎖定比例尺或比例。\n\n這些選項通常用於圖像處理或分析軟件中，以便用戶可以根據需要調整圖像的顯示或分析參數。"
+      }
+    ]
+  },
+  "Page 16": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 16\nADVANCE SETUP PARAMETER – FRAME",
+    "translated_text": "Camtek Ltd© 版權所有 2017。保留所有權利  \nCamtek Ltd© 版權所有 2017。保留所有權利  \nCamtek Ltd© 版權所有 2017。保留所有權利  \n16  \n進階設置參數 – 框架",
+    "image": "### 1. /rdtd_result/page_16/img/dstable/img_.jpg\n這張圖片顯示了一個用於設定掃描參數的介面。介面包含以下選項：\n\n1. **Scan Parameters**: 標題，指示這些選項是用於設定掃描的參數。\n\n2. **Alignment Using Edge**: 這是一個選擇項，旁邊有一個圓形選擇按鈕，目前未被選中。這表示可以選擇使用邊緣來進行對齊。\n\n3. **Alignment Using Area**: 這是一個選擇項，旁邊有一個圓形選擇按鈕，目前被選中。這表示目前選擇的是使用區域來進行對齊。\n\n4. **Frame Alignment - Score**: 這是一個數值輸入框，顯示數值為100。旁邊有上下箭頭按鈕，可能用於調整分數的數值。\n\n整個介面背景是灰色的，文字是黑色的。這些選項可能是用於設定某種影像處理或掃描設備的參數。\n### 2. /rdtd_result/page_16/img/dstable/img_2.jpg\n這是一個名為 \"Alignment Setup\" 的設定視窗，主要用於調整對齊參數。視窗的頂部有四個選項卡，分別是 \"Wafer\"、\"Die\"、\"Frame\" 和 \"3D\"。目前選中的選項卡是 \"Frame\"。\n\n在 \"Frame\" 選項卡下，有一個名為 \"Scan Parameters\" 的區域，包含以下選項：\n\n1. **Alignment Using Edge**：這是一個選擇項，旁邊有一個圓形選擇按鈕，目前未被選中。\n2. **Alignment Using Area**：這也是一個選擇項，旁邊有一個圓形選擇按鈕，目前被選中。\n3. **Frame Alignment - Score**：這是一個數值輸入框，目前顯示的數值是 100，旁邊有上下箭頭按鈕可以調整數值。\n\n在視窗的底部，有四個按鈕，分別是 \"Revert\"、\"Cancel\"、\"Apply\" 和 \"OK\"。這些按鈕通常用於撤銷更改、取消操作、應用更改和確認設定。\n### 3. /rdtd_result/page_16/img/table/img_.jpg\n這張圖片顯示了一個用於電腦應用程式或操作系統的對話框中的四個按鈕。按鈕從左到右分別標示為：\n\n1. **Revert** - 這個按鈕通常用於撤銷或回復到之前的狀態或設置。\n2. **Cancel** - 這個按鈕通常用於取消當前操作或退出對話框而不保存任何更改。\n3. **Apply** - 這個按鈕通常用於應用或保存所做的更改，而不關閉對話框。\n4. **OK** - 這個按鈕通常用於確認並保存更改，同時關閉對話框。\n\n這些按鈕通常出現在設置或配置窗口中，讓使用者可以選擇如何處理他們所做的更改。背景顏色是灰色，按鈕的設計簡單，文字清晰可見。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_16/img/dstable/img_.jpg",
+        "title": "掃描參數設定介面描述",
+        "content": "這張圖片顯示了一個用於設定掃描參數的介面。介面包含以下選項：\n\n1. **Scan Parameters**: 標題，指示這些選項是用於設定掃描的參數。\n\n2. **Alignment Using Edge**: 這是一個選擇項，旁邊有一個圓形選擇按鈕，目前未被選中。這表示可以選擇使用邊緣來進行對齊。\n\n3. **Alignment Using Area**: 這是一個選擇項，旁邊有一個圓形選擇按鈕，目前被選中。這表示目前選擇的是使用區域來進行對齊。\n\n4. **Frame Alignment - Score**: 這是一個數值輸入框，顯示數值為100。旁邊有上下箭頭按鈕，可能用於調整分數的數值。\n\n整個介面背景是灰色的，文字是黑色的。這些選項可能是用於設定某種影像處理或掃描設備的參數。"
+      },
+      {
+        "path": "rdtd_result/page_16/img/dstable/img_2.jpg",
+        "title": "Frame選項卡中的對齊參數設置",
+        "content": "這是一個名為 \"Alignment Setup\" 的設定視窗，主要用於調整對齊參數。視窗的頂部有四個選項卡，分別是 \"Wafer\"、\"Die\"、\"Frame\" 和 \"3D\"。目前選中的選項卡是 \"Frame\"。\n\n在 \"Frame\" 選項卡下，有一個名為 \"Scan Parameters\" 的區域，包含以下選項：\n\n1. **Alignment Using Edge**：這是一個選擇項，旁邊有一個圓形選擇按鈕，目前未被選中。\n2. **Alignment Using Area**：這也是一個選擇項，旁邊有一個圓形選擇按鈕，目前被選中。\n3. **Frame Alignment - Score**：這是一個數值輸入框，目前顯示的數值是 100，旁邊有上下箭頭按鈕可以調整數值。\n\n在視窗的底部，有四個按鈕，分別是 \"Revert\"、\"Cancel\"、\"Apply\" 和 \"OK\"。這些按鈕通常用於撤銷更改、取消操作、應用更改和確認設定。"
+      },
+      {
+        "path": "rdtd_result/page_16/img/table/img_.jpg",
+        "title": "電腦設置對話框按鈕功能解析",
+        "content": "這張圖片顯示了一個用於電腦應用程式或操作系統的對話框中的四個按鈕。按鈕從左到右分別標示為：\n\n1. **Revert** - 這個按鈕通常用於撤銷或回復到之前的狀態或設置。\n2. **Cancel** - 這個按鈕通常用於取消當前操作或退出對話框而不保存任何更改。\n3. **Apply** - 這個按鈕通常用於應用或保存所做的更改，而不關閉對話框。\n4. **OK** - 這個按鈕通常用於確認並保存更改，同時關閉對話框。\n\n這些按鈕通常出現在設置或配置窗口中，讓使用者可以選擇如何處理他們所做的更改。背景顏色是灰色，按鈕的設計簡單，文字清晰可見。"
+      }
+    ]
+  },
+  "Page 18": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 18\nCLEAN REFERENCE",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n18  \nCLEAN REFERENCE",
+    "image": "### 1. /rdtd_result/page_18/img/dsfig/img_.jpg\n這張圖片展示了一個名為「X Dice」的概念。圖片中有多個重疊的矩形結構，每個矩形內部有許多小方格，排列成行和列。這些小方格中有些是白色的，有些是黑色的，並且在每個矩形的左上角有幾個黃色的小方格。這些黃色方格似乎是用來標識或突出某些特定位置。圖片中還有一個紅色的箭頭，指向這些黃色方格，可能是用來強調這些方格的重要性或功能。整個結構看起來像是某種電子或計算機芯片的示意圖，可能涉及到集成電路或半導體技術。背景是白色的，沒有其他文字或圖案。\n### 2. /rdtd_result/page_18/img/eeLarge/img_.jpg\n這張圖片展示了一個關於圖像處理的概念。左上角顯示了一組堆疊的方形圖像，標記為“X Dice”，這些方形圖像中有一些方格被標記為黃色。這些堆疊的圖像似乎代表著多個圖像層的組合。\n\n右側的文字說明了這個過程：“The Clean reference is created from a random number of dice.”（清晰的參考圖像是由隨機數量的骰子創建的。）“Reference – is the resulting combined image.”（參考圖像是最終的合成圖像。）\n\n在圖片的下半部分，有一個水平的灰度條，從左到右標記為“0 Dark”到“255 Bright”，表示從黑暗到明亮的灰度範圍。這條灰度條上有一些標記：Min、Median和Max，分別用藍色和綠色線標出。這些標記之間的區域被認為是“正常範圍”，而超出這些標記的區域則標記為“Out of the normal range”（超出正常範圍），並用紅色的叉號表示。\n\n整體來看，這張圖片似乎在說明如何從多個圖像中生成一個清晰的參考圖像，並且如何確定圖像的灰度值是否在正常範圍內。\n### 3. /rdtd_result/page_18/img/eeMedian/img_.jpg\n這張圖片是一個灰度值範圍的示意圖。圖中有一條水平的黑色線，代表灰度值範圍，從左到右分別標示為0（Dark）到255（Bright），表示從最暗到最亮的灰度值。\n\n在黑色線上，有幾個方塊代表不同的灰度值分佈。這些方塊中有兩個被紅色叉號標記，並且上方有紅色文字標示為「Out of the normal range」，表示這些灰度值超出了正常範圍。\n\n圖中還有三個垂直的標記線，分別標示為「Min」、「Median」和「Max」，代表最小值、中位數和最大值的位置。這些標記線用不同的顏色表示，其中「Median」用藍色標示。\n\n整個圖的背景是白色，並且在黑色線的右端有一個箭頭，標示為「[GL]」，可能代表灰度值（Gray Level）的縮寫。\n### 4. /rdtd_result/page_18/img/eeMedian/img_2.jpg\n這張圖片展示了一個與圖像處理相關的概念。左側顯示了一組堆疊的方形網格，標記為“X Dice”，這些網格可能代表多個影像或數據片段。這些網格的右側有一個大黑色方塊，可能是這些網格的合成結果。\n\n右側有兩段文字說明：\n- “The Clean reference is created from a random number of dice.”（清晰的參考圖像是由隨機數量的骰子創建的。）\n- “Reference – is the resulting combined image.”（參考圖像是最終合成的圖像。）\n\n下方是一個水平的灰度條，從左到右標記為“0 Dark”（0 暗）到“255 Bright”（255 亮），代表灰度級別（GL）。在這條灰度條上，有一些小方塊代表不同的灰度值，並標記了“Min”（最小值）、“Median”（中位數）和“Max”（最大值）。在最小值和最大值的兩側，有紅色的叉號和“Out of the normal range”（超出正常範圍）的標記，表示這些區域的灰度值超出了正常範圍。中位數位置有一個藍色的垂直線標記。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_18/img/dsfig/img_.jpg",
+        "title": "X Dice概念：矩形結構與標識方格",
+        "content": "這張圖片展示了一個名為「X Dice」的概念。圖片中有多個重疊的矩形結構，每個矩形內部有許多小方格，排列成行和列。這些小方格中有些是白色的，有些是黑色的，並且在每個矩形的左上角有幾個黃色的小方格。這些黃色方格似乎是用來標識或突出某些特定位置。圖片中還有一個紅色的箭頭，指向這些黃色方格，可能是用來強調這些方格的重要性或功能。整個結構看起來像是某種電子或計算機芯片的示意圖，可能涉及到集成電路或半導體技術。背景是白色的，沒有其他文字或圖案。"
+      },
+      {
+        "path": "rdtd_result/page_18/img/eeLarge/img_.jpg",
+        "title": "圖像處理：生成清晰參考圖像與灰度分析",
+        "content": "這張圖片展示了一個關於圖像處理的概念。左上角顯示了一組堆疊的方形圖像，標記為“X Dice”，這些方形圖像中有一些方格被標記為黃色。這些堆疊的圖像似乎代表著多個圖像層的組合。\n\n右側的文字說明了這個過程：“The Clean reference is created from a random number of dice.”（清晰的參考圖像是由隨機數量的骰子創建的。）“Reference – is the resulting combined image.”（參考圖像是最終的合成圖像。）\n\n在圖片的下半部分，有一個水平的灰度條，從左到右標記為“0 Dark”到“255 Bright”，表示從黑暗到明亮的灰度範圍。這條灰度條上有一些標記：Min、Median和Max，分別用藍色和綠色線標出。這些標記之間的區域被認為是“正常範圍”，而超出這些標記的區域則標記為“Out of the normal range”（超出正常範圍），並用紅色的叉號表示。\n\n整體來看，這張圖片似乎在說明如何從多個圖像中生成一個清晰的參考圖像，並且如何確定圖像的灰度值是否在正常範圍內。"
+      },
+      {
+        "path": "rdtd_result/page_18/img/eeMedian/img_.jpg",
+        "title": "灰度值範圍示意圖與異常標記",
+        "content": "這張圖片是一個灰度值範圍的示意圖。圖中有一條水平的黑色線，代表灰度值範圍，從左到右分別標示為0（Dark）到255（Bright），表示從最暗到最亮的灰度值。\n\n在黑色線上，有幾個方塊代表不同的灰度值分佈。這些方塊中有兩個被紅色叉號標記，並且上方有紅色文字標示為「Out of the normal range」，表示這些灰度值超出了正常範圍。\n\n圖中還有三個垂直的標記線，分別標示為「Min」、「Median」和「Max」，代表最小值、中位數和最大值的位置。這些標記線用不同的顏色表示，其中「Median」用藍色標示。\n\n整個圖的背景是白色，並且在黑色線的右端有一個箭頭，標示為「[GL]」，可能代表灰度值（Gray Level）的縮寫。"
+      },
+      {
+        "path": "rdtd_result/page_18/img/eeMedian/img_2.jpg",
+        "title": "圖像處理中的灰度範圍分析",
+        "content": "這張圖片展示了一個與圖像處理相關的概念。左側顯示了一組堆疊的方形網格，標記為“X Dice”，這些網格可能代表多個影像或數據片段。這些網格的右側有一個大黑色方塊，可能是這些網格的合成結果。\n\n右側有兩段文字說明：\n- “The Clean reference is created from a random number of dice.”（清晰的參考圖像是由隨機數量的骰子創建的。）\n- “Reference – is the resulting combined image.”（參考圖像是最終合成的圖像。）\n\n下方是一個水平的灰度條，從左到右標記為“0 Dark”（0 暗）到“255 Bright”（255 亮），代表灰度級別（GL）。在這條灰度條上，有一些小方塊代表不同的灰度值，並標記了“Min”（最小值）、“Median”（中位數）和“Max”（最大值）。在最小值和最大值的兩側，有紅色的叉號和“Out of the normal range”（超出正常範圍）的標記，表示這些區域的灰度值超出了正常範圍。中位數位置有一個藍色的垂直線標記。"
+      }
+    ]
+  },
+  "Page 19": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 19\nSURFACE ALGORITHM PARAMETER",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n19  \n表面算法參數",
+    "image": "### 1. /rdtd_result/page_19/img/eeLarge/img_.jpg\n這張圖片展示了關於表面算法參數的說明和一個相關的參數設置表格。\n\n左側的文字部分詳細描述了三個主要參數：\n1. **Bright \\ Dark Width**：這是事件的最小可接受寬度。輸入的值應該是以像素為單位的最小缺陷寬度（直徑）。默認值應為1.2。\n2. **Bright \\ Dark Length**：這是事件的最小可接受長度。輸入的值應該是以微米為單位的最小缺陷長度。默認值應該約為10。\n3. **Bright \\ Dark Contrast Delta**：這是事件的可接受灰度變化。\n\n此外，還提供了一個提示：當使用寬度和長度的組合時，可以將此參數設置為更高的值，以幫助減少誤檢。\n\n右側的表格列出了具體的參數設置：\n- **Min Defect Area - Bright {area}**：8\n- **Min Defect Width - Bright**：1.8\n- **Min Defect Length - Bright**：10\n- **Contrast Delta - Bright**：30\n- **Min Defect Area - Dark {area}**：5\n- **Min Defect Width - Dark**：1.4\n- **Min Defect Length - Dark**：10\n- **Contrast Delta - Dark**：12\n- **Clustering Candidate Area {area}**：0\n- **Clustering Candidate Diameter**：0\n- **Clustering Distance**：0\n- **Isolated Zone**：未選中\n- **Bright Uncertainty**：0\n- **Dark Uncertainty**：0\n- **Elongation**：-1\n- **Rich Events Min Area {area}**：0\n- **Rich Events Cluster - Max Distance**：0\n- **Rich Events Cluster Unite Polarities**：未選中\n- **Classification**：未選中\n\n圖片的右上角有Camtek公司的標誌，底部有版權聲明，顯示版權屬於Camtek Ltd，2017年。\n### 2. /rdtd_result/page_19/img/table/img_.jpg\n這是一個表格，列出了與表面缺陷檢測相關的多個參數及其對應的數值。表格中的內容分為不同的顏色區塊，每個區塊代表不同類型的參數：\n\n1. **黃色區塊**（與亮區缺陷相關）：\n   - Min Defect Area - Bright {area}: 8\n   - Min Defect Width - Bright: 1.8\n   - Min Defect Length - Bright: 10\n   - Contrast Delta - Bright: 30\n\n2. **粉紅色區塊**（與暗區缺陷相關）：\n   - Min Defect Area - Dark {area}: 5\n   - Min Defect Width - Dark: 1.4\n   - Min Defect Length - Dark: 10\n   - Contrast Delta - Dark: 12\n\n3. **綠色區塊**（與聚類相關）：\n   - Clustering Candidate Area {area}: 0\n   - Clustering Candidate Diameter: 0\n   - Clustering Distance: 0\n\n4. **灰色區塊**：\n   - Isolated Zone: [一個未勾選的方框]\n\n5. **橙色區塊**：\n   - Bright Uncertainty: 0\n   - Dark Uncertainty: 0\n   - Elongation: -1\n\n6. **藍色區塊**（與豐富事件相關）：\n   - Rich Events Min Area {area}: 0\n   - Rich Events Cluster - Max Distance: 0\n   - Rich Events Cluster Unite Polarities: [一個未勾選的方框]\n\n7. **分類**：\n   - Classification: [未提供數值或描述]\n\n這些參數可能用於分析和評估材料表面的缺陷特徵，並可能用於質量控制或檢測系統中。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_19/img/eeLarge/img_.jpg",
+        "title": "表面算法參數設置與說明指南",
+        "content": "這張圖片展示了關於表面算法參數的說明和一個相關的參數設置表格。\n\n左側的文字部分詳細描述了三個主要參數：\n1. **Bright \\ Dark Width**：這是事件的最小可接受寬度。輸入的值應該是以像素為單位的最小缺陷寬度（直徑）。默認值應為1.2。\n2. **Bright \\ Dark Length**：這是事件的最小可接受長度。輸入的值應該是以微米為單位的最小缺陷長度。默認值應該約為10。\n3. **Bright \\ Dark Contrast Delta**：這是事件的可接受灰度變化。\n\n此外，還提供了一個提示：當使用寬度和長度的組合時，可以將此參數設置為更高的值，以幫助減少誤檢。\n\n右側的表格列出了具體的參數設置：\n- **Min Defect Area - Bright {area}**：8\n- **Min Defect Width - Bright**：1.8\n- **Min Defect Length - Bright**：10\n- **Contrast Delta - Bright**：30\n- **Min Defect Area - Dark {area}**：5\n- **Min Defect Width - Dark**：1.4\n- **Min Defect Length - Dark**：10\n- **Contrast Delta - Dark**：12\n- **Clustering Candidate Area {area}**：0\n- **Clustering Candidate Diameter**：0\n- **Clustering Distance**：0\n- **Isolated Zone**：未選中\n- **Bright Uncertainty**：0\n- **Dark Uncertainty**：0\n- **Elongation**：-1\n- **Rich Events Min Area {area}**：0\n- **Rich Events Cluster - Max Distance**：0\n- **Rich Events Cluster Unite Polarities**：未選中\n- **Classification**：未選中\n\n圖片的右上角有Camtek公司的標誌，底部有版權聲明，顯示版權屬於Camtek Ltd，2017年。"
+      },
+      {
+        "path": "rdtd_result/page_19/img/table/img_.jpg",
+        "title": "表面缺陷檢測參數分類與數值表",
+        "content": "這是一個表格，列出了與表面缺陷檢測相關的多個參數及其對應的數值。表格中的內容分為不同的顏色區塊，每個區塊代表不同類型的參數：\n\n1. **黃色區塊**（與亮區缺陷相關）：\n   - Min Defect Area - Bright {area}: 8\n   - Min Defect Width - Bright: 1.8\n   - Min Defect Length - Bright: 10\n   - Contrast Delta - Bright: 30\n\n2. **粉紅色區塊**（與暗區缺陷相關）：\n   - Min Defect Area - Dark {area}: 5\n   - Min Defect Width - Dark: 1.4\n   - Min Defect Length - Dark: 10\n   - Contrast Delta - Dark: 12\n\n3. **綠色區塊**（與聚類相關）：\n   - Clustering Candidate Area {area}: 0\n   - Clustering Candidate Diameter: 0\n   - Clustering Distance: 0\n\n4. **灰色區塊**：\n   - Isolated Zone: [一個未勾選的方框]\n\n5. **橙色區塊**：\n   - Bright Uncertainty: 0\n   - Dark Uncertainty: 0\n   - Elongation: -1\n\n6. **藍色區塊**（與豐富事件相關）：\n   - Rich Events Min Area {area}: 0\n   - Rich Events Cluster - Max Distance: 0\n   - Rich Events Cluster Unite Polarities: [一個未勾選的方框]\n\n7. **分類**：\n   - Classification: [未提供數值或描述]\n\n這些參數可能用於分析和評估材料表面的缺陷特徵，並可能用於質量控制或檢測系統中。"
+      }
+    ]
+  },
+  "Page 20": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 20\nDEFECT SHARP PROPERTIES",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 20\n缺陷銳利屬性",
+    "image": "### 1. /rdtd_result/page_20/img/dsfig/img_.jpg\n這張圖片展示了一個不規則形狀的區域及其相關的測量指標。圖片左側有一個標題區域，標題為「AREA」，下面列出了四個測量指標：\n\n1. **Width**（寬度）：用紅色框標示。\n2. **Length**（長度）：用綠色框標示。\n3. **Bbox Width**（包圍盒寬度）：用紅色虛線框標示。\n4. **Bbox Length**（包圍盒長度）：用綠色虛線框標示。\n\n圖片右側顯示了一個不規則的藍色形狀，形狀的中心有一條綠色的曲線，代表形狀的長度。形狀被一個紫色的矩形框包圍，這個框代表包圍盒（Bounding Box），用來測量形狀的寬度和長度。包圍盒的寬度和長度分別用紅色和綠色虛線箭頭表示。這些測量指標可能用於計算形狀的面積或其他幾何特徵。\n### 2. /rdtd_result/page_20/img/eeLarge/img_.jpg\n這張圖片標題為「DEFECT SHARP PROPERTIES」，展示了一個缺陷的形狀特性。圖片中有一個不規則形狀的藍色區域，代表缺陷。這個區域被一個紫色的矩形框包圍，稱為「Bounding Box」（Bbox），用來標示缺陷的外部邊界。\n\n圖片左側列出了幾個屬性：\n- 「Width」和「Length」用紅色和綠色框標示，分別代表缺陷的寬度和長度。\n- 「Bbox Width」和「Bbox Length」用紅色和綠色虛線框標示，分別代表Bounding Box的寬度和長度。\n\n在缺陷的中心，有一條綠色的曲線，可能代表缺陷的中心線或主軸。圖片右上角有Camtek公司的標誌，底部有版權信息，標示為「Copyright of Camtek Ltd © 2017. All rights reserved」。這張圖片可能是用於技術演示或產品介紹，展示如何測量和分析缺陷的形狀特性。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_20/img/dsfig/img_.jpg",
+        "title": "不規則形狀的測量指標展示",
+        "content": "這張圖片展示了一個不規則形狀的區域及其相關的測量指標。圖片左側有一個標題區域，標題為「AREA」，下面列出了四個測量指標：\n\n1. **Width**（寬度）：用紅色框標示。\n2. **Length**（長度）：用綠色框標示。\n3. **Bbox Width**（包圍盒寬度）：用紅色虛線框標示。\n4. **Bbox Length**（包圍盒長度）：用綠色虛線框標示。\n\n圖片右側顯示了一個不規則的藍色形狀，形狀的中心有一條綠色的曲線，代表形狀的長度。形狀被一個紫色的矩形框包圍，這個框代表包圍盒（Bounding Box），用來測量形狀的寬度和長度。包圍盒的寬度和長度分別用紅色和綠色虛線箭頭表示。這些測量指標可能用於計算形狀的面積或其他幾何特徵。"
+      },
+      {
+        "path": "rdtd_result/page_20/img/eeLarge/img_.jpg",
+        "title": "缺陷形狀特性分析圖示",
+        "content": "這張圖片標題為「DEFECT SHARP PROPERTIES」，展示了一個缺陷的形狀特性。圖片中有一個不規則形狀的藍色區域，代表缺陷。這個區域被一個紫色的矩形框包圍，稱為「Bounding Box」（Bbox），用來標示缺陷的外部邊界。\n\n圖片左側列出了幾個屬性：\n- 「Width」和「Length」用紅色和綠色框標示，分別代表缺陷的寬度和長度。\n- 「Bbox Width」和「Bbox Length」用紅色和綠色虛線框標示，分別代表Bounding Box的寬度和長度。\n\n在缺陷的中心，有一條綠色的曲線，可能代表缺陷的中心線或主軸。圖片右上角有Camtek公司的標誌，底部有版權信息，標示為「Copyright of Camtek Ltd © 2017. All rights reserved」。這張圖片可能是用於技術演示或產品介紹，展示如何測量和分析缺陷的形狀特性。"
+      }
+    ]
+  },
+  "Page 22": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 22\nGENESIS ALGORITHM",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \n22  \nGENESIS ALGORITHM",
+    "image": "### 1. /rdtd_result/page_22/img/eeLarge/img_.jpg\n這張圖片是一個關於“GENESIS ALGORITHM”的簡報頁面，主要介紹了一種新的檢測引擎的特點。圖片的右上角有一個Camtek的標誌，顯示這可能是該公司的產品或技術。\n\n圖片的主要內容分為兩個部分：\n\n1. **Ease of use（易用性）**：\n   - **Simple（簡單）**：強調該檢測引擎的使用簡單。\n   - **One Zone（單區域）**：可能指的是該引擎能夠在單一區域內進行操作。\n   - **Fast（快速）**：強調檢測引擎的運行速度快。\n\n2. **Detection capability（檢測能力）**：\n   - **Subpixel detection（亞像素檢測）**：該引擎能夠進行亞像素級別的檢測。\n   - **Ability to run multiple detectors; Multiple processes running in parallel to maximize detection performance（能夠運行多個檢測器；多個進程並行運行以最大化檢測性能）**：這表明該引擎支持多個檢測器同時運行，並行處理以提高檢測性能。\n   - **Subpixel alignment mechanism（亞像素對齊機制）**：該引擎具有亞像素級別的對齊機制。\n   - **Defect size accuracy（缺陷尺寸精度）**：強調該引擎在檢測缺陷尺寸方面的精確性。\n\n整體來看，這張圖片旨在展示該檢測引擎的易用性和強大的檢測能力。\n### 2. /rdtd_result/page_22/img/eeLarge/img_2.jpg\n這張圖片展示了一個名為「GENESIS ALGORITHM」的檢測引擎的特點。圖片的主要內容分為兩個部分：使用便利性和檢測能力。\n\n1. **Ease of use（使用便利性）**：\n   - **Simple（簡單）**：強調使用的簡便性。\n   - **One Zone（單一區域）**：可能指的是操作或檢測集中在一個區域。\n   - **Fast（快速）**：強調檢測過程的速度。\n\n2. **Detection capability（檢測能力）**：\n   - **Subpixel detection（子像素檢測）**：能夠進行精細的子像素級別檢測。\n   - **Ability to run multiple detectors; Multiple processes running in parallel to maximize detection performance（能夠運行多個檢測器；多個過程並行運行以最大化檢測性能）**：強調系統的多任務處理能力，以提高檢測效率。\n   - **Subpixel alignment mechanism（子像素對齊機制）**：提供精確的對齊功能。\n   - **Defect size accuracy（缺陷尺寸精度）**：能夠精確測量缺陷的尺寸。\n\n圖片的底部有版權信息：「Copyright of Camtek Ltd © 2017. All rights reserved」，表明這張圖片的版權屬於Camtek有限公司，並且所有權利受到保護。\n### 3. /rdtd_result/page_22/img/eeMedian/img_.jpg\n這張圖片是一段文字，描述了一個新的檢測引擎的特點。主要分為兩個部分：\n\n1. **Ease of use（易用性）**：\n   - **Simple（簡單）**：檢測引擎設計簡單。\n   - **One Zone（單區域）**：可能指的是檢測引擎在單一區域內運行。\n   - **Fast（快速）**：檢測引擎運行速度快。\n\n2. **Detection capability（檢測能力）**：\n   - **Subpixel detection（子像素檢測）**：檢測引擎能夠進行子像素級別的檢測。\n   - **Ability to run multiple detectors; Multiple processes running in parallel to maximize detection performance（能夠運行多個檢測器；多個過程並行運行以最大化檢測性能）**：檢測引擎支持多個檢測器並行運行，以提高檢測性能。\n   - **Subpixel alignment mechanism（子像素對齊機制）**：檢測引擎具有子像素對齊的機制。\n   - **Defect size accuracy（缺陷尺寸精度）**：檢測引擎能夠精確測量缺陷的尺寸。\n\n整體來看，這個檢測引擎旨在簡化檢測過程，同時提供卓越的檢測質量。\n### 4. /rdtd_result/page_22/img/eeMedian/img_2.jpg\n這張圖片是一個關於「GENESIS ALGORITHM」的簡報幻燈片。幻燈片的主要內容是介紹一個新的檢測引擎，其設計目的是簡化檢測過程，同時提供卓越的檢測質量。幻燈片分為兩個主要部分：\n\n1. **Ease of use（易用性）**：\n   - **Simple（簡單）**：強調使用的簡便性。\n   - **One Zone（單區域）**：可能指的是操作或檢測集中在一個區域。\n   - **Fast（快速）**：強調檢測速度。\n\n2. **Detection capability（檢測能力）**：\n   - **Subpixel detection（子像素檢測）**：指的是能夠檢測到比像素更小的細節。\n   - **Ability to run multiple detectors; Multiple processes running in parallel to maximize detection performance（能夠運行多個檢測器；多個過程並行運行以最大化檢測性能）**：強調系統的並行處理能力，以提高檢測效率。\n   - **Subpixel alignment mechanism（子像素對齊機制）**：指的是精確的對齊技術。\n   - **Defect size accuracy（缺陷尺寸精度）**：強調檢測缺陷尺寸的準確性。\n\n整體來看，這張幻燈片旨在展示該檢測引擎的易用性和強大的檢測能力。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_22/img/eeLarge/img_.jpg",
+        "title": "Camtek Genesis Algorithm 檢測引擎特點解析",
+        "content": "這張圖片是一個關於“GENESIS ALGORITHM”的簡報頁面，主要介紹了一種新的檢測引擎的特點。圖片的右上角有一個Camtek的標誌，顯示這可能是該公司的產品或技術。\n\n圖片的主要內容分為兩個部分：\n\n1. **Ease of use（易用性）**：\n   - **Simple（簡單）**：強調該檢測引擎的使用簡單。\n   - **One Zone（單區域）**：可能指的是該引擎能夠在單一區域內進行操作。\n   - **Fast（快速）**：強調檢測引擎的運行速度快。\n\n2. **Detection capability（檢測能力）**：\n   - **Subpixel detection（亞像素檢測）**：該引擎能夠進行亞像素級別的檢測。\n   - **Ability to run multiple detectors; Multiple processes running in parallel to maximize detection performance（能夠運行多個檢測器；多個進程並行運行以最大化檢測性能）**：這表明該引擎支持多個檢測器同時運行，並行處理以提高檢測性能。\n   - **Subpixel alignment mechanism（亞像素對齊機制）**：該引擎具有亞像素級別的對齊機制。\n   - **Defect size accuracy（缺陷尺寸精度）**：強調該引擎在檢測缺陷尺寸方面的精確性。\n\n整體來看，這張圖片旨在展示該檢測引擎的易用性和強大的檢測能力。"
+      },
+      {
+        "path": "rdtd_result/page_22/img/eeLarge/img_2.jpg",
+        "title": "GENESIS ALGORITHM檢測引擎特點概述",
+        "content": "這張圖片展示了一個名為「GENESIS ALGORITHM」的檢測引擎的特點。圖片的主要內容分為兩個部分：使用便利性和檢測能力。\n\n1. **Ease of use（使用便利性）**：\n   - **Simple（簡單）**：強調使用的簡便性。\n   - **One Zone（單一區域）**：可能指的是操作或檢測集中在一個區域。\n   - **Fast（快速）**：強調檢測過程的速度。\n\n2. **Detection capability（檢測能力）**：\n   - **Subpixel detection（子像素檢測）**：能夠進行精細的子像素級別檢測。\n   - **Ability to run multiple detectors; Multiple processes running in parallel to maximize detection performance（能夠運行多個檢測器；多個過程並行運行以最大化檢測性能）**：強調系統的多任務處理能力，以提高檢測效率。\n   - **Subpixel alignment mechanism（子像素對齊機制）**：提供精確的對齊功能。\n   - **Defect size accuracy（缺陷尺寸精度）**：能夠精確測量缺陷的尺寸。\n\n圖片的底部有版權信息：「Copyright of Camtek Ltd © 2017. All rights reserved」，表明這張圖片的版權屬於Camtek有限公司，並且所有權利受到保護。"
+      },
+      {
+        "path": "rdtd_result/page_22/img/eeMedian/img_.jpg",
+        "title": "新檢測引擎：簡單快速且高精度",
+        "content": "這張圖片是一段文字，描述了一個新的檢測引擎的特點。主要分為兩個部分：\n\n1. **Ease of use（易用性）**：\n   - **Simple（簡單）**：檢測引擎設計簡單。\n   - **One Zone（單區域）**：可能指的是檢測引擎在單一區域內運行。\n   - **Fast（快速）**：檢測引擎運行速度快。\n\n2. **Detection capability（檢測能力）**：\n   - **Subpixel detection（子像素檢測）**：檢測引擎能夠進行子像素級別的檢測。\n   - **Ability to run multiple detectors; Multiple processes running in parallel to maximize detection performance（能夠運行多個檢測器；多個過程並行運行以最大化檢測性能）**：檢測引擎支持多個檢測器並行運行，以提高檢測性能。\n   - **Subpixel alignment mechanism（子像素對齊機制）**：檢測引擎具有子像素對齊的機制。\n   - **Defect size accuracy（缺陷尺寸精度）**：檢測引擎能夠精確測量缺陷的尺寸。\n\n整體來看，這個檢測引擎旨在簡化檢測過程，同時提供卓越的檢測質量。"
+      },
+      {
+        "path": "rdtd_result/page_22/img/eeMedian/img_2.jpg",
+        "title": "GENESIS ALGORITHM 檢測引擎簡介",
+        "content": "這張圖片是一個關於「GENESIS ALGORITHM」的簡報幻燈片。幻燈片的主要內容是介紹一個新的檢測引擎，其設計目的是簡化檢測過程，同時提供卓越的檢測質量。幻燈片分為兩個主要部分：\n\n1. **Ease of use（易用性）**：\n   - **Simple（簡單）**：強調使用的簡便性。\n   - **One Zone（單區域）**：可能指的是操作或檢測集中在一個區域。\n   - **Fast（快速）**：強調檢測速度。\n\n2. **Detection capability（檢測能力）**：\n   - **Subpixel detection（子像素檢測）**：指的是能夠檢測到比像素更小的細節。\n   - **Ability to run multiple detectors; Multiple processes running in parallel to maximize detection performance（能夠運行多個檢測器；多個過程並行運行以最大化檢測性能）**：強調系統的並行處理能力，以提高檢測效率。\n   - **Subpixel alignment mechanism（子像素對齊機制）**：指的是精確的對齊技術。\n   - **Defect size accuracy（缺陷尺寸精度）**：強調檢測缺陷尺寸的準確性。\n\n整體來看，這張幻燈片旨在展示該檢測引擎的易用性和強大的檢測能力。"
+      }
+    ]
+  },
+  "Page 24": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 24\nCONCEPT",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \n24  \n概念",
+    "image": "### 1. /rdtd_result/page_24/img/eeLarge/img_.jpg\n這張圖片展示了一個名為Genesis的2D檢測引擎的概念。Genesis用於提取有缺陷的斑點（defective blobs），並通過一種稱為reach events的機制對這些斑點進行分類。分類過程包括：\n\n1. 根據斑點的尺寸（例如面積、寬度、長度等）進行過濾。\n2. 將斑點分類到不同的bin codes（類別）中。\n\n圖片中展示了一個流程圖，流程包括三個主要步驟：\n\n- **Image Grabbing & Alignment**：這一步驟包括“Die alignment”、“Frame alignment”和“Fine alignment”三個子步驟。\n- **Detection – Genesis**：在這一步驟中，檢測出有缺陷的斑點。\n- **Classification – Rich Events**：這一步驟將檢測到的斑點分類為缺陷。\n\n圖片的左上角有“CONCEPT”字樣，右上角有Camtek公司的標誌。圖片底部有版權聲明：“Copyright of Camtek Ltd © 2017. All rights reserved”。\n### 2. /rdtd_result/page_24/img/eeLarge/img_2.jpg\n這張圖片展示了一個名為Genesis的2D檢測引擎的工作流程。Genesis引擎的主要功能是提取有缺陷的斑點（defective blobs），並使用一種稱為reach events的機制對這些斑點進行分類。分類的過程包括：\n\n1. 根據斑點的尺寸（面積、寬度、長度等）進行過濾。\n2. 將斑點分類到不同的bin codes（類別）中。\n\n圖片中展示了三個主要步驟：\n\n- **Image Grabbing & Alignment**：這是第一步，涉及圖像的抓取和對齊。此步驟包括三個子步驟：\n  - \"Die alignment\"（芯片對齊）\n  - \"Frame alignment\"（框架對齊）\n  - \"Fine alignment\"（精細對齊）\n\n- **Detection – Genesis**：第二步是檢測，Genesis引擎在此步驟中提取有缺陷的斑點。\n\n- **Classification – Rich Events**：第三步是分類，將檢測到的斑點進一步分類為缺陷。\n\n圖片的底部有版權信息，顯示為“Copyright of Camtek Ltd © 2017. All rights reserved”。右下角有頁碼標記“24”。\n### 3. /rdtd_result/page_24/img/eeMedian/img_.jpg\n這張圖片展示了一個名為Genesis的2D檢測引擎的流程圖，該引擎用於提取缺陷斑點（defective blobs）。流程圖分為三個主要部分：\n\n1. **Image Grabbing & Alignment**：\n   - 這是流程的第一步，負責圖像的抓取和對齊。\n   - 包含三個子步驟：\n     - \"Die alignment\"：可能涉及芯片或晶片的對齊。\n     - \"Frame alignment\"：可能涉及框架或邊界的對齊。\n     - \"Fine alignment\"：可能涉及精細的對齊調整。\n\n2. **Detection – Genesis**：\n   - 這是流程的第二步，負責檢測缺陷斑點。\n   - 檢測後的結果是\"Defective Blobs\"，即被檢測出的缺陷斑點。\n\n3. **Classification – Rich Events**：\n   - 這是流程的第三步，負責將檢測到的斑點進行分類。\n   - 最終結果是\"Defects\"，即分類後的缺陷。\n\n此外，圖片上方的文字描述了Genesis的功能和分類機制：\n- Genesis是一個2D檢測引擎，用於提取缺陷斑點。\n- 這些斑點通過以下機制進行分類：\n  - 根據斑點的尺寸（面積、寬度、長度等）進行過濾。\n  - 將斑點分類到不同的二進制代碼（類別）中。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_24/img/eeLarge/img_.jpg",
+        "title": "Genesis 2D檢測引擎斑點分類流程图",
+        "content": "這張圖片展示了一個名為Genesis的2D檢測引擎的概念。Genesis用於提取有缺陷的斑點（defective blobs），並通過一種稱為reach events的機制對這些斑點進行分類。分類過程包括：\n\n1. 根據斑點的尺寸（例如面積、寬度、長度等）進行過濾。\n2. 將斑點分類到不同的bin codes（類別）中。\n\n圖片中展示了一個流程圖，流程包括三個主要步驟：\n\n- **Image Grabbing & Alignment**：這一步驟包括“Die alignment”、“Frame alignment”和“Fine alignment”三個子步驟。\n- **Detection – Genesis**：在這一步驟中，檢測出有缺陷的斑點。\n- **Classification – Rich Events**：這一步驟將檢測到的斑點分類為缺陷。\n\n圖片的左上角有“CONCEPT”字樣，右上角有Camtek公司的標誌。圖片底部有版權聲明：“Copyright of Camtek Ltd © 2017. All rights reserved”。"
+      },
+      {
+        "path": "rdtd_result/page_24/img/eeLarge/img_2.jpg",
+        "title": "Genesis引擎：2D檢測與分類流程",
+        "content": "這張圖片展示了一個名為Genesis的2D檢測引擎的工作流程。Genesis引擎的主要功能是提取有缺陷的斑點（defective blobs），並使用一種稱為reach events的機制對這些斑點進行分類。分類的過程包括：\n\n1. 根據斑點的尺寸（面積、寬度、長度等）進行過濾。\n2. 將斑點分類到不同的bin codes（類別）中。\n\n圖片中展示了三個主要步驟：\n\n- **Image Grabbing & Alignment**：這是第一步，涉及圖像的抓取和對齊。此步驟包括三個子步驟：\n  - \"Die alignment\"（芯片對齊）\n  - \"Frame alignment\"（框架對齊）\n  - \"Fine alignment\"（精細對齊）\n\n- **Detection – Genesis**：第二步是檢測，Genesis引擎在此步驟中提取有缺陷的斑點。\n\n- **Classification – Rich Events**：第三步是分類，將檢測到的斑點進一步分類為缺陷。\n\n圖片的底部有版權信息，顯示為“Copyright of Camtek Ltd © 2017. All rights reserved”。右下角有頁碼標記“24”。"
+      },
+      {
+        "path": "rdtd_result/page_24/img/eeMedian/img_.jpg",
+        "title": "Genesis 2D檢測引擎流程圖解析",
+        "content": "這張圖片展示了一個名為Genesis的2D檢測引擎的流程圖，該引擎用於提取缺陷斑點（defective blobs）。流程圖分為三個主要部分：\n\n1. **Image Grabbing & Alignment**：\n   - 這是流程的第一步，負責圖像的抓取和對齊。\n   - 包含三個子步驟：\n     - \"Die alignment\"：可能涉及芯片或晶片的對齊。\n     - \"Frame alignment\"：可能涉及框架或邊界的對齊。\n     - \"Fine alignment\"：可能涉及精細的對齊調整。\n\n2. **Detection – Genesis**：\n   - 這是流程的第二步，負責檢測缺陷斑點。\n   - 檢測後的結果是\"Defective Blobs\"，即被檢測出的缺陷斑點。\n\n3. **Classification – Rich Events**：\n   - 這是流程的第三步，負責將檢測到的斑點進行分類。\n   - 最終結果是\"Defects\"，即分類後的缺陷。\n\n此外，圖片上方的文字描述了Genesis的功能和分類機制：\n- Genesis是一個2D檢測引擎，用於提取缺陷斑點。\n- 這些斑點通過以下機制進行分類：\n  - 根據斑點的尺寸（面積、寬度、長度等）進行過濾。\n  - 將斑點分類到不同的二進制代碼（類別）中。"
+      }
+    ]
+  },
+  "Page 25": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 25\nRTP EXAMPLE",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \n\n25  \nRTP 範例",
+    "image": "### 1. /rdtd_result/page_25/img/advlogo/img_.jpg\n這是一張包含文字的圖片，背景為淺色，文字為深藍色。圖片的內容是大寫字母組成的短語「RTP EXAMPLE」。字體粗體且簡潔，沒有其他圖形或裝飾。這可能是用於展示或示範某種設計或概念的標題。\n### 2. /rdtd_result/page_25/img/dsfig/img_.jpg\n這張圖片顯示了兩個名為「Surface Feature Filter Area」和「Surface Feature Filter Width」的過濾器設置，每個過濾器都有四個屬性：Filter Type、Low Value、High Value 和 Classification。\n\n1. **Surface Feature Filter Area**:\n   - **Filter Type**: 5\n   - **Low Value**: 3.15\n   - **High Value**: 3.15\n   - **Classification**: 2-Surface\n\n2. **Surface Feature Filter Width**:\n   - **Filter Type**: 5\n   - **Low Value**: 1.01\n   - **High Value**: 1.01\n   - **Classification**: 2-Surface\n\n這些設置可能用於某種分析或過濾過程，並且每個過濾器的類型和分類都相同。圖片底部有一個標題「Rich Events」，可能是這些過濾器設置的上下文或應用場景。\n### 3. /rdtd_result/page_25/img/eeLarge/img_.jpg\n這張圖片展示了一個名為「RTP EXAMPLE」的設定界面，分為兩個主要部分：Genesis和Surface Feature Filter。\n\n1. **Genesis部分**：\n   - Bright Body: 設定值為3。\n   - Bright Sensitivity: 設定值為6。\n   - Dark Body: 設定值為3。\n   - Dark Sensitivity: 設定值為6。\n   - Classification: 沒有具體的設定值顯示。\n\n   旁邊的文字說明：\n   - Bright Seed Threshold Value\n   - Dark Seed Threshold Value\n\n2. **Surface Feature Filter部分**：\n   - Surface Feature Filter Area:\n     - Filter Type: 設定值為5。\n     - Low Value: 設定值為3.15。\n     - High Value: 設定值為3.15。\n     - Classification: 設定為2-Surface。\n   - Surface Feature Filter Width:\n     - Filter Type: 設定值為5。\n     - Low Value: 設定值為1.01。\n     - High Value: 設定值為1.01。\n     - Classification: 設定為2-Surface。\n\n   旁邊的文字說明：\n   - Rich Events分類由算法檢測到的斑點。\n   - 在這些斑點上應用了過濾器和分類參數。\n   - 在這種情況下，檢測到的斑點必須在面積上大於3.15像素且寬度上大於1.01像素才能被視為缺陷。\n\n圖片右上角有Camtek的標誌，顯示這可能是Camtek公司的產品或界面。\n### 4. /rdtd_result/page_25/img/eeSmall/img_.jpg\n這是一個企業標誌圖片。圖片的左側是一個抽象的圖形標誌，由不同深淺的綠色和藍色組成，形狀類似於一個立體的圓形或球體，內部有一個箭頭形狀的空白區域。右側是公司名稱“Camtek”，使用綠色字體書寫，字體設計簡潔現代。整體設計給人一種科技感和專業感。背景是淺色的，讓標誌和文字更加突出。\n### 5. /rdtd_result/page_25/img/table/img_.jpg\n這是一個表格，標題為“Genesis”，左上角有一個勾選框，表示這個選項被選中。表格分為兩列，左側是描述項目，右側是對應的數值。表格的背景色為淡紫色。\n\n- 第一行是“Bright Body”，對應的數值是3，背景色為淡綠色。\n- 第二行是“Bright Sensitivity”，對應的數值是6，背景色為黃色。\n- 第三行是“Dark Body”，對應的數值是3，背景色為淡綠色。\n- 第四行是“Dark Sensitivity”，對應的數值是6，背景色為藍色。\n- 第五行是“Classification”，但沒有對應的數值，背景色為淡綠色。\n\n這個表格似乎是在描述某種特性或參數的分類和對應的數值。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_25/img/advlogo/img_.jpg",
+        "title": "RTP範例展示設計",
+        "content": "這是一張包含文字的圖片，背景為淺色，文字為深藍色。圖片的內容是大寫字母組成的短語「RTP EXAMPLE」。字體粗體且簡潔，沒有其他圖形或裝飾。這可能是用於展示或示範某種設計或概念的標題。"
+      },
+      {
+        "path": "rdtd_result/page_25/img/dsfig/img_.jpg",
+        "title": "Surface Feature Filter Settings Overview",
+        "content": "這張圖片顯示了兩個名為「Surface Feature Filter Area」和「Surface Feature Filter Width」的過濾器設置，每個過濾器都有四個屬性：Filter Type、Low Value、High Value 和 Classification。\n\n1. **Surface Feature Filter Area**:\n   - **Filter Type**: 5\n   - **Low Value**: 3.15\n   - **High Value**: 3.15\n   - **Classification**: 2-Surface\n\n2. **Surface Feature Filter Width**:\n   - **Filter Type**: 5\n   - **Low Value**: 1.01\n   - **High Value**: 1.01\n   - **Classification**: 2-Surface\n\n這些設置可能用於某種分析或過濾過程，並且每個過濾器的類型和分類都相同。圖片底部有一個標題「Rich Events」，可能是這些過濾器設置的上下文或應用場景。"
+      },
+      {
+        "path": "rdtd_result/page_25/img/eeLarge/img_.jpg",
+        "title": "RTP EXAMPLE設定界面解析与功能介绍",
+        "content": "這張圖片展示了一個名為「RTP EXAMPLE」的設定界面，分為兩個主要部分：Genesis和Surface Feature Filter。\n\n1. **Genesis部分**：\n   - Bright Body: 設定值為3。\n   - Bright Sensitivity: 設定值為6。\n   - Dark Body: 設定值為3。\n   - Dark Sensitivity: 設定值為6。\n   - Classification: 沒有具體的設定值顯示。\n\n   旁邊的文字說明：\n   - Bright Seed Threshold Value\n   - Dark Seed Threshold Value\n\n2. **Surface Feature Filter部分**：\n   - Surface Feature Filter Area:\n     - Filter Type: 設定值為5。\n     - Low Value: 設定值為3.15。\n     - High Value: 設定值為3.15。\n     - Classification: 設定為2-Surface。\n   - Surface Feature Filter Width:\n     - Filter Type: 設定值為5。\n     - Low Value: 設定值為1.01。\n     - High Value: 設定值為1.01。\n     - Classification: 設定為2-Surface。\n\n   旁邊的文字說明：\n   - Rich Events分類由算法檢測到的斑點。\n   - 在這些斑點上應用了過濾器和分類參數。\n   - 在這種情況下，檢測到的斑點必須在面積上大於3.15像素且寬度上大於1.01像素才能被視為缺陷。\n\n圖片右上角有Camtek的標誌，顯示這可能是Camtek公司的產品或界面。"
+      },
+      {
+        "path": "rdtd_result/page_25/img/eeSmall/img_.jpg",
+        "title": "Camtek企業標誌設計解析",
+        "content": "這是一個企業標誌圖片。圖片的左側是一個抽象的圖形標誌，由不同深淺的綠色和藍色組成，形狀類似於一個立體的圓形或球體，內部有一個箭頭形狀的空白區域。右側是公司名稱“Camtek”，使用綠色字體書寫，字體設計簡潔現代。整體設計給人一種科技感和專業感。背景是淺色的，讓標誌和文字更加突出。"
+      },
+      {
+        "path": "rdtd_result/page_25/img/table/img_.jpg",
+        "title": "Genesis表格：特性分類與數值展示",
+        "content": "這是一個表格，標題為“Genesis”，左上角有一個勾選框，表示這個選項被選中。表格分為兩列，左側是描述項目，右側是對應的數值。表格的背景色為淡紫色。\n\n- 第一行是“Bright Body”，對應的數值是3，背景色為淡綠色。\n- 第二行是“Bright Sensitivity”，對應的數值是6，背景色為黃色。\n- 第三行是“Dark Body”，對應的數值是3，背景色為淡綠色。\n- 第四行是“Dark Sensitivity”，對應的數值是6，背景色為藍色。\n- 第五行是“Classification”，但沒有對應的數值，背景色為淡綠色。\n\n這個表格似乎是在描述某種特性或參數的分類和對應的數值。"
+      }
+    ]
+  },
+  "Page 26": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 26\nDETECTION CONCEPT",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 26\n檢測概念",
+    "image": "### 1. /rdtd_result/page_26/img/dsfig/img_.jpg\n這張圖片展示了一個正態分佈曲線，並標示了不同標準差（sigma）範圍內的數據百分比。曲線的中心是平均值（μ），從中心向左右延伸，分別標示了±1σ、±2σ、±3σ、±4σ、±5σ和±6σ的位置。每個範圍內的數據百分比分別為：\n\n- ±1σ：68.26%\n- ±2σ：95.46%\n- ±3σ：99.73%\n- ±4σ：99.9937%\n- ±5σ：99.99943%\n- ±6σ：99.999998%\n\n圖片左側列出了幾個閾值（Threshold）：\n\n- BrightBodyTh = 3.000\n- BrightSeedTh = 5.500\n- DarkBodyTh = 2.800\n- DarkSeedTh = 4.400\n\n在正態分佈曲線上，右側標示了“Bright Body Threshold = 3 sigma”和“Bright Seed Th = 5.5 sigma”，這些標示用來指示在正態分佈中，亮體和亮種子的閾值位置。左側則標示了“Dark Defect”，右側標示了“Bright Defect”，這些標示可能用來表示在這些閾值之外的數據被視為缺陷。\n### 2. /rdtd_result/page_26/img/eeLarge/img_.jpg\n這張圖片展示了一個正態分佈圖，並且標示了不同標準差（sigma）範圍內的百分比。圖中間的曲線代表正態分佈，中心點標示為μ（平均值）。從中心向左右延伸，分別標示了±1σ、±2σ、±3σ、±4σ、±5σ和±6σ的範圍，並對應顯示了這些範圍內的累積百分比：68.26%、95.46%、99.73%、99.9937%、99.99943%和99.999998%。\n\n圖的左側和右側分別標示了“Dark Defect”和“Bright Defect”，這可能指的是在這些範圍之外的缺陷或異常值。圖的右上方標示了“Bright Body Threshold = 3 sigma”和“Bright Seed Th = 5.5 sigma”，這些可能是用於判斷亮度缺陷的閾值。\n\n左側的文字部分標題為“Genesis RTP”，列出了四個閾值：\n- BrightBodyTh = 3.000\n- BrightSeedTh = 5.500\n- DarkBodyTh = 2.800\n- DarkSeedTh = 4.400\n\n這些閾值可能用於判斷不同類型的缺陷或異常。圖的右下角標示了“Copyright of Camtek Ltd © 20”，但年份不完整。\n### 3. /rdtd_result/page_26/img/eeLarge/img_2.jpg\n這張圖片展示了一個名為「DETECTION CONCEPT」的檢測概念，並且是由Camtek公司提供的。圖片的主要內容是一個正態分佈曲線，並且標示了不同的標準差（sigma）區間及其對應的百分比。\n\n在圖片的左上角，有一個標題「Genesis RTP」，並列出了四個閾值：\n- BrightBodyTh = 3.000\n- BrightSeedTh = 5.500\n- DarkBodyTh = 2.800\n- DarkSeedTh = 4.400\n\n正態分佈曲線的中間位置標示為平均值（μ），並且從中間向兩側分別標示了不同的標準差區間：\n- -1σ到+1σ區間覆蓋68.26%的數據\n- -2σ到+2σ區間覆蓋95.46%的數據\n- -3σ到+3σ區間覆蓋99.73%的數據\n- -4σ到+4σ區間覆蓋99.9937%的數據\n- -5σ到+5σ區間覆蓋99.99943%的數據\n- -6σ到+6σ區間覆蓋99.999998%的數據\n\n在正態分佈曲線的右側，有兩個標示：\n- Bright Body Threshold = 3 sigma\n- Bright Seed Th = 5.5 sigma\n\n在曲線的左側和右側分別標示了「Dark Defect」和「Bright Defect」，表示在這些區域可能出現的缺陷。\n\n整體來看，這張圖片用正態分佈曲線來展示如何通過統計學方法設定不同的閾值來檢測缺陷。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_26/img/dsfig/img_.jpg",
+        "title": "正態分佈曲線與閾值標示分析",
+        "content": "這張圖片展示了一個正態分佈曲線，並標示了不同標準差（sigma）範圍內的數據百分比。曲線的中心是平均值（μ），從中心向左右延伸，分別標示了±1σ、±2σ、±3σ、±4σ、±5σ和±6σ的位置。每個範圍內的數據百分比分別為：\n\n- ±1σ：68.26%\n- ±2σ：95.46%\n- ±3σ：99.73%\n- ±4σ：99.9937%\n- ±5σ：99.99943%\n- ±6σ：99.999998%\n\n圖片左側列出了幾個閾值（Threshold）：\n\n- BrightBodyTh = 3.000\n- BrightSeedTh = 5.500\n- DarkBodyTh = 2.800\n- DarkSeedTh = 4.400\n\n在正態分佈曲線上，右側標示了“Bright Body Threshold = 3 sigma”和“Bright Seed Th = 5.5 sigma”，這些標示用來指示在正態分佈中，亮體和亮種子的閾值位置。左側則標示了“Dark Defect”，右側標示了“Bright Defect”，這些標示可能用來表示在這些閾值之外的數據被視為缺陷。"
+      },
+      {
+        "path": "rdtd_result/page_26/img/eeLarge/img_.jpg",
+        "title": "正態分佈圖與缺陷判斷閾值分析",
+        "content": "這張圖片展示了一個正態分佈圖，並且標示了不同標準差（sigma）範圍內的百分比。圖中間的曲線代表正態分佈，中心點標示為μ（平均值）。從中心向左右延伸，分別標示了±1σ、±2σ、±3σ、±4σ、±5σ和±6σ的範圍，並對應顯示了這些範圍內的累積百分比：68.26%、95.46%、99.73%、99.9937%、99.99943%和99.999998%。\n\n圖的左側和右側分別標示了“Dark Defect”和“Bright Defect”，這可能指的是在這些範圍之外的缺陷或異常值。圖的右上方標示了“Bright Body Threshold = 3 sigma”和“Bright Seed Th = 5.5 sigma”，這些可能是用於判斷亮度缺陷的閾值。\n\n左側的文字部分標題為“Genesis RTP”，列出了四個閾值：\n- BrightBodyTh = 3.000\n- BrightSeedTh = 5.500\n- DarkBodyTh = 2.800\n- DarkSeedTh = 4.400\n\n這些閾值可能用於判斷不同類型的缺陷或異常。圖的右下角標示了“Copyright of Camtek Ltd © 20”，但年份不完整。"
+      },
+      {
+        "path": "rdtd_result/page_26/img/eeLarge/img_2.jpg",
+        "title": "Camtek檢測概念：正態分佈與閾值設定",
+        "content": "這張圖片展示了一個名為「DETECTION CONCEPT」的檢測概念，並且是由Camtek公司提供的。圖片的主要內容是一個正態分佈曲線，並且標示了不同的標準差（sigma）區間及其對應的百分比。\n\n在圖片的左上角，有一個標題「Genesis RTP」，並列出了四個閾值：\n- BrightBodyTh = 3.000\n- BrightSeedTh = 5.500\n- DarkBodyTh = 2.800\n- DarkSeedTh = 4.400\n\n正態分佈曲線的中間位置標示為平均值（μ），並且從中間向兩側分別標示了不同的標準差區間：\n- -1σ到+1σ區間覆蓋68.26%的數據\n- -2σ到+2σ區間覆蓋95.46%的數據\n- -3σ到+3σ區間覆蓋99.73%的數據\n- -4σ到+4σ區間覆蓋99.9937%的數據\n- -5σ到+5σ區間覆蓋99.99943%的數據\n- -6σ到+6σ區間覆蓋99.999998%的數據\n\n在正態分佈曲線的右側，有兩個標示：\n- Bright Body Threshold = 3 sigma\n- Bright Seed Th = 5.5 sigma\n\n在曲線的左側和右側分別標示了「Dark Defect」和「Bright Defect」，表示在這些區域可能出現的缺陷。\n\n整體來看，這張圖片用正態分佈曲線來展示如何通過統計學方法設定不同的閾值來檢測缺陷。"
+      }
+    ]
+  },
+  "Page 27": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 27\nDETECTION - DEFECT",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 27\n檢測 - 缺陷",
+    "image": "### 1. /rdtd_result/page_27/img/eeLarge/img_.jpg\n這張圖片是一個頁面設計，背景是淺色的，左上角有一個Camtek公司的標誌。標誌由一個圓形的圖案和公司名稱“Camtek”組成。圓形圖案由不同深淺的綠色和藍色組成，形成一個立體的效果。公司名稱“Camtek”以綠色字體顯示，字體簡潔現代。頁面底部右側有一個頁碼“27”，以藍色字體顯示，旁邊有一條水平線。整個設計看起來非常簡約，可能是某份文件或報告的頁面。\n### 2. /rdtd_result/page_27/img/eeLarge/img_2.jpg\n這張圖片是一個三維曲面圖，展示了亮度缺陷像素的分佈情況。圖中有兩條水平線分別標示出不同的閾值：\n\n1. **Bright Seed Threshold = 5.5 sigma**：這條紅色水平線表示亮度種子閾值，設定為5.5個標準差（sigma）。這意味著在亮度分佈中，超過這個閾值的像素被認為是亮度缺陷的種子。\n\n2. **Bright Body Threshold = 3 sigma**：這條藍色水平線表示亮度主體閾值，設定為3個標準差（sigma）。這意味著在亮度分佈中，超過這個閾值的像素被認為是亮度缺陷的主體。\n\n圖中曲面顯示了亮度分佈的形狀，從底部的藍色到頂部的紅色，代表亮度值的增加。垂直的虛線標示出亮度缺陷像素的範圍，從亮度種子閾值到亮度主體閾值之間的區域。這些閾值用於識別和分類亮度缺陷像素。\n### 3. /rdtd_result/page_27/img/eeMedian/img_.jpg\n這張圖片是一個三維曲面圖，顯示了一個高斯分布或類似的數據分布。圖中有兩條水平線分別標示為「Bright Seed Threshold = 5.5 sigma」和「Bright Body Threshold = 3 sigma」，這些線代表不同的閾值水平。\n\n- 「Bright Seed Threshold = 5.5 sigma」：這條紅色水平線位於較高的位置，表示在分布中較高的閾值，可能用於識別非常亮的像素或數據點。\n- 「Bright Body Threshold = 3 sigma」：這條藍色水平線位於較低的位置，表示在分布中較低的閾值，可能用於識別一般亮度的像素或數據點。\n\n圖中還有一個標示「Bright Defective Pixels」，用虛線指向分布的峰值，這可能表示在這個分布中被認為是亮度異常的像素。\n\n整個圖的背景是網格狀的三維坐標系，底部有標記「z2」的軸，可能代表某個特定的數據維度或參數。這張圖可能用於分析影像或數據中的亮度異常情況，並設定不同的閾值以識別和分類這些異常。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_27/img/eeLarge/img_.jpg",
+        "title": "Camtek公司簡約頁面設計展示",
+        "content": "這張圖片是一個頁面設計，背景是淺色的，左上角有一個Camtek公司的標誌。標誌由一個圓形的圖案和公司名稱“Camtek”組成。圓形圖案由不同深淺的綠色和藍色組成，形成一個立體的效果。公司名稱“Camtek”以綠色字體顯示，字體簡潔現代。頁面底部右側有一個頁碼“27”，以藍色字體顯示，旁邊有一條水平線。整個設計看起來非常簡約，可能是某份文件或報告的頁面。"
+      },
+      {
+        "path": "rdtd_result/page_27/img/eeLarge/img_2.jpg",
+        "title": "三維曲面圖展示亮度缺陷分佈",
+        "content": "這張圖片是一個三維曲面圖，展示了亮度缺陷像素的分佈情況。圖中有兩條水平線分別標示出不同的閾值：\n\n1. **Bright Seed Threshold = 5.5 sigma**：這條紅色水平線表示亮度種子閾值，設定為5.5個標準差（sigma）。這意味著在亮度分佈中，超過這個閾值的像素被認為是亮度缺陷的種子。\n\n2. **Bright Body Threshold = 3 sigma**：這條藍色水平線表示亮度主體閾值，設定為3個標準差（sigma）。這意味著在亮度分佈中，超過這個閾值的像素被認為是亮度缺陷的主體。\n\n圖中曲面顯示了亮度分佈的形狀，從底部的藍色到頂部的紅色，代表亮度值的增加。垂直的虛線標示出亮度缺陷像素的範圍，從亮度種子閾值到亮度主體閾值之間的區域。這些閾值用於識別和分類亮度缺陷像素。"
+      },
+      {
+        "path": "rdtd_result/page_27/img/eeMedian/img_.jpg",
+        "title": "三維曲面圖中的亮度閾值分析",
+        "content": "這張圖片是一個三維曲面圖，顯示了一個高斯分布或類似的數據分布。圖中有兩條水平線分別標示為「Bright Seed Threshold = 5.5 sigma」和「Bright Body Threshold = 3 sigma」，這些線代表不同的閾值水平。\n\n- 「Bright Seed Threshold = 5.5 sigma」：這條紅色水平線位於較高的位置，表示在分布中較高的閾值，可能用於識別非常亮的像素或數據點。\n- 「Bright Body Threshold = 3 sigma」：這條藍色水平線位於較低的位置，表示在分布中較低的閾值，可能用於識別一般亮度的像素或數據點。\n\n圖中還有一個標示「Bright Defective Pixels」，用虛線指向分布的峰值，這可能表示在這個分布中被認為是亮度異常的像素。\n\n整個圖的背景是網格狀的三維坐標系，底部有標記「z2」的軸，可能代表某個特定的數據維度或參數。這張圖可能用於分析影像或數據中的亮度異常情況，並設定不同的閾值以識別和分類這些異常。"
+      }
+    ]
+  },
+  "Page 28": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 28\nDETECTION – NOT A DEFECT",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \n28  \n檢測 - 不是缺陷",
+    "image": "### 1. /rdtd_result/page_28/img/eeLarge/img_.jpg\n這張圖片來自Camtek Ltd，標題為「DETECTION – NOT A DEFECT」，意指檢測但不是缺陷。圖片中展示了一個三維曲面圖，顯示像素亮度的分布情況。圖中有兩條水平線分別標示為「Bright Seed Th = 5.5 sigma」和「Bright Body Threshold = 3 sigma」，代表不同的亮度閾值。\n\n- 「Bright Seed Th = 5.5 sigma」：這條紅色水平線表示亮度的種子閾值，需至少有一個失效的「種子像素」才能被認定為亮度缺陷。\n- 「Bright Body Threshold = 3 sigma」：這條藍色水平線表示亮度的主體閾值。\n- 曲面圖上方的文字「No Bright Defective Pixels – Need at least one failing 'Seed pixel'」表示沒有亮度缺陷像素，需至少有一個失效的「種子像素」。\n- 曲面圖中間的文字「All pixels are Under Bright Seed Threshold」表示所有像素的亮度都低於亮度種子閾值。\n\n整體來看，這張圖片用來說明在檢測過程中，像素亮度未超過設定的種子閾值，因此不被視為缺陷。圖片右下角有版權信息「Copyright of Camtek Ltd © 2017. All rights reserved」。\n### 2. /rdtd_result/page_28/img/eeLarge/img_2.jpg\n這是一個三維圖形，展示了與像素亮度相關的數據。圖中有一個三維曲面，顯示出一個中心高峰，周圍逐漸降低的形狀，類似於一個鐘形曲線。這個圖形用來表示像素亮度的分佈。\n\n圖的上方有一段文字說明：「No Bright Defective Pixels – Need at least one failing 'Seed pixel'」，這意味著在這個情況下，沒有亮度缺陷的像素，至少需要一個失效的「種子像素」。\n\n圖中有兩條水平線：\n1. 紅色水平線標示為「Bright Seed Th = 5.5 sigma」，表示亮度種子閾值為5.5個標準差。\n2. 藍色水平線標示為「Bright Body Threshold = 3 sigma」，表示亮度體閾值為3個標準差。\n\n在圖的右側，有一段文字說明：「All pixels are Under Bright Seed Threshold」，表示所有像素的亮度都在亮度種子閾值以下。\n\n圖的左下角有版權信息：「Copyright of Camtek Ltd © 2017. All rights reserved」，表明這個圖形的版權歸Camtek Ltd所有，並且是2017年的作品。\n### 3. /rdtd_result/page_28/img/eeLarge/img_3.jpg\n這張圖片展示了一個三維曲面圖，並且包含一些文字說明。曲面圖的底部是一個網格，顯示了X和Y軸的數值範圍，從0到60。曲面圖的形狀類似於一個高斯分布，顯示了一個中心峰值。\n\n圖片中的文字說明如下：\n\n- \"No Bright Defective Pixels – Need at least one failing 'Seed pixel'\"，這表示沒有亮度缺陷的像素，至少需要一個失效的“種子像素”。\n- \"Bright Seed Th = 5.5 sigma\"，這表示亮度種子閾值為5.5個標準差。\n- \"Bright Body Threshold = 3 sigma\"，這表示亮度主體閾值為3個標準差。\n- \"All pixels are Under Bright Seed Threshold\"，這表示所有像素都在亮度種子閾值之下。\n\n這些文字和圖表似乎是在描述某種像素亮度檢測或分析的標準，其中使用標準差作為閾值來判斷像素是否存在亮度缺陷。圖表的版權屬於Camtek Ltd，並標註了2017年。\n### 4. /rdtd_result/page_28/img/eeMedian/img_.jpg\n這是一個三維圖形，展示了一個高斯分布的曲面。圖中包含以下資訊：\n\n1. **標題**：圖的上方有一段文字說明：「No Bright Defective Pixels – Need at least one failing 'Seed pixel'」，這表示沒有亮的缺陷像素，至少需要一個失效的「種子像素」。\n\n2. **曲面圖**：圖中顯示了一個三維的高斯分布曲面，顏色從藍色到紅色漸變，表示不同的值。\n\n3. **閾值線**：\n   - **Bright Seed Threshold**：圖中有一條紅色的水平線，標記為「Bright Seed Th = 5.5 sigma」，表示亮種子閾值為5.5個標準差。\n   - **Bright Body Threshold**：圖中有一條藍色的水平線，標記為「Bright Body Threshold = 3 sigma」，表示亮體閾值為3個標準差。\n\n4. **文字說明**：在曲面圖的右側，有一段文字說明「All pixels are Under Bright Seed Threshold」，表示所有像素都在亮種子閾值以下。\n\n這個圖形可能用於說明在某種檢測或分析中，如何判定像素是否為亮缺陷像素，並且需要至少一個像素超過某個閾值（種子閾值）來判定為失效。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_28/img/eeLarge/img_.jpg",
+        "title": "三維曲面圖示亮度檢測標準",
+        "content": "這張圖片來自Camtek Ltd，標題為「DETECTION – NOT A DEFECT」，意指檢測但不是缺陷。圖片中展示了一個三維曲面圖，顯示像素亮度的分布情況。圖中有兩條水平線分別標示為「Bright Seed Th = 5.5 sigma」和「Bright Body Threshold = 3 sigma」，代表不同的亮度閾值。\n\n- 「Bright Seed Th = 5.5 sigma」：這條紅色水平線表示亮度的種子閾值，需至少有一個失效的「種子像素」才能被認定為亮度缺陷。\n- 「Bright Body Threshold = 3 sigma」：這條藍色水平線表示亮度的主體閾值。\n- 曲面圖上方的文字「No Bright Defective Pixels – Need at least one failing 'Seed pixel'」表示沒有亮度缺陷像素，需至少有一個失效的「種子像素」。\n- 曲面圖中間的文字「All pixels are Under Bright Seed Threshold」表示所有像素的亮度都低於亮度種子閾值。\n\n整體來看，這張圖片用來說明在檢測過程中，像素亮度未超過設定的種子閾值，因此不被視為缺陷。圖片右下角有版權信息「Copyright of Camtek Ltd © 2017. All rights reserved」。"
+      },
+      {
+        "path": "rdtd_result/page_28/img/eeLarge/img_2.jpg",
+        "title": "三維像素亮度分佈與閾值分析",
+        "content": "這是一個三維圖形，展示了與像素亮度相關的數據。圖中有一個三維曲面，顯示出一個中心高峰，周圍逐漸降低的形狀，類似於一個鐘形曲線。這個圖形用來表示像素亮度的分佈。\n\n圖的上方有一段文字說明：「No Bright Defective Pixels – Need at least one failing 'Seed pixel'」，這意味著在這個情況下，沒有亮度缺陷的像素，至少需要一個失效的「種子像素」。\n\n圖中有兩條水平線：\n1. 紅色水平線標示為「Bright Seed Th = 5.5 sigma」，表示亮度種子閾值為5.5個標準差。\n2. 藍色水平線標示為「Bright Body Threshold = 3 sigma」，表示亮度體閾值為3個標準差。\n\n在圖的右側，有一段文字說明：「All pixels are Under Bright Seed Threshold」，表示所有像素的亮度都在亮度種子閾值以下。\n\n圖的左下角有版權信息：「Copyright of Camtek Ltd © 2017. All rights reserved」，表明這個圖形的版權歸Camtek Ltd所有，並且是2017年的作品。"
+      },
+      {
+        "path": "rdtd_result/page_28/img/eeLarge/img_3.jpg",
+        "title": "三維曲面圖像素亮度檢測標準分析",
+        "content": "這張圖片展示了一個三維曲面圖，並且包含一些文字說明。曲面圖的底部是一個網格，顯示了X和Y軸的數值範圍，從0到60。曲面圖的形狀類似於一個高斯分布，顯示了一個中心峰值。\n\n圖片中的文字說明如下：\n\n- \"No Bright Defective Pixels – Need at least one failing 'Seed pixel'\"，這表示沒有亮度缺陷的像素，至少需要一個失效的“種子像素”。\n- \"Bright Seed Th = 5.5 sigma\"，這表示亮度種子閾值為5.5個標準差。\n- \"Bright Body Threshold = 3 sigma\"，這表示亮度主體閾值為3個標準差。\n- \"All pixels are Under Bright Seed Threshold\"，這表示所有像素都在亮度種子閾值之下。\n\n這些文字和圖表似乎是在描述某種像素亮度檢測或分析的標準，其中使用標準差作為閾值來判斷像素是否存在亮度缺陷。圖表的版權屬於Camtek Ltd，並標註了2017年。"
+      },
+      {
+        "path": "rdtd_result/page_28/img/eeMedian/img_.jpg",
+        "title": "高斯分布曲面圖示亮像素閾值分析",
+        "content": "這是一個三維圖形，展示了一個高斯分布的曲面。圖中包含以下資訊：\n\n1. **標題**：圖的上方有一段文字說明：「No Bright Defective Pixels – Need at least one failing 'Seed pixel'」，這表示沒有亮的缺陷像素，至少需要一個失效的「種子像素」。\n\n2. **曲面圖**：圖中顯示了一個三維的高斯分布曲面，顏色從藍色到紅色漸變，表示不同的值。\n\n3. **閾值線**：\n   - **Bright Seed Threshold**：圖中有一條紅色的水平線，標記為「Bright Seed Th = 5.5 sigma」，表示亮種子閾值為5.5個標準差。\n   - **Bright Body Threshold**：圖中有一條藍色的水平線，標記為「Bright Body Threshold = 3 sigma」，表示亮體閾值為3個標準差。\n\n4. **文字說明**：在曲面圖的右側，有一段文字說明「All pixels are Under Bright Seed Threshold」，表示所有像素都在亮種子閾值以下。\n\n這個圖形可能用於說明在某種檢測或分析中，如何判定像素是否為亮缺陷像素，並且需要至少一個像素超過某個閾值（種子閾值）來判定為失效。"
+      }
+    ]
+  },
+  "Page 29": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 29\nDETECTION – DEFECT SAMPLE",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \n29  \n檢測 – 缺陷樣本",
+    "image": "### 1. /rdtd_result/page_29/img/dsfig/img_.jpg\n這張圖片包含兩個圖表和一些文字說明。\n\n左側的圖表是一個三維曲面圖，顯示了一個高斯分布的三維視覺化。曲面圖的底部是xy平面，範圍從-4到4，顯示了一個中心高起的山峰，顏色從藍色到粉紅色漸變，代表不同的高度。\n\n右側的圖表是一個二維密度圖，顯示了一個橢圓形的亮區域，周圍是深紫色的背景。這個亮區域的中心最亮，向外逐漸變暗。\n\n文字說明部分：\n- \"Bright Seed Th = 5.5 sigma Contrast part of the defect\"：這段文字用紅色箭頭指向二維密度圖中最亮的部分，表示這是缺陷的對比部分，亮度超過5.5個標準差。\n- \"Bright Body Threshold = 3 sigma Non-Contrast part of the defect\"：這段文字用藍色箭頭指向二維密度圖中較亮但不如中心亮的部分，表示這是缺陷的非對比部分，亮度超過3個標準差。\n- \"Normal Pixels < 1 sigma\"：這段文字用綠色箭頭指向二維密度圖中深紫色的背景部分，表示這些是正常像素，亮度低於1個標準差。\n\n整體來看，這張圖片似乎是在說明如何根據亮度的標準差來區分圖像中的缺陷和正常部分。\n### 2. /rdtd_result/page_29/img/dsfig/img_2.jpg\n這是一個三維曲面圖，顯示了一個三維函數的圖形。圖中有三個坐標軸，分別標記為x、y和z。x和y軸的範圍從-4到4，而z軸的範圍從0到0.4。曲面圖的顏色從藍色到粉紅色漸變，顯示了不同的高度值。曲面呈現出一個山峰狀的形狀，中心位置的高度最高，隨著x和y值的增加或減少，高度逐漸降低。這種圖形通常用於顯示二元函數的行為和趨勢。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_29/img/dsfig/img_.jpg",
+        "title": "三維高斯分布與二維密度圖缺陷分析",
+        "content": "這張圖片包含兩個圖表和一些文字說明。\n\n左側的圖表是一個三維曲面圖，顯示了一個高斯分布的三維視覺化。曲面圖的底部是xy平面，範圍從-4到4，顯示了一個中心高起的山峰，顏色從藍色到粉紅色漸變，代表不同的高度。\n\n右側的圖表是一個二維密度圖，顯示了一個橢圓形的亮區域，周圍是深紫色的背景。這個亮區域的中心最亮，向外逐漸變暗。\n\n文字說明部分：\n- \"Bright Seed Th = 5.5 sigma Contrast part of the defect\"：這段文字用紅色箭頭指向二維密度圖中最亮的部分，表示這是缺陷的對比部分，亮度超過5.5個標準差。\n- \"Bright Body Threshold = 3 sigma Non-Contrast part of the defect\"：這段文字用藍色箭頭指向二維密度圖中較亮但不如中心亮的部分，表示這是缺陷的非對比部分，亮度超過3個標準差。\n- \"Normal Pixels < 1 sigma\"：這段文字用綠色箭頭指向二維密度圖中深紫色的背景部分，表示這些是正常像素，亮度低於1個標準差。\n\n整體來看，這張圖片似乎是在說明如何根據亮度的標準差來區分圖像中的缺陷和正常部分。"
+      },
+      {
+        "path": "rdtd_result/page_29/img/dsfig/img_2.jpg",
+        "title": "三維函數曲面圖展示高度變化",
+        "content": "這是一個三維曲面圖，顯示了一個三維函數的圖形。圖中有三個坐標軸，分別標記為x、y和z。x和y軸的範圍從-4到4，而z軸的範圍從0到0.4。曲面圖的顏色從藍色到粉紅色漸變，顯示了不同的高度值。曲面呈現出一個山峰狀的形狀，中心位置的高度最高，隨著x和y值的增加或減少，高度逐漸降低。這種圖形通常用於顯示二元函數的行為和趨勢。"
+      }
+    ]
+  },
+  "Page 31": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 31\nWHAT IS UNIFORM SURFACE",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n31  \n什麼是 UNIFORM SURFACE",
+    "image": "### 1. /rdtd_result/page_31/img/dsfig/img_.jpg\n這張圖片展示了兩個圖表和一個中間的灰色物體，可能是某種材料或表面。左側的圖表標題為“Uniform”，右側的圖表標題為“Non-Uniform”。這兩個圖表似乎是直方圖或某種數據分佈圖。\n\n- 左側的“Uniform”圖表顯示了一個主要集中在64附近的數據峰值，這表明數據分佈相對集中且一致。\n- 右側的“Non-Uniform”圖表顯示了兩個明顯的數據峰值，分佈在不同的區域，這表明數據分佈不均勻。\n\n中間的灰色物體被兩條紅色的線框標記，這些線框指向兩個圖表，可能表示這個物體的不同部分或特性對應於兩種不同的數據分佈。這可能是在展示材料或表面的一致性和不一致性。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_31/img/dsfig/img_.jpg",
+        "title": "材料表面一致性與不一致性分析",
+        "content": "這張圖片展示了兩個圖表和一個中間的灰色物體，可能是某種材料或表面。左側的圖表標題為“Uniform”，右側的圖表標題為“Non-Uniform”。這兩個圖表似乎是直方圖或某種數據分佈圖。\n\n- 左側的“Uniform”圖表顯示了一個主要集中在64附近的數據峰值，這表明數據分佈相對集中且一致。\n- 右側的“Non-Uniform”圖表顯示了兩個明顯的數據峰值，分佈在不同的區域，這表明數據分佈不均勻。\n\n中間的灰色物體被兩條紅色的線框標記，這些線框指向兩個圖表，可能表示這個物體的不同部分或特性對應於兩種不同的數據分佈。這可能是在展示材料或表面的一致性和不一致性。"
+      }
+    ]
+  },
+  "Page 32": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 32\nUNIFORM SURFACE INSPECTION",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \n32  \n均勻表面檢測",
+    "image": "### 1. /rdtd_result/page_32/img/dsfig/img_.jpg\n這張圖片包含兩個圖表，分別展示了\"Defect is In Range\"和\"Defect Is Out Of Range\"的情況。\n\n左側圖表標題為\"Defect is In Range\"。圖表中有兩個主要的峰值，分別位於大約20,000和30,000的水平線上。圖中用綠色箭頭標示了\"Good GL\"的範圍，這些箭頭指向兩個峰值，表示這些範圍內的數值被認為是良好的。紅色箭頭標示了\"Defective GL\"，位於兩個峰值之間，表示這個範圍內的數值被認為是有缺陷的。\n\n右側圖表標題為\"Defect Is Out Of Range\"。這個圖表中只有一個主要的峰值，位於大約30,000的水平線上。綠色箭頭標示了\"Good GL\"，位於峰值的中心，表示這個範圍內的數值被認為是良好的。紅色箭頭標示了\"Defective GL\"，分別位於峰值的左側和右側，表示這些範圍內的數值被認為是有缺陷的。\n\n這兩個圖表通過不同的箭頭顏色和方向，展示了在不同情況下，良好和有缺陷的灰階值（GL）的範圍。\n### 2. /rdtd_result/page_32/img/dsfig/img_2.jpg\n這張圖片是一個圖表，顯示了灰度級（GL）的分佈情況。圖表的標題是“Defect is In Range”，表示缺陷在某個範圍內。\n\n- 圖表的橫軸代表灰度級（GL），範圍從0到128。\n- 縱軸代表某種計量值，範圍從0到40000。\n- 圖表中有兩個主要的峰值，分別標示為“Good GL”，用綠色箭頭指示，表示這些範圍內的灰度級是良好的。\n- 中間有一個區域標示為“Defective GL”，用紅色箭頭指示，表示這些範圍內的灰度級是有缺陷的。\n- “Defective GL”區域用粉紅色的垂直線標示，位於兩個“Good GL”區域之間。\n\n整體來看，這個圖表用來區分良好和有缺陷的灰度級範圍，並指出缺陷的範圍。\n### 3. /rdtd_result/page_32/img/dsfig/img_3.jpg\n這張圖片是一個圖表，顯示了某種測量的數據分佈。圖表的標題是“Defect is In Range”，表示缺陷在某個範圍內。\n\n- 橫軸（X軸）範圍從0到128，代表某種測量的刻度。\n- 縱軸（Y軸）範圍從0到40000，代表測量的數值或頻率。\n- 圖中有兩個主要的峰值，分別標示為“Good GL”和“Defective GL”。\n  - 左側的峰值被標示為“Good GL”，用綠色箭頭指示，表示這部分的測量值是良好的。\n  - 中間的區域被標示為“Defective GL”，用紅色箭頭指示，表示這部分的測量值是有缺陷的。\n  - 右側的峰值再次被標示為“Good GL”，用綠色箭頭指示，表示這部分的測量值也是良好的。\n\n圖表中間有一條粉紅色的垂直線，可能用來分隔“Defective GL”區域，強調這部分的數據範圍。整體來看，圖表用來展示某種測量中良好與有缺陷的數據分佈情況。\n### 4. /rdtd_result/page_32/img/dsfig/img_4.jpg\n這張圖片是一個圖表，顯示了灰度級（GL）分佈的情況。圖表的橫軸代表灰度級（GL），範圍從0到128，縱軸代表某種計量值，範圍從0到40000。\n\n圖表中有三個主要區域：\n\n1. **Good GL（左側）**：在圖表的左側，有一個峰值，標記為“Good GL”，用綠色箭頭指示，表示這個區域的灰度級是良好的。\n\n2. **Defective GL（中間）**：在圖表的中間，有一個較小的峰值，標記為“Defective GL”，用紅色箭頭指示，表示這個區域的灰度級是有缺陷的。這個區域被粉紅色的垂直線框住。\n\n3. **Good GL（右側）**：在圖表的右側，有另一個峰值，標記為“Good GL”，用綠色箭頭指示，表示這個區域的灰度級也是良好的。\n\n圖表的標題“Defect is In Range”用紫色字體顯示，表示缺陷在某個範圍內。這可能是在檢測或分析某種材料或產品的灰度級分佈，以確定哪些部分是良好的，哪些部分是有缺陷的。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_32/img/dsfig/img_.jpg",
+        "title": "圖表分析：灰階值範圍與缺陷判定",
+        "content": "這張圖片包含兩個圖表，分別展示了\"Defect is In Range\"和\"Defect Is Out Of Range\"的情況。\n\n左側圖表標題為\"Defect is In Range\"。圖表中有兩個主要的峰值，分別位於大約20,000和30,000的水平線上。圖中用綠色箭頭標示了\"Good GL\"的範圍，這些箭頭指向兩個峰值，表示這些範圍內的數值被認為是良好的。紅色箭頭標示了\"Defective GL\"，位於兩個峰值之間，表示這個範圍內的數值被認為是有缺陷的。\n\n右側圖表標題為\"Defect Is Out Of Range\"。這個圖表中只有一個主要的峰值，位於大約30,000的水平線上。綠色箭頭標示了\"Good GL\"，位於峰值的中心，表示這個範圍內的數值被認為是良好的。紅色箭頭標示了\"Defective GL\"，分別位於峰值的左側和右側，表示這些範圍內的數值被認為是有缺陷的。\n\n這兩個圖表通過不同的箭頭顏色和方向，展示了在不同情況下，良好和有缺陷的灰階值（GL）的範圍。"
+      },
+      {
+        "path": "rdtd_result/page_32/img/dsfig/img_2.jpg",
+        "title": "灰度級分佈：良好與缺陷範圍分析",
+        "content": "這張圖片是一個圖表，顯示了灰度級（GL）的分佈情況。圖表的標題是“Defect is In Range”，表示缺陷在某個範圍內。\n\n- 圖表的橫軸代表灰度級（GL），範圍從0到128。\n- 縱軸代表某種計量值，範圍從0到40000。\n- 圖表中有兩個主要的峰值，分別標示為“Good GL”，用綠色箭頭指示，表示這些範圍內的灰度級是良好的。\n- 中間有一個區域標示為“Defective GL”，用紅色箭頭指示，表示這些範圍內的灰度級是有缺陷的。\n- “Defective GL”區域用粉紅色的垂直線標示，位於兩個“Good GL”區域之間。\n\n整體來看，這個圖表用來區分良好和有缺陷的灰度級範圍，並指出缺陷的範圍。"
+      },
+      {
+        "path": "rdtd_result/page_32/img/dsfig/img_3.jpg",
+        "title": "缺陷範圍內數據分佈圖表分析",
+        "content": "這張圖片是一個圖表，顯示了某種測量的數據分佈。圖表的標題是“Defect is In Range”，表示缺陷在某個範圍內。\n\n- 橫軸（X軸）範圍從0到128，代表某種測量的刻度。\n- 縱軸（Y軸）範圍從0到40000，代表測量的數值或頻率。\n- 圖中有兩個主要的峰值，分別標示為“Good GL”和“Defective GL”。\n  - 左側的峰值被標示為“Good GL”，用綠色箭頭指示，表示這部分的測量值是良好的。\n  - 中間的區域被標示為“Defective GL”，用紅色箭頭指示，表示這部分的測量值是有缺陷的。\n  - 右側的峰值再次被標示為“Good GL”，用綠色箭頭指示，表示這部分的測量值也是良好的。\n\n圖表中間有一條粉紅色的垂直線，可能用來分隔“Defective GL”區域，強調這部分的數據範圍。整體來看，圖表用來展示某種測量中良好與有缺陷的數據分佈情況。"
+      },
+      {
+        "path": "rdtd_result/page_32/img/dsfig/img_4.jpg",
+        "title": "灰度級分佈圖：缺陷範圍分析",
+        "content": "這張圖片是一個圖表，顯示了灰度級（GL）分佈的情況。圖表的橫軸代表灰度級（GL），範圍從0到128，縱軸代表某種計量值，範圍從0到40000。\n\n圖表中有三個主要區域：\n\n1. **Good GL（左側）**：在圖表的左側，有一個峰值，標記為“Good GL”，用綠色箭頭指示，表示這個區域的灰度級是良好的。\n\n2. **Defective GL（中間）**：在圖表的中間，有一個較小的峰值，標記為“Defective GL”，用紅色箭頭指示，表示這個區域的灰度級是有缺陷的。這個區域被粉紅色的垂直線框住。\n\n3. **Good GL（右側）**：在圖表的右側，有另一個峰值，標記為“Good GL”，用綠色箭頭指示，表示這個區域的灰度級也是良好的。\n\n圖表的標題“Defect is In Range”用紫色字體顯示，表示缺陷在某個範圍內。這可能是在檢測或分析某種材料或產品的灰度級分佈，以確定哪些部分是良好的，哪些部分是有缺陷的。"
+      }
+    ]
+  },
+  "Page 33": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 33\nUNIFORM SURFACE INSPECTION – OUT OF RANGE",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n33  \n均勻表面檢查 – 超出範圍",
+    "image": "### 1. /rdtd_result/page_33/img/dstable/img_.jpg\n這張圖片顯示了一個用於設定和調整參數的用戶界面，標題為「Uniform Surface」。界面中列出了多個參數，每個參數旁邊都有一個滑動條和數值框，用於調整和顯示當前的設定值。以下是界面中列出的參數及其當前設定值：\n\n1. **Filtering - Min Defect Area - Bright {area, μ}**: 設定值為869,690.43。\n2. **Filtering - Min Defect Width - Bright**: 設定值為1.20。\n3. **Filtering - Min Defect Length - Bright {μ}**: 設定值為29.49。\n4. **Contrast Upper value - Bright**: 設定值為150.00。\n5. **Filtering - Min Defect Area - Dark {area, μ}**: 設定值為869,690.43。\n6. **Filtering - Min Defect Width - Dark**: 設定值為1.20。\n7. **Filtering - Min Defect Length - Dark {μ}**: 設定值為29.49。\n8. **Contrast lower value - Dark**: 設定值為30.00。\n9. **Clustering Candidate Area {area, μ}**: 設定值為0.00。\n10. **Clustering Candidate Diameter {μ}**: 設定值為0.00。\n11. **Clustering Distance {μ}**: 設定值為0.00。\n12. **Adaptive Histogram Mode**: 設定值為0.00。\n13. **Elongation**: 設定值為0.00。\n14. **Rich Events Min Area {area, μ}**: 設定值為0.00。\n15. **Rich Events Cluster - Max Distance {μ}**: 設定值為0.00。\n16. **Rich Events Cluster Unite Polarities**: 這是一個勾選框，目前未勾選。\n\n此外，界面底部還有兩個下拉選單：\n- **Wafer Region**: 當前選擇為「Default Region」。\n- **Classification**: 當前選擇為「-」。\n\n每個參數旁邊都有一個問號圖標，可能用於提供幫助或更多資訊。界面設計以不同顏色標示各個參數，可能用於區分不同類型的設定。\n### 2. /rdtd_result/page_33/img/eeLarge/img_.jpg\n這張圖片顯示了一個名為「UNIFORM SURFACE INSPECTION – OUT OF RANGE」的界面，可能是用於檢查表面缺陷的工具。界面左側列出了多個檢測參數，每個參數旁邊都有一個滑動條和數值顯示，右側有一個問號圖標，可能用於提供幫助或更多資訊。以下是列出的參數：\n\n1. Filtering - Min Defect Area - Bright {area, μ}: 設定值為869,690.43。\n2. Filtering - Min Defect Width - Bright: 設定值為1.20。\n3. Filtering - Min Defect Length - Bright {μ}: 設定值為29.49。\n4. Contrast Upper value - Bright: 設定值為150.00。\n5. Filtering - Min Defect Area - Dark {area, μ}: 設定值為869,690.43。\n6. Filtering - Min Defect Width - Dark: 設定值為1.20。\n7. Filtering - Min Defect Length - Dark {μ}: 設定值為29.49。\n8. Contrast lower value - Dark: 設定值為30.00。\n9. Clustering Candidate Area {area, μ}: 設定值為0.00。\n10. Clustering Candidate Diameter {μ}: 設定值為0.00。\n11. Clustering Distance {μ}: 設定值為0.00。\n12. Adaptive Histogram Mode: 設定值為0.00。\n13. Elongation: 設定值為0.00。\n14. Rich Events Min Area {area, μ}: 設定值為0.00。\n15. Rich Events Cluster - Max Distance {μ}: 設定值為0.00。\n16. Rich Events Cluster Unite Polarities: 沒有設定值。\n17. Wafer Region: 下拉選單顯示「Default Region」。\n18. Classification: 下拉選單顯示「-」。\n\n圖片右上角有Camtek公司的標誌，底部有版權聲明「Copyright © Camtek Ltd © 2017. All rights reserved」。頁面右下角標示頁碼「33」。\n### 3. /rdtd_result/page_33/img/eeSmall/img_.jpg\n這是一個商標或品牌標識圖片。圖片中包含一個圖形和文字。圖形部分由兩個相互交疊的形狀組成，左側是綠色的葉片形狀，右側是藍色的圓形。這兩個形狀的交疊部分形成了一個類似眼睛的形狀。圖形右側是文字“Camtek”，字體為無襯線，顏色是深綠色。背景是淺色，可能是米色或白色。這個標識可能代表一家名為Camtek的公司或品牌。\n### 4. /rdtd_result/page_33/img/eeSmall/img_2.jpg\n這是一個企業標誌圖片。標誌由兩個主要部分組成：一個圖形和文字。圖形部分是一個圓形的設計，包含不同深淺的綠色和藍色，形成一個三維效果的形狀。這個形狀看起來像是由兩個相互交疊的部分組成，可能象徵著技術或創新。文字部分是“Camtek”，使用了一種現代感的字體，顏色為綠色，與圖形的顏色相匹配。整體設計簡潔且具有現代感，可能代表著Camtek公司在技術或電子領域的品牌形象。\n### 5. /rdtd_result/page_33/img/table/img_.jpg\n這張圖片顯示了兩個下拉選單的界面。第一個選單標示為「Default Region」，表示用戶可以選擇預設的地區。第二個選單目前顯示為「-」，可能表示尚未選擇任何選項或是選單中沒有可選擇的項目。每個選單右側都有一個向下的箭頭，提示用戶可以點擊以查看更多選項。背景是深色的，選單的文字是白色的，這樣的設計使文字在背景上顯得清晰可見。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_33/img/dstable/img_.jpg",
+        "title": "用戶界面參數調整與設定概覽",
+        "content": "這張圖片顯示了一個用於設定和調整參數的用戶界面，標題為「Uniform Surface」。界面中列出了多個參數，每個參數旁邊都有一個滑動條和數值框，用於調整和顯示當前的設定值。以下是界面中列出的參數及其當前設定值：\n\n1. **Filtering - Min Defect Area - Bright {area, μ}**: 設定值為869,690.43。\n2. **Filtering - Min Defect Width - Bright**: 設定值為1.20。\n3. **Filtering - Min Defect Length - Bright {μ}**: 設定值為29.49。\n4. **Contrast Upper value - Bright**: 設定值為150.00。\n5. **Filtering - Min Defect Area - Dark {area, μ}**: 設定值為869,690.43。\n6. **Filtering - Min Defect Width - Dark**: 設定值為1.20。\n7. **Filtering - Min Defect Length - Dark {μ}**: 設定值為29.49。\n8. **Contrast lower value - Dark**: 設定值為30.00。\n9. **Clustering Candidate Area {area, μ}**: 設定值為0.00。\n10. **Clustering Candidate Diameter {μ}**: 設定值為0.00。\n11. **Clustering Distance {μ}**: 設定值為0.00。\n12. **Adaptive Histogram Mode**: 設定值為0.00。\n13. **Elongation**: 設定值為0.00。\n14. **Rich Events Min Area {area, μ}**: 設定值為0.00。\n15. **Rich Events Cluster - Max Distance {μ}**: 設定值為0.00。\n16. **Rich Events Cluster Unite Polarities**: 這是一個勾選框，目前未勾選。\n\n此外，界面底部還有兩個下拉選單：\n- **Wafer Region**: 當前選擇為「Default Region」。\n- **Classification**: 當前選擇為「-」。\n\n每個參數旁邊都有一個問號圖標，可能用於提供幫助或更多資訊。界面設計以不同顏色標示各個參數，可能用於區分不同類型的設定。"
+      },
+      {
+        "path": "rdtd_result/page_33/img/eeLarge/img_.jpg",
+        "title": "表面檢測工具界面參數設定概覽",
+        "content": "這張圖片顯示了一個名為「UNIFORM SURFACE INSPECTION – OUT OF RANGE」的界面，可能是用於檢查表面缺陷的工具。界面左側列出了多個檢測參數，每個參數旁邊都有一個滑動條和數值顯示，右側有一個問號圖標，可能用於提供幫助或更多資訊。以下是列出的參數：\n\n1. Filtering - Min Defect Area - Bright {area, μ}: 設定值為869,690.43。\n2. Filtering - Min Defect Width - Bright: 設定值為1.20。\n3. Filtering - Min Defect Length - Bright {μ}: 設定值為29.49。\n4. Contrast Upper value - Bright: 設定值為150.00。\n5. Filtering - Min Defect Area - Dark {area, μ}: 設定值為869,690.43。\n6. Filtering - Min Defect Width - Dark: 設定值為1.20。\n7. Filtering - Min Defect Length - Dark {μ}: 設定值為29.49。\n8. Contrast lower value - Dark: 設定值為30.00。\n9. Clustering Candidate Area {area, μ}: 設定值為0.00。\n10. Clustering Candidate Diameter {μ}: 設定值為0.00。\n11. Clustering Distance {μ}: 設定值為0.00。\n12. Adaptive Histogram Mode: 設定值為0.00。\n13. Elongation: 設定值為0.00。\n14. Rich Events Min Area {area, μ}: 設定值為0.00。\n15. Rich Events Cluster - Max Distance {μ}: 設定值為0.00。\n16. Rich Events Cluster Unite Polarities: 沒有設定值。\n17. Wafer Region: 下拉選單顯示「Default Region」。\n18. Classification: 下拉選單顯示「-」。\n\n圖片右上角有Camtek公司的標誌，底部有版權聲明「Copyright © Camtek Ltd © 2017. All rights reserved」。頁面右下角標示頁碼「33」。"
+      },
+      {
+        "path": "rdtd_result/page_33/img/eeSmall/img_.jpg",
+        "title": "Camtek品牌標識設計描述",
+        "content": "這是一個商標或品牌標識圖片。圖片中包含一個圖形和文字。圖形部分由兩個相互交疊的形狀組成，左側是綠色的葉片形狀，右側是藍色的圓形。這兩個形狀的交疊部分形成了一個類似眼睛的形狀。圖形右側是文字“Camtek”，字體為無襯線，顏色是深綠色。背景是淺色，可能是米色或白色。這個標識可能代表一家名為Camtek的公司或品牌。"
+      },
+      {
+        "path": "rdtd_result/page_33/img/eeSmall/img_2.jpg",
+        "title": "Camtek公司現代技術品牌標誌设计",
+        "content": "這是一個企業標誌圖片。標誌由兩個主要部分組成：一個圖形和文字。圖形部分是一個圓形的設計，包含不同深淺的綠色和藍色，形成一個三維效果的形狀。這個形狀看起來像是由兩個相互交疊的部分組成，可能象徵著技術或創新。文字部分是“Camtek”，使用了一種現代感的字體，顏色為綠色，與圖形的顏色相匹配。整體設計簡潔且具有現代感，可能代表著Camtek公司在技術或電子領域的品牌形象。"
+      },
+      {
+        "path": "rdtd_result/page_33/img/table/img_.jpg",
+        "title": "深色界面中的雙選單設計",
+        "content": "這張圖片顯示了兩個下拉選單的界面。第一個選單標示為「Default Region」，表示用戶可以選擇預設的地區。第二個選單目前顯示為「-」，可能表示尚未選擇任何選項或是選單中沒有可選擇的項目。每個選單右側都有一個向下的箭頭，提示用戶可以點擊以查看更多選項。背景是深色的，選單的文字是白色的，這樣的設計使文字在背景上顯得清晰可見。"
+      }
+    ]
+  },
+  "Page 34": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 34\nUNIFORM SURFACE INSPECTION – IN RANGE",
+    "translated_text": "Camtek Ltd© 版權所有 2017。保留所有權利  \nCamtek Ltd© 版權所有 2017。保留所有權利  \nCamtek Ltd© 版權所有 2017。保留所有權利  \n34  \n均勻表面檢查 – 在範圍內",
+    "image": "### 1. /rdtd_result/page_34/img/dstable/img_.jpg\n這是一個用於檢測和分類污漬的設置界面截圖。界面標題為“Stain on Uniform”，並且有一個勾選框表示該功能已啟用。界面中列出了多個參數及其對應的數值，這些參數被分為兩個部分：分類（Classification）和檢測（Detection）。\n\n1. **分類（Classification）**：\n   - **Min. Defect Width**：最小缺陷寬度，設置為1.2。\n   - **Min. Defect Length**：最小缺陷長度，設置為10。\n   - **Discoloration Upper Value**：變色上限值，設置為120。\n   - **Discoloration Lower Value**：變色下限值，設置為60。\n\n2. **檢測（Detection）**：\n   - **Big Area Status {area}**：大面積狀態，設置為0。\n   - **Cluster Area {area}**：聚集區域，設置為0。\n   - **Cluster Distance**：聚集距離，設置為0。\n   - **Cluster Diameter**：聚集直徑，設置為0。\n   - **Adaptive Histogram Mode**：自適應直方圖模式，設置為0。\n   - **Adaptive range [%]**：自適應範圍百分比，設置為80。\n\n每個參數的背景色不同，可能用於區分不同類型的設置。界面右側有紅色箭頭和文字標註，指示哪些參數屬於分類，哪些屬於檢測。\n### 2. /rdtd_result/page_34/img/eeLarge/img_.jpg\n這張圖片展示了一個關於「均勻表面檢查」的設定界面，標題為「UNIFORM SURFACE INSPECTION – IN RANGE」。界面中列出了多個參數及其對應的數值，這些參數用於檢測和分類表面缺陷。界面中的參數和數值如下：\n\n1. **Min. Defect Width**：1.2\n2. **Min. Defect Length**：10\n3. **Discoloration Upper Value**：120\n4. **Discoloration Lower Value**：60\n5. **Big Area Status {area}**：0\n6. **Cluster Area {area}**：0\n7. **Cluster Distance**：0\n8. **Cluster Diameter**：0\n9. **Adaptive Histogram Mode**：0\n10. **Adaptive range [%]**：80\n\n界面右側有標註，將「Min. Defect Width」和「Min. Defect Length」歸類為「Classification」，而「Discoloration Upper Value」和「Discoloration Lower Value」歸類為「Detection」。\n\n圖片下方的文字進一步解釋了這些參數的意義：\n- **Min Defect Width / Length**：指的是被認為是缺陷的物體的最小尺寸。\n- **Discoloration Lower / Upper Values**：用於檢測灰度級在這些值之間的缺陷。\n### 3. /rdtd_result/page_34/img/eeMedian/img_.jpg\n這張圖片顯示了一行文字，內容是「UNIFORM SURFACE INSPECTION – IN RANGE」。文字使用深藍色字體，背景是淺色的。這行文字可能是指某種檢查或測試的狀態，表明表面檢查結果在預期範圍內。\n### 4. /rdtd_result/page_34/img/table/img_.jpg\n這張圖片顯示了一個名為「Stain on Uniform」的設定面板，包含多個參數及其對應的數值。每個參數和數值都被不同顏色的背景區分開來。以下是詳細的參數及其數值：\n\n1. **Min. Defect Width**：最小缺陷寬度，數值為1.2。\n2. **Min. Defect Length**：最小缺陷長度，數值為10。\n3. **Discoloration Upper Value**：變色上限值，數值為120。\n4. **Discoloration Lower Value**：變色下限值，數值為60。\n5. **Big Area Status {area}**：大面積狀態，數值為0。\n6. **Cluster Area {area}**：群集面積，數值為0。\n7. **Cluster Distance**：群集距離，數值為0。\n8. **Cluster Diameter**：群集直徑，數值為0。\n9. **Adaptive Histogram Mode**：自適應直方圖模式，數值為0。\n10. **Adaptive range [%]**：自適應範圍百分比，數值為80。\n\n這些參數可能用於分析或檢測制服上的污漬或缺陷，並且每個參數都有特定的數值設定以符合檢測需求。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_34/img/dstable/img_.jpg",
+        "title": "污漬檢測與分類設置界面概覽",
+        "content": "這是一個用於檢測和分類污漬的設置界面截圖。界面標題為“Stain on Uniform”，並且有一個勾選框表示該功能已啟用。界面中列出了多個參數及其對應的數值，這些參數被分為兩個部分：分類（Classification）和檢測（Detection）。\n\n1. **分類（Classification）**：\n   - **Min. Defect Width**：最小缺陷寬度，設置為1.2。\n   - **Min. Defect Length**：最小缺陷長度，設置為10。\n   - **Discoloration Upper Value**：變色上限值，設置為120。\n   - **Discoloration Lower Value**：變色下限值，設置為60。\n\n2. **檢測（Detection）**：\n   - **Big Area Status {area}**：大面積狀態，設置為0。\n   - **Cluster Area {area}**：聚集區域，設置為0。\n   - **Cluster Distance**：聚集距離，設置為0。\n   - **Cluster Diameter**：聚集直徑，設置為0。\n   - **Adaptive Histogram Mode**：自適應直方圖模式，設置為0。\n   - **Adaptive range [%]**：自適應範圍百分比，設置為80。\n\n每個參數的背景色不同，可能用於區分不同類型的設置。界面右側有紅色箭頭和文字標註，指示哪些參數屬於分類，哪些屬於檢測。"
+      },
+      {
+        "path": "rdtd_result/page_34/img/eeLarge/img_.jpg",
+        "title": "均勻表面檢查界面參數設定",
+        "content": "這張圖片展示了一個關於「均勻表面檢查」的設定界面，標題為「UNIFORM SURFACE INSPECTION – IN RANGE」。界面中列出了多個參數及其對應的數值，這些參數用於檢測和分類表面缺陷。界面中的參數和數值如下：\n\n1. **Min. Defect Width**：1.2\n2. **Min. Defect Length**：10\n3. **Discoloration Upper Value**：120\n4. **Discoloration Lower Value**：60\n5. **Big Area Status {area}**：0\n6. **Cluster Area {area}**：0\n7. **Cluster Distance**：0\n8. **Cluster Diameter**：0\n9. **Adaptive Histogram Mode**：0\n10. **Adaptive range [%]**：80\n\n界面右側有標註，將「Min. Defect Width」和「Min. Defect Length」歸類為「Classification」，而「Discoloration Upper Value」和「Discoloration Lower Value」歸類為「Detection」。\n\n圖片下方的文字進一步解釋了這些參數的意義：\n- **Min Defect Width / Length**：指的是被認為是缺陷的物體的最小尺寸。\n- **Discoloration Lower / Upper Values**：用於檢測灰度級在這些值之間的缺陷。"
+      },
+      {
+        "path": "rdtd_result/page_34/img/eeMedian/img_.jpg",
+        "title": "表面檢查結果在範圍內",
+        "content": "這張圖片顯示了一行文字，內容是「UNIFORM SURFACE INSPECTION – IN RANGE」。文字使用深藍色字體，背景是淺色的。這行文字可能是指某種檢查或測試的狀態，表明表面檢查結果在預期範圍內。"
+      },
+      {
+        "path": "rdtd_result/page_34/img/table/img_.jpg",
+        "title": "制服污漬檢測設定面板參數詳解",
+        "content": "這張圖片顯示了一個名為「Stain on Uniform」的設定面板，包含多個參數及其對應的數值。每個參數和數值都被不同顏色的背景區分開來。以下是詳細的參數及其數值：\n\n1. **Min. Defect Width**：最小缺陷寬度，數值為1.2。\n2. **Min. Defect Length**：最小缺陷長度，數值為10。\n3. **Discoloration Upper Value**：變色上限值，數值為120。\n4. **Discoloration Lower Value**：變色下限值，數值為60。\n5. **Big Area Status {area}**：大面積狀態，數值為0。\n6. **Cluster Area {area}**：群集面積，數值為0。\n7. **Cluster Distance**：群集距離，數值為0。\n8. **Cluster Diameter**：群集直徑，數值為0。\n9. **Adaptive Histogram Mode**：自適應直方圖模式，數值為0。\n10. **Adaptive range [%]**：自適應範圍百分比，數值為80。\n\n這些參數可能用於分析或檢測制服上的污漬或缺陷，並且每個參數都有特定的數值設定以符合檢測需求。"
+      }
+    ]
+  },
+  "Page 36": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 36\nLYNX PIXEL ALGORITHM",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \n36  \nLYNX PIXEL ALGORITHM",
+    "image": "### 1. /rdtd_result/page_36/img/eeLarge/img_.jpg\n這張圖片是一個關於「LYNX PIXEL ALGORITHM」的介紹幻燈片，背景為淺色，左上角有一個標題「LYNX PIXEL ALGORITHM」，字體為粗體深藍色。右上角有一個標誌，顯示為「Camtek」，這可能是公司的名稱或產品品牌。\n\n幻燈片的主要內容以項目符號的形式列出，描述了LYNX PIXEL ALGORITHM的特點和優勢：\n\n1. 能夠檢測低對比度缺陷，特別是在低曲率表面（如像素陣列）上。\n2. 不需要使用參考圖像，從而克服了如工藝變異、不均勻光照分佈等問題，這些問題限制了統一類別算法的使用。\n3. 該算法為像素創建了一個運行時參考（閾值），以便從框架內的信息中獲取。\n4. 優於SRD。\n5. 包含波形去除模塊。\n6. 包含專門的模塊，用於檢測碎片化的劃痕或延長的污漬。\n\n幻燈片的左下角有一行小字，標註為「Copyright of Camtek Ltd© 2017. All rights reserved」，這表示版權歸Camtek Ltd所有，並且保留所有權利。\n### 2. /rdtd_result/page_36/img/eeMedian/img_.jpg\n這張圖片包含了一系列關於某種檢測技術或算法的特點描述，具體內容如下：\n\n1. 該技術能夠檢測低曲率表面（如像素陣列）上的低對比度缺陷。\n2. 它不需要使用參考圖像，從而克服了如工藝變異、不均勻光照分佈等問題，這些問題限制了統一類算法的使用。\n3. 該算法在運行時為像素信息創建了一個參考（閾值）。\n4. 它優於SRD（可能是某種現有技術或算法的縮寫）。\n5. 包含波移除模塊。\n6. 包含專門用於檢測碎片化劃痕或延長污漬的模塊。\n\n這些描述表明該技術或算法專注於提高檢測精度和適應性，特別是在處理低對比度和不均勻光照的情況下。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_36/img/eeLarge/img_.jpg",
+        "title": "LYNX PIXEL ALGORITHM特點與優勢介紹",
+        "content": "這張圖片是一個關於「LYNX PIXEL ALGORITHM」的介紹幻燈片，背景為淺色，左上角有一個標題「LYNX PIXEL ALGORITHM」，字體為粗體深藍色。右上角有一個標誌，顯示為「Camtek」，這可能是公司的名稱或產品品牌。\n\n幻燈片的主要內容以項目符號的形式列出，描述了LYNX PIXEL ALGORITHM的特點和優勢：\n\n1. 能夠檢測低對比度缺陷，特別是在低曲率表面（如像素陣列）上。\n2. 不需要使用參考圖像，從而克服了如工藝變異、不均勻光照分佈等問題，這些問題限制了統一類別算法的使用。\n3. 該算法為像素創建了一個運行時參考（閾值），以便從框架內的信息中獲取。\n4. 優於SRD。\n5. 包含波形去除模塊。\n6. 包含專門的模塊，用於檢測碎片化的劃痕或延長的污漬。\n\n幻燈片的左下角有一行小字，標註為「Copyright of Camtek Ltd© 2017. All rights reserved」，這表示版權歸Camtek Ltd所有，並且保留所有權利。"
+      },
+      {
+        "path": "rdtd_result/page_36/img/eeMedian/img_.jpg",
+        "title": "低對比度缺陷檢測技術特點解析",
+        "content": "這張圖片包含了一系列關於某種檢測技術或算法的特點描述，具體內容如下：\n\n1. 該技術能夠檢測低曲率表面（如像素陣列）上的低對比度缺陷。\n2. 它不需要使用參考圖像，從而克服了如工藝變異、不均勻光照分佈等問題，這些問題限制了統一類算法的使用。\n3. 該算法在運行時為像素信息創建了一個參考（閾值）。\n4. 它優於SRD（可能是某種現有技術或算法的縮寫）。\n5. 包含波移除模塊。\n6. 包含專門用於檢測碎片化劃痕或延長污漬的模塊。\n\n這些描述表明該技術或算法專注於提高檢測精度和適應性，特別是在處理低對比度和不均勻光照的情況下。"
+      }
+    ]
+  },
+  "Page 37": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 37\nLYNX VS UNIFORM",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n37  \nLYNX VS UNIFORM",
+    "image": "### 1. /rdtd_result/page_37/img/eeLarge/img_.jpg\n這張圖片比較了LYNX和UNIFORM兩種方法在檢測表面缺陷時的效果。圖片左側展示了LYNX方法，右側展示了UNIFORM方法。\n\n- 左側圖示：\n  - 標題為「Surface」和「Defect」，顯示了一個表面和其上的缺陷。\n  - 圖片中有一個放大的紅色框，框內顯示了表面缺陷的細節。\n  - LYNX方法似乎能夠有效地隔離缺陷。\n\n- 右側圖示：\n  - 標題為「Uniform thresh」和「False Defects above thresh」，顯示了使用統一閾值方法時的結果。\n  - 圖片中有一個放大的紅色框，框內顯示了表面缺陷的細節。\n  - UNIFORM方法似乎在檢測缺陷時產生了誤報，標記了「False Defects above thresh」。\n\n圖片上方的文字說明「A Uniform threshold fails to isolate the defect without false detection」，指出統一閾值方法在檢測缺陷時可能會產生誤報，無法有效隔離缺陷。\n\n圖片右上角有Camtek公司的標誌，表明這張圖片可能是由Camtek公司製作的。圖片底部有一個編號「TD4M12100」。\n### 2. /rdtd_result/page_37/img/eeMedian/img_.jpg\n這張圖片展示了使用統一閾值（Uniform threshold）在檢測表面缺陷時的挑戰。圖片分為左右兩部分：\n\n1. **左側圖像**：\n   - 標題為「Surface」和「Defect」，顯示了一個三維表面模型，背景為藍色。\n   - 表面上有一個標記為「Defect」的區域，顯示出表面缺陷。\n   - 下方有一個放大的紅色框，詳細展示了缺陷的紋理。\n\n2. **右側圖像**：\n   - 標題為「Uniform thresh」，顯示了相同的三維表面模型。\n   - 標記為「False Defects above thresh」和「Defect」，指出使用統一閾值時，除了真實缺陷外，還檢測到了誤報的缺陷。\n   - 同樣有一個紅色框放大了缺陷區域的細節。\n\n整體來看，這張圖片說明了使用統一閾值在檢測表面缺陷時可能會導致誤報，無法準確隔離真實缺陷。圖片右下角有一個標識「TD4M12100」。\n### 3. /rdtd_result/page_37/img/eeMedian/img_2.jpg\n這張圖片展示了兩個三維表面圖，分別標示為 \"LYNX\" 和 \"UNIFORM\"，用於比較不同方法在檢測表面缺陷時的效果。\n\n左側的圖表標示為 \"Surface\" 和 \"Defect\"，顯示了一個表面和一個明顯的缺陷區域。這個圖表下方有一個放大的紅色框，顯示了缺陷的細節。\n\n右側的圖表標示為 \"Uniform thresh\" 和 \"False Defects above thresh\"，顯示了使用統一閾值方法時的結果。這個圖表中，除了明顯的缺陷外，還有一些被錯誤檢測為缺陷的區域。右側圖表下方也有一個放大的紅色框，顯示了這些錯誤檢測的細節。\n\n圖片上方的文字說明為 \"A Uniform threshold fails to isolate the defect without false detection.\"，意指使用統一閾值方法無法在不產生誤檢的情況下隔離缺陷。\n\n整體來看，這張圖片比較了兩種方法在檢測表面缺陷時的效果，強調了統一閾值方法可能會導致誤檢的問題。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_37/img/eeLarge/img_.jpg",
+        "title": "LYNX與UNIFORM表面缺陷檢測效果比較",
+        "content": "這張圖片比較了LYNX和UNIFORM兩種方法在檢測表面缺陷時的效果。圖片左側展示了LYNX方法，右側展示了UNIFORM方法。\n\n- 左側圖示：\n  - 標題為「Surface」和「Defect」，顯示了一個表面和其上的缺陷。\n  - 圖片中有一個放大的紅色框，框內顯示了表面缺陷的細節。\n  - LYNX方法似乎能夠有效地隔離缺陷。\n\n- 右側圖示：\n  - 標題為「Uniform thresh」和「False Defects above thresh」，顯示了使用統一閾值方法時的結果。\n  - 圖片中有一個放大的紅色框，框內顯示了表面缺陷的細節。\n  - UNIFORM方法似乎在檢測缺陷時產生了誤報，標記了「False Defects above thresh」。\n\n圖片上方的文字說明「A Uniform threshold fails to isolate the defect without false detection」，指出統一閾值方法在檢測缺陷時可能會產生誤報，無法有效隔離缺陷。\n\n圖片右上角有Camtek公司的標誌，表明這張圖片可能是由Camtek公司製作的。圖片底部有一個編號「TD4M12100」。"
+      },
+      {
+        "path": "rdtd_result/page_37/img/eeMedian/img_.jpg",
+        "title": "統一閾值檢測表面缺陷的挑戰",
+        "content": "這張圖片展示了使用統一閾值（Uniform threshold）在檢測表面缺陷時的挑戰。圖片分為左右兩部分：\n\n1. **左側圖像**：\n   - 標題為「Surface」和「Defect」，顯示了一個三維表面模型，背景為藍色。\n   - 表面上有一個標記為「Defect」的區域，顯示出表面缺陷。\n   - 下方有一個放大的紅色框，詳細展示了缺陷的紋理。\n\n2. **右側圖像**：\n   - 標題為「Uniform thresh」，顯示了相同的三維表面模型。\n   - 標記為「False Defects above thresh」和「Defect」，指出使用統一閾值時，除了真實缺陷外，還檢測到了誤報的缺陷。\n   - 同樣有一個紅色框放大了缺陷區域的細節。\n\n整體來看，這張圖片說明了使用統一閾值在檢測表面缺陷時可能會導致誤報，無法準確隔離真實缺陷。圖片右下角有一個標識「TD4M12100」。"
+      },
+      {
+        "path": "rdtd_result/page_37/img/eeMedian/img_2.jpg",
+        "title": "三維表面缺陷檢測方法比較",
+        "content": "這張圖片展示了兩個三維表面圖，分別標示為 \"LYNX\" 和 \"UNIFORM\"，用於比較不同方法在檢測表面缺陷時的效果。\n\n左側的圖表標示為 \"Surface\" 和 \"Defect\"，顯示了一個表面和一個明顯的缺陷區域。這個圖表下方有一個放大的紅色框，顯示了缺陷的細節。\n\n右側的圖表標示為 \"Uniform thresh\" 和 \"False Defects above thresh\"，顯示了使用統一閾值方法時的結果。這個圖表中，除了明顯的缺陷外，還有一些被錯誤檢測為缺陷的區域。右側圖表下方也有一個放大的紅色框，顯示了這些錯誤檢測的細節。\n\n圖片上方的文字說明為 \"A Uniform threshold fails to isolate the defect without false detection.\"，意指使用統一閾值方法無法在不產生誤檢的情況下隔離缺陷。\n\n整體來看，這張圖片比較了兩種方法在檢測表面缺陷時的效果，強調了統一閾值方法可能會導致誤檢的問題。"
+      }
+    ]
+  },
+  "Page 38": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 38\nLYNX VS UNIFORM",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \nCopyright of Camtek Ltd©  2017. All rights reserved  \n38  \nLYNX VS UNIFORM",
+    "image": "### 1. /rdtd_result/page_38/img/eeLarge/img_.jpg\n這張圖片來自Camtek公司，標題為「LYNX VS UNIFORM」。圖片展示了兩個3D表面圖，左側和右側分別代表不同的檢測方法。左側圖標示為「Surface」和「Defect」，顯示了一個表面和一個被標記為缺陷的區域。右側圖則標示為「Adaptive thresh」和「No False Defects above thresh」，顯示了一個自適應閾值的應用，並指出在此閾值之上沒有偽缺陷。\n\n每個3D圖下方都有一個放大的區域，左側放大圖顯示了表面紋理，而右側放大圖則顯示了缺陷的細節。這些圖示意了一種空間自適應閾值技術，能夠成功地隔離缺陷而不產生偽檢測。\n\n圖片的右上角有Camtek公司的標誌，左下角有版權聲明，標示為「Copyright of Camtek Ltd © 2017. All rights reserved」。右下角有一個標識碼「TD4M12100」。\n### 2. /rdtd_result/page_38/img/eeLarge/img_2.jpg\n這張圖片展示了LYNX與UNIFORM的比較，重點在於使用空間自適應閾值來成功隔離缺陷而不產生誤檢。圖片分為兩個部分：\n\n1. 左側圖示：\n   - 標題為“Surface”和“Defect”，分別用綠色和紅色字體標示。\n   - 圖中顯示了一個表面，其中有一個被標記為“Defect”的區域。\n   - 下方放大顯示了表面細節，呈現波浪狀的紋理。\n\n2. 右側圖示：\n   - 標題為“Adaptive thresh”和“No False Defects above thresh”，分別用藍色和綠色字體標示。\n   - 圖中顯示了一個表面，並標記了“Defect”區域。\n   - 下方放大顯示了表面細節，缺陷區域明顯突出。\n\n圖片的右上角有Camtek公司的標誌，底部有版權聲明“Copyright of Camtek Ltd © 2017. All rights reserved”。這張圖片旨在展示自適應閾值技術如何有效地識別缺陷而不產生誤檢。\n### 3. /rdtd_result/page_38/img/eeMedian/img_.jpg\n這張圖片展示了使用空間自適應閾值技術來成功隔離缺陷而不產生誤檢的效果。圖片分為左右兩部分：\n\n1. **左側圖像**：\n   - 顯示了一個三維表面模型，背景為藍色。\n   - 表面上有一個標記為“Surface”的區域，顏色較淺。\n   - 右側有一個標記為“Defect”的區域，顏色較深，表示缺陷。\n   - 下方放大框顯示了缺陷的細節，呈現出波浪狀的表面結構。\n\n2. **右側圖像**：\n   - 顯示了一個類似的三維表面模型，背景同樣為藍色。\n   - 表面上有一個標記為“Adaptive thresh”的區域，顏色較淺。\n   - 標記為“No False Defects above thresh”的文字表示在閾值之上沒有誤檢的缺陷。\n   - 右側同樣有一個標記為“Defect”的區域，顏色較深，表示缺陷。\n   - 下方放大框顯示了缺陷的細節，與左側圖像相似。\n\n整體來看，這張圖片旨在展示空間自適應閾值技術在缺陷檢測中的應用，並強調其能夠有效隔離真實缺陷而不產生誤檢。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_38/img/eeLarge/img_.jpg",
+        "title": "Camtek 3D檢測技術對比展示",
+        "content": "這張圖片來自Camtek公司，標題為「LYNX VS UNIFORM」。圖片展示了兩個3D表面圖，左側和右側分別代表不同的檢測方法。左側圖標示為「Surface」和「Defect」，顯示了一個表面和一個被標記為缺陷的區域。右側圖則標示為「Adaptive thresh」和「No False Defects above thresh」，顯示了一個自適應閾值的應用，並指出在此閾值之上沒有偽缺陷。\n\n每個3D圖下方都有一個放大的區域，左側放大圖顯示了表面紋理，而右側放大圖則顯示了缺陷的細節。這些圖示意了一種空間自適應閾值技術，能夠成功地隔離缺陷而不產生偽檢測。\n\n圖片的右上角有Camtek公司的標誌，左下角有版權聲明，標示為「Copyright of Camtek Ltd © 2017. All rights reserved」。右下角有一個標識碼「TD4M12100」。"
+      },
+      {
+        "path": "rdtd_result/page_38/img/eeLarge/img_2.jpg",
+        "title": "LYNX與UNIFORM自適應閾值技術比較",
+        "content": "這張圖片展示了LYNX與UNIFORM的比較，重點在於使用空間自適應閾值來成功隔離缺陷而不產生誤檢。圖片分為兩個部分：\n\n1. 左側圖示：\n   - 標題為“Surface”和“Defect”，分別用綠色和紅色字體標示。\n   - 圖中顯示了一個表面，其中有一個被標記為“Defect”的區域。\n   - 下方放大顯示了表面細節，呈現波浪狀的紋理。\n\n2. 右側圖示：\n   - 標題為“Adaptive thresh”和“No False Defects above thresh”，分別用藍色和綠色字體標示。\n   - 圖中顯示了一個表面，並標記了“Defect”區域。\n   - 下方放大顯示了表面細節，缺陷區域明顯突出。\n\n圖片的右上角有Camtek公司的標誌，底部有版權聲明“Copyright of Camtek Ltd © 2017. All rights reserved”。這張圖片旨在展示自適應閾值技術如何有效地識別缺陷而不產生誤檢。"
+      },
+      {
+        "path": "rdtd_result/page_38/img/eeMedian/img_.jpg",
+        "title": "空間自適應閾值技術在缺陷檢測中的應用",
+        "content": "這張圖片展示了使用空間自適應閾值技術來成功隔離缺陷而不產生誤檢的效果。圖片分為左右兩部分：\n\n1. **左側圖像**：\n   - 顯示了一個三維表面模型，背景為藍色。\n   - 表面上有一個標記為“Surface”的區域，顏色較淺。\n   - 右側有一個標記為“Defect”的區域，顏色較深，表示缺陷。\n   - 下方放大框顯示了缺陷的細節，呈現出波浪狀的表面結構。\n\n2. **右側圖像**：\n   - 顯示了一個類似的三維表面模型，背景同樣為藍色。\n   - 表面上有一個標記為“Adaptive thresh”的區域，顏色較淺。\n   - 標記為“No False Defects above thresh”的文字表示在閾值之上沒有誤檢的缺陷。\n   - 右側同樣有一個標記為“Defect”的區域，顏色較深，表示缺陷。\n   - 下方放大框顯示了缺陷的細節，與左側圖像相似。\n\n整體來看，這張圖片旨在展示空間自適應閾值技術在缺陷檢測中的應用，並強調其能夠有效隔離真實缺陷而不產生誤檢。"
+      }
+    ]
+  },
+  "Page 39": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 39\nRTP",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n39  \nRTP",
+    "image": "### 1. /rdtd_result/page_39/img/dstable/img_.jpg\n這張圖片顯示了一個名為 \"Lynx Pixel\" 的用戶界面，包含多個設定選項和滑動條，用於調整各種參數。以下是界面中的各個選項及其當前設定值：\n\n1. **Background Estimation Box**：設置為32.00。\n2. **Background Noise Filtering Type**：設置為0.00。\n3. **Background Noise Filtering count**：設置為1.00。\n4. **Background Noise Filtering control S**：設置為0.50。\n5. **Background Noise Filtering control R**：設置為30.00。\n6. **Spot Bright Active**：啟用（藍色方框打勾）。\n7. **Spot Bright Seed Contrast**：設置為10.00。\n8. **Spot Bright Body Contrast**：設置為10.00。\n9. **Spot Dark Active**：啟用（藍色方框打勾）。\n10. **Spot Dark Seed Contrast**：設置為10.00。\n11. **Spot Dark Body Contrast**：設置為10.00。\n12. **In Frame Clustering Unite Active**：未啟用（白色方框未打勾）。\n13. **In Frame Clustering Unite Dark Bright**：未啟用（白色方框未打勾）。\n14. **In Frame Clustering Max Distance**：設置為-1.00。\n15. **In Frame Clustering Overflow control**：設置為500.00。\n16. **In Frame Clustering Method**：啟用（藍色方框打勾）。\n17. **Defect Sizing Active**：未啟用（白色方框未打勾）。\n18. **Defect Sizing Overflow control**：設置為400.00。\n19. **Defect Sizing Max Size to Process**：設置為0.00。\n20. **Rich Spot Min Area**：設置為9,999,999.00。\n21. **Monitor**：設置為0.00。\n22. **Wafer Region**：設置為 \"Default Region\"。\n23. **Classification**：設置為 \"-\"。\n\n每個選項旁邊都有一個問號圖標，可能用於提供幫助或更多資訊。這些設定可能用於圖像處理或分析系統中，調整背景噪音過濾、亮點和暗點的對比度、聚類方法以及缺陷尺寸等參數。\n### 2. /rdtd_result/page_39/img/eeLarge/img_.jpg\n這是一張頁面設計的圖片，背景為淺色，左側有一條垂直的深色條紋。右上角有一個標誌和文字，標誌由一個綠色和藍色的幾何形狀組成，旁邊是“Camtek”字樣，這可能代表一個公司的名稱或品牌。右下角有一個頁碼“39”，表示這是文件中的第39頁。整個頁面設計簡潔，可能是報告或簡報的一部分。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_39/img/dstable/img_.jpg",
+        "title": "Lynx Pixel界面設定選項概覽",
+        "content": "這張圖片顯示了一個名為 \"Lynx Pixel\" 的用戶界面，包含多個設定選項和滑動條，用於調整各種參數。以下是界面中的各個選項及其當前設定值：\n\n1. **Background Estimation Box**：設置為32.00。\n2. **Background Noise Filtering Type**：設置為0.00。\n3. **Background Noise Filtering count**：設置為1.00。\n4. **Background Noise Filtering control S**：設置為0.50。\n5. **Background Noise Filtering control R**：設置為30.00。\n6. **Spot Bright Active**：啟用（藍色方框打勾）。\n7. **Spot Bright Seed Contrast**：設置為10.00。\n8. **Spot Bright Body Contrast**：設置為10.00。\n9. **Spot Dark Active**：啟用（藍色方框打勾）。\n10. **Spot Dark Seed Contrast**：設置為10.00。\n11. **Spot Dark Body Contrast**：設置為10.00。\n12. **In Frame Clustering Unite Active**：未啟用（白色方框未打勾）。\n13. **In Frame Clustering Unite Dark Bright**：未啟用（白色方框未打勾）。\n14. **In Frame Clustering Max Distance**：設置為-1.00。\n15. **In Frame Clustering Overflow control**：設置為500.00。\n16. **In Frame Clustering Method**：啟用（藍色方框打勾）。\n17. **Defect Sizing Active**：未啟用（白色方框未打勾）。\n18. **Defect Sizing Overflow control**：設置為400.00。\n19. **Defect Sizing Max Size to Process**：設置為0.00。\n20. **Rich Spot Min Area**：設置為9,999,999.00。\n21. **Monitor**：設置為0.00。\n22. **Wafer Region**：設置為 \"Default Region\"。\n23. **Classification**：設置為 \"-\"。\n\n每個選項旁邊都有一個問號圖標，可能用於提供幫助或更多資訊。這些設定可能用於圖像處理或分析系統中，調整背景噪音過濾、亮點和暗點的對比度、聚類方法以及缺陷尺寸等參數。"
+      },
+      {
+        "path": "rdtd_result/page_39/img/eeLarge/img_.jpg",
+        "title": "Camtek品牌簡報第39頁設計",
+        "content": "這是一張頁面設計的圖片，背景為淺色，左側有一條垂直的深色條紋。右上角有一個標誌和文字，標誌由一個綠色和藍色的幾何形狀組成，旁邊是“Camtek”字樣，這可能代表一個公司的名稱或品牌。右下角有一個頁碼“39”，表示這是文件中的第39頁。整個頁面設計簡潔，可能是報告或簡報的一部分。"
+      }
+    ]
+  },
+  "Page 41": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 41\nOVERVIEW",
+    "translated_text": "概述",
+    "image": "### 1. /rdtd_result/page_41/img/eeMedian/img_.jpg\n這張圖片的背景是淺色的，中央有一個大寫的單詞“OVERVIEW”，字體顏色是深藍色。單詞下方有一條水平的色彩漸變條，從左到右依次呈現深藍色、綠色、黃色的漸變效果。整體設計簡潔，可能用於展示或報告的封面或標題部分。沒有其他文字或圖案。\n### 2. /rdtd_result/page_41/img/eeMedian/img_2.jpg\n這張圖片是一個簡單的頁面設計，背景為淺色。左側有一個大寫字母的文字 \"OVERVIEW\"，字體顏色為深藍色。文字下方有一個橫條，呈現出從左到右漸變的色彩，從綠色到黃色。右側有一個標誌和文字 \"Camtek\"，標誌由一個圓形組成，內部有綠色和藍色的漸變色，旁邊是綠色的 \"Camtek\" 字樣。整體設計簡潔，可能是某個公司的簡介或介紹頁面。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_41/img/eeMedian/img_.jpg",
+        "title": "簡約設計的報告封面展示",
+        "content": "這張圖片的背景是淺色的，中央有一個大寫的單詞“OVERVIEW”，字體顏色是深藍色。單詞下方有一條水平的色彩漸變條，從左到右依次呈現深藍色、綠色、黃色的漸變效果。整體設計簡潔，可能用於展示或報告的封面或標題部分。沒有其他文字或圖案。"
+      },
+      {
+        "path": "rdtd_result/page_41/img/eeMedian/img_2.jpg",
+        "title": "簡約公司簡介頁面設計",
+        "content": "這張圖片是一個簡單的頁面設計，背景為淺色。左側有一個大寫字母的文字 \"OVERVIEW\"，字體顏色為深藍色。文字下方有一個橫條，呈現出從左到右漸變的色彩，從綠色到黃色。右側有一個標誌和文字 \"Camtek\"，標誌由一個圓形組成，內部有綠色和藍色的漸變色，旁邊是綠色的 \"Camtek\" 字樣。整體設計簡潔，可能是某個公司的簡介或介紹頁面。"
+      }
+    ]
+  },
+  "Page 42": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 42\nWORK FLOW",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n42  \n工作流程",
+    "image": "### 1. /rdtd_result/page_42/img/eeLarge/img_.jpg\n這張圖片展示了一個工作流程，分為五個步驟，並以箭頭指示流程的順序。圖片的左上角有「WORK FLOW」的標題，右上角有Camtek公司的標誌。流程的每個步驟都在一個矩形框內，並且每個框的左側都有一個字母標識：\n\nA. Create job - 創建工作。\nB. Place scan area on Seal Ring - 在密封環上放置掃描區域。\nC. Add dicing Inspection to Scan Area zone - 在掃描區域添加切割檢查。\nD. Create a new layer - Street. Do not add objects (in Die Edit) - 創建一個新層，名為Street。在Die Edit中不要添加物件。\nE. Add Surface algorithm and chipping classification filters to the new zone - 向新區域添加表面算法和碎片分類過濾器。\n\n圖片的底部有一行文字：「Copyright of Camtek Ltd © 2017. All rights reserved」，表示版權信息。\n### 2. /rdtd_result/page_42/img/eeLarge/img_2.jpg\n這張圖片展示了一個流程圖，描述了一系列步驟。流程圖的背景是淺色，步驟以白色方框表示，並用藍色箭頭連接，指示步驟的順序。每個步驟都有一個字母標識，從A到E，並附有相應的指令：\n\nA. Create job - 創建工作。\nB. Place scan area on Seal Ring - 將掃描區域放置在密封環上。\nC. Add dicing Inspection to Scan Area zone - 在掃描區域添加切割檢查。\nD. Create a new layer - Street. Do not add objects (in Die Edit) - 創建一個新層 - 街道。在模具編輯中不要添加物件。\nE. Add Surface algorithm and chipping classification filters to the new zone - 將表面算法和碎片分類過濾器添加到新區域。\n\n圖片右上角有Camtek的標誌，標誌由一個圓形圖案和綠色文字組成。右下角有一個小號碼“42”，可能表示頁碼或其他識別信息。\n### 3. /rdtd_result/page_42/img/eeMedian/img_.jpg\n這是一個流程圖，描述了一個工作流程的五個步驟。每個步驟都有一個字母標識符和相應的描述：\n\nA. 創建工作（Create job）  \nB. 在密封環上放置掃描區域（Place scan area on Seal Ring）  \nC. 將切割檢查添加到掃描區域區域（Add dicing Inspection to Scan Area zone）  \nD. 創建一個新層 - 街道（Street）。不要在模具編輯中添加對象（Create a new layer - Street. Do not add objects (in Die Edit)）  \nE. 將表面算法和碎屑分類過濾器添加到新區域（Add Surface algorithm and chipping classification filters to the new zone.）  \n\n每個步驟之間用箭頭連接，表示流程的順序。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_42/img/eeLarge/img_.jpg",
+        "title": "Camtek公司工作流程五步驟展示",
+        "content": "這張圖片展示了一個工作流程，分為五個步驟，並以箭頭指示流程的順序。圖片的左上角有「WORK FLOW」的標題，右上角有Camtek公司的標誌。流程的每個步驟都在一個矩形框內，並且每個框的左側都有一個字母標識：\n\nA. Create job - 創建工作。\nB. Place scan area on Seal Ring - 在密封環上放置掃描區域。\nC. Add dicing Inspection to Scan Area zone - 在掃描區域添加切割檢查。\nD. Create a new layer - Street. Do not add objects (in Die Edit) - 創建一個新層，名為Street。在Die Edit中不要添加物件。\nE. Add Surface algorithm and chipping classification filters to the new zone - 向新區域添加表面算法和碎片分類過濾器。\n\n圖片的底部有一行文字：「Copyright of Camtek Ltd © 2017. All rights reserved」，表示版權信息。"
+      },
+      {
+        "path": "rdtd_result/page_42/img/eeLarge/img_2.jpg",
+        "title": "流程圖：從創建工作到添加過濾器步骤",
+        "content": "這張圖片展示了一個流程圖，描述了一系列步驟。流程圖的背景是淺色，步驟以白色方框表示，並用藍色箭頭連接，指示步驟的順序。每個步驟都有一個字母標識，從A到E，並附有相應的指令：\n\nA. Create job - 創建工作。\nB. Place scan area on Seal Ring - 將掃描區域放置在密封環上。\nC. Add dicing Inspection to Scan Area zone - 在掃描區域添加切割檢查。\nD. Create a new layer - Street. Do not add objects (in Die Edit) - 創建一個新層 - 街道。在模具編輯中不要添加物件。\nE. Add Surface algorithm and chipping classification filters to the new zone - 將表面算法和碎片分類過濾器添加到新區域。\n\n圖片右上角有Camtek的標誌，標誌由一個圓形圖案和綠色文字組成。右下角有一個小號碼“42”，可能表示頁碼或其他識別信息。"
+      },
+      {
+        "path": "rdtd_result/page_42/img/eeMedian/img_.jpg",
+        "title": "工作流程：從創建到添加過濾器",
+        "content": "這是一個流程圖，描述了一個工作流程的五個步驟。每個步驟都有一個字母標識符和相應的描述：\n\nA. 創建工作（Create job）  \nB. 在密封環上放置掃描區域（Place scan area on Seal Ring）  \nC. 將切割檢查添加到掃描區域區域（Add dicing Inspection to Scan Area zone）  \nD. 創建一個新層 - 街道（Street）。不要在模具編輯中添加對象（Create a new layer - Street. Do not add objects (in Die Edit)）  \nE. 將表面算法和碎屑分類過濾器添加到新區域（Add Surface algorithm and chipping classification filters to the new zone.）  \n\n每個步驟之間用箭頭連接，表示流程的順序。"
+      }
+    ]
+  },
+  "Page 43": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 43\nRTP -1",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n43  \nRTP -1",
+    "image": "### 1. /rdtd_result/page_43/img/dstable/img_.jpg\n這是一個用於「Dicing Inspection」（切割檢查）的設定界面截圖。界面中列出了多個參數，每個參數旁邊都有一個滑動條和一個數值輸入框，數值框右側還有一個帶有問號的按鈕，可能用於幫助或更多資訊。以下是界面中列出的參數及其當前設定值：\n\n1. **Street around die width**：設置為10.00，旁邊有一個標註為「Maximum street around die width」的說明。\n2. **Kerf Edge Tollerance Horizontal (dKH)**：設置為0.00，旁邊有一個標註為「δK」的說明。\n3. **Kerf Edge Tollerance Vertical (dKV)**：設置為0.00。\n4. **Camera Noise Level**：設置為0.00，旁邊有一個標註為「Street GL」的說明。\n5. **Street Layer Zone ID**：設置為0.00，旁邊有一個標註為「Street Zone ID」的說明。\n6. **Corner Sensor Width**：設置為1.00，旁邊有一個標註為「Corner Sensor Width」的說明。\n\n界面底部還有一個標記為「Classification」的選項，但沒有顯示具體的設定值或選項。\n### 2. /rdtd_result/page_43/img/eeLarge/img_.jpg\n這張圖片顯示了一個名為「Dicing Inspection」的界面，包含多個可調節的參數和滑動條。界面中的參數包括：\n\n1. **Street around die width**：滑動條設置為10.00，旁邊標註為「Maximum street around die width」。\n2. **Kerf Edge Tolerance Horizontal (dKH)**：滑動條設置為0.00，旁邊標註為「δK」。\n3. **Kerf Edge Tolerance Vertical (dKV)**：滑動條設置為0.00。\n4. **Camera Noise Level**：滑動條設置為0.00。\n5. **Street Layer Zone ID**：滑動條設置為0.00，旁邊標註為「Street Zone ID」。\n6. **Corner Sensor Width**：滑動條設置為1.00，旁邊標註為「Corner Sensor Width」。\n\n界面底部有一個下拉選單，當前選擇為「-」。\n\n圖片的左上角有「RTP -1」的標題，右上角有「Camtek」的標誌。圖片下方有一段文字說明：「δK Kerf chip in tolerance – virtual line parallel to the fitted kerf line. Chipping defects between the fitted kerf to δK are ignored.」這段文字解釋了δK的容差範圍，並指出在這個範圍內的缺陷將被忽略。\n### 3. /rdtd_result/page_43/img/eeLarge/img_2.jpg\n這張圖片是一個簡單的橫幅設計，背景為淺色。左側有一行文字 \"RTP -1\"，字體為深藍色，字母 \"RTP\" 和數字 \"-1\" 之間有一個空格。文字下方有一個橫條，從左到右呈現出漸變色，從綠色過渡到黃色。右側有一個標誌和文字 \"Camtek\"。標誌是一個圓形圖案，內部有不同深淺的綠色和藍色組成的幾何形狀。標誌右側是 \"Camtek\" 的字樣，字體為綠色。整體設計簡潔，色彩搭配和諧。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_43/img/dstable/img_.jpg",
+        "title": "切割檢查界面參數設置概覽",
+        "content": "這是一個用於「Dicing Inspection」（切割檢查）的設定界面截圖。界面中列出了多個參數，每個參數旁邊都有一個滑動條和一個數值輸入框，數值框右側還有一個帶有問號的按鈕，可能用於幫助或更多資訊。以下是界面中列出的參數及其當前設定值：\n\n1. **Street around die width**：設置為10.00，旁邊有一個標註為「Maximum street around die width」的說明。\n2. **Kerf Edge Tollerance Horizontal (dKH)**：設置為0.00，旁邊有一個標註為「δK」的說明。\n3. **Kerf Edge Tollerance Vertical (dKV)**：設置為0.00。\n4. **Camera Noise Level**：設置為0.00，旁邊有一個標註為「Street GL」的說明。\n5. **Street Layer Zone ID**：設置為0.00，旁邊有一個標註為「Street Zone ID」的說明。\n6. **Corner Sensor Width**：設置為1.00，旁邊有一個標註為「Corner Sensor Width」的說明。\n\n界面底部還有一個標記為「Classification」的選項，但沒有顯示具體的設定值或選項。"
+      },
+      {
+        "path": "rdtd_result/page_43/img/eeLarge/img_.jpg",
+        "title": "Dicing Inspection界面參數與容差設置",
+        "content": "這張圖片顯示了一個名為「Dicing Inspection」的界面，包含多個可調節的參數和滑動條。界面中的參數包括：\n\n1. **Street around die width**：滑動條設置為10.00，旁邊標註為「Maximum street around die width」。\n2. **Kerf Edge Tolerance Horizontal (dKH)**：滑動條設置為0.00，旁邊標註為「δK」。\n3. **Kerf Edge Tolerance Vertical (dKV)**：滑動條設置為0.00。\n4. **Camera Noise Level**：滑動條設置為0.00。\n5. **Street Layer Zone ID**：滑動條設置為0.00，旁邊標註為「Street Zone ID」。\n6. **Corner Sensor Width**：滑動條設置為1.00，旁邊標註為「Corner Sensor Width」。\n\n界面底部有一個下拉選單，當前選擇為「-」。\n\n圖片的左上角有「RTP -1」的標題，右上角有「Camtek」的標誌。圖片下方有一段文字說明：「δK Kerf chip in tolerance – virtual line parallel to the fitted kerf line. Chipping defects between the fitted kerf to δK are ignored.」這段文字解釋了δK的容差範圍，並指出在這個範圍內的缺陷將被忽略。"
+      },
+      {
+        "path": "rdtd_result/page_43/img/eeLarge/img_2.jpg",
+        "title": "簡約橫幅設計：RTP -1 與 Camtek 標誌",
+        "content": "這張圖片是一個簡單的橫幅設計，背景為淺色。左側有一行文字 \"RTP -1\"，字體為深藍色，字母 \"RTP\" 和數字 \"-1\" 之間有一個空格。文字下方有一個橫條，從左到右呈現出漸變色，從綠色過渡到黃色。右側有一個標誌和文字 \"Camtek\"。標誌是一個圓形圖案，內部有不同深淺的綠色和藍色組成的幾何形狀。標誌右側是 \"Camtek\" 的字樣，字體為綠色。整體設計簡潔，色彩搭配和諧。"
+      }
+    ]
+  },
+  "Page 44": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 44\nRTP -2",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n44  \nRTP -2",
+    "image": "### 1. /rdtd_result/page_44/img/dsfig/img_.jpg\n這張圖片展示了一個微小結構的部分，可能是半導體晶片或類似的電子元件。圖片左側顯示了一個黑色背景上的白色十字形圖案，這可能是用於定位或校準的標記。圖片中間有一條水平的黑色區域，並且有兩條水平的線：一條紅色線和一條綠色線。這些線可能代表不同的測量或界限。\n\n圖片右側有一個簡單的圖表，顯示了光強度（GL）隨著位置（x）的變化。圖表中有一條藍色曲線，代表光強度的變化，並標示了相機噪聲水平（Camera noise level），這可能是用來表示測量的精度或靈敏度。\n\n圖片中有幾個標註：\n- \"Street around die width\" 指示了晶片周圍的街道寬度。\n- \"ΔK\" 指示了角落傳感器的寬度。\n- \"Corner sensor width\" 進一步標註了角落傳感器的寬度。\n\n這些標註可能是用來描述晶片或元件的物理尺寸和特徵，以便於製造或檢測過程中的精確定位和測量。\n### 2. /rdtd_result/page_44/img/eeLarge/img_.jpg\n該圖片展示了RTP（可能指的是某種技術或檢測方法）的解釋，並包含了一些技術術語和概念的描述。圖片左側是文字說明，右側是示意圖。\n\n文字說明部分包括：\n1. **Street around die width**：指的是在進行缺陷檢測時，從掃描區域到街道中間的最大像素距離。建議設置為該距離。\n2. **Camera Noise Level**：這是用於檢測芯片邊緣的GL（可能指灰度級別）的閾值。\n3. **Kerf Edge Tolerance (ΔK)**：在找到芯片邊緣後，將像素值加到它上面以確定區域邊緣的位置。這是為了減少因為切割邊緣粗糙度而產生的假缺陷。\n4. **Street Layer ID**：用於缺陷檢測的層的ID。這一層不應在DieEdit中顯示任何ROI（感興趣區域）。\n5. **Corner Sensor Width**：用ΔK距離從芯片邊緣創建的一個帶寬。只有當潛在缺陷穿過這個帶時，才被認為是缺陷。\n\n示意圖部分展示了：\n- 一個芯片的圖像，標示了“Street around die width”和“Corner sensor width”。\n- 一個圖表，顯示了GL（可能指灰度級別）與X的關係，並標示了“Camera noise level”。\n\n整體來看，這張圖片似乎是在解釋如何設置和使用某種技術來檢測芯片的缺陷，並提供了相關的技術參數和概念。\n### 3. /rdtd_result/page_44/img/eeLarge/img_2.jpg\n這張圖片顯示了一個垂直的橫幅，背景是淺色的。橫幅的上方有一個標誌和文字，標誌由一個藍色和綠色的圖形組成，形狀類似於一個旋轉的三角形或箭頭。標誌下方是“Camtek”字樣，字體是綠色的。橫幅的底部有一個頁碼，顯示為“44”，字體是藍色的，旁邊有一條水平的細線。整體設計簡潔，沒有其他文字或圖形。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_44/img/dsfig/img_.jpg",
+        "title": "半導體晶片結構與光強度分析",
+        "content": "這張圖片展示了一個微小結構的部分，可能是半導體晶片或類似的電子元件。圖片左側顯示了一個黑色背景上的白色十字形圖案，這可能是用於定位或校準的標記。圖片中間有一條水平的黑色區域，並且有兩條水平的線：一條紅色線和一條綠色線。這些線可能代表不同的測量或界限。\n\n圖片右側有一個簡單的圖表，顯示了光強度（GL）隨著位置（x）的變化。圖表中有一條藍色曲線，代表光強度的變化，並標示了相機噪聲水平（Camera noise level），這可能是用來表示測量的精度或靈敏度。\n\n圖片中有幾個標註：\n- \"Street around die width\" 指示了晶片周圍的街道寬度。\n- \"ΔK\" 指示了角落傳感器的寬度。\n- \"Corner sensor width\" 進一步標註了角落傳感器的寬度。\n\n這些標註可能是用來描述晶片或元件的物理尺寸和特徵，以便於製造或檢測過程中的精確定位和測量。"
+      },
+      {
+        "path": "rdtd_result/page_44/img/eeLarge/img_.jpg",
+        "title": "芯片缺陷檢測技術參數解讀",
+        "content": "該圖片展示了RTP（可能指的是某種技術或檢測方法）的解釋，並包含了一些技術術語和概念的描述。圖片左側是文字說明，右側是示意圖。\n\n文字說明部分包括：\n1. **Street around die width**：指的是在進行缺陷檢測時，從掃描區域到街道中間的最大像素距離。建議設置為該距離。\n2. **Camera Noise Level**：這是用於檢測芯片邊緣的GL（可能指灰度級別）的閾值。\n3. **Kerf Edge Tolerance (ΔK)**：在找到芯片邊緣後，將像素值加到它上面以確定區域邊緣的位置。這是為了減少因為切割邊緣粗糙度而產生的假缺陷。\n4. **Street Layer ID**：用於缺陷檢測的層的ID。這一層不應在DieEdit中顯示任何ROI（感興趣區域）。\n5. **Corner Sensor Width**：用ΔK距離從芯片邊緣創建的一個帶寬。只有當潛在缺陷穿過這個帶時，才被認為是缺陷。\n\n示意圖部分展示了：\n- 一個芯片的圖像，標示了“Street around die width”和“Corner sensor width”。\n- 一個圖表，顯示了GL（可能指灰度級別）與X的關係，並標示了“Camera noise level”。\n\n整體來看，這張圖片似乎是在解釋如何設置和使用某種技術來檢測芯片的缺陷，並提供了相關的技術參數和概念。"
+      },
+      {
+        "path": "rdtd_result/page_44/img/eeLarge/img_2.jpg",
+        "title": "Camtek橫幅設計簡介",
+        "content": "這張圖片顯示了一個垂直的橫幅，背景是淺色的。橫幅的上方有一個標誌和文字，標誌由一個藍色和綠色的圖形組成，形狀類似於一個旋轉的三角形或箭頭。標誌下方是“Camtek”字樣，字體是綠色的。橫幅的底部有一個頁碼，顯示為“44”，字體是藍色的，旁邊有一條水平的細線。整體設計簡潔，沒有其他文字或圖形。"
+      }
+    ]
+  },
+  "Page 45": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 45\nDYNAMIC ZONE CREATION",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n45  \n動態區域創建",
+    "image": "### 1. /rdtd_result/page_45/img/dsfig/img_.jpg\n這張圖片展示了一個由不同顏色區域組成的圖形，並且有兩個標籤指出這些區域的名稱和顏色。圖形的背景是深藍色，標記為「Scan Area (blue)」，表示這個區域是掃描區域。圖形中間有一個紅色和黑色的十字形，紅色部分被標記為「Street Zone (red)」，表示這個區域是街道區域。黑色部分則未被標記。整個圖形看起來像是一個十字形的旗幟或標誌，可能用於指示某種區域或功能。\n### 2. /rdtd_result/page_45/img/eeLarge/img_.jpg\n這張圖片展示了動態區域創建的概念，主要用於半導體晶片檢測。圖片的左上角有標題「DYNAMIC ZONE CREATION」，右上角有Camtek公司的標誌。\n\n圖片中間是一個示意圖，顯示了兩種不同的區域：\n1. **Scan Area (blue)**：標示為藍色區域，代表掃描區域。\n2. **Street Zone (red)**：標示為紅色區域，代表街道區域。\n\n這些區域是由算法在掃描過程中根據RTP（可能指的是某種技術或參數）和實際檢測到的晶片邊緣動態創建的。這樣的設計可以節省用戶大量的設置時間，並提高檢測的準確性，減少誤判失敗的情況。\n\n圖片的左上方有一段文字說明：\n- 算法在掃描過程中根據RTP和實際檢測到的晶片邊緣動態創建區域。\n- 這樣的設計可以節省用戶大量的設置時間，並提高檢測的準確性，減少誤判失敗的情況。\n- 在晶片編輯中不需要用戶操作。\n\n圖片的右下角有頁碼「45」。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_45/img/dsfig/img_.jpg",
+        "title": "多色區域圖形與標籤展示",
+        "content": "這張圖片展示了一個由不同顏色區域組成的圖形，並且有兩個標籤指出這些區域的名稱和顏色。圖形的背景是深藍色，標記為「Scan Area (blue)」，表示這個區域是掃描區域。圖形中間有一個紅色和黑色的十字形，紅色部分被標記為「Street Zone (red)」，表示這個區域是街道區域。黑色部分則未被標記。整個圖形看起來像是一個十字形的旗幟或標誌，可能用於指示某種區域或功能。"
+      },
+      {
+        "path": "rdtd_result/page_45/img/eeLarge/img_.jpg",
+        "title": "半導體晶片檢測的動態區域創建技術",
+        "content": "這張圖片展示了動態區域創建的概念，主要用於半導體晶片檢測。圖片的左上角有標題「DYNAMIC ZONE CREATION」，右上角有Camtek公司的標誌。\n\n圖片中間是一個示意圖，顯示了兩種不同的區域：\n1. **Scan Area (blue)**：標示為藍色區域，代表掃描區域。\n2. **Street Zone (red)**：標示為紅色區域，代表街道區域。\n\n這些區域是由算法在掃描過程中根據RTP（可能指的是某種技術或參數）和實際檢測到的晶片邊緣動態創建的。這樣的設計可以節省用戶大量的設置時間，並提高檢測的準確性，減少誤判失敗的情況。\n\n圖片的左上方有一段文字說明：\n- 算法在掃描過程中根據RTP和實際檢測到的晶片邊緣動態創建區域。\n- 這樣的設計可以節省用戶大量的設置時間，並提高檢測的準確性，減少誤判失敗的情況。\n- 在晶片編輯中不需要用戶操作。\n\n圖片的右下角有頁碼「45」。"
+      }
+    ]
+  },
+  "Page 46": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 46\nDEFECT CLASSIFICATION",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n46  \n缺陷分類",
+    "image": "### 1. /rdtd_result/page_46/img/eeLarge/img_.jpg\nThe image is a slide titled \"DEFECT CLASSIFICATION\" from a presentation, likely related to semiconductor manufacturing or inspection processes. The slide contains text explaining the need for algorithms to detect defects in the \"Street zone.\" It mentions that Surface and Uniform Surface are supported by a new algorithm and additional classification filters. The text describes the addition of a Dicing Inspection algorithm, which creates a new result type for chipping defects. These defects are identified at the outer edge of the street zone.\n\nThe slide lists several attributes for each chipping defect:\n- Its position around the die\n- The regions (zones) it intersects\n- Geometry\n- GL statistics\n\nThe slide concludes by stating that using the chipping classification allows for the creation of rules that assign different bin codes to each defect.\n\nIn the top right corner, there is a logo for \"Camtek,\" which is likely the company or organization responsible for the presentation.\n### 2. /rdtd_result/page_46/img/eeMedian/img_.jpg\n這張圖片是一個關於缺陷分類的說明文件，標題為“DEFECT CLASSIFICATION”。圖片的右上角有一個Camtek的標誌，這可能是提供此技術或文件的公司。\n\n內容描述了一種新的算法用於檢測“街道區域”（Street zone）的缺陷。這個新算法支持表面和均勻表面，並使用了額外的豐富分類過濾器。通過添加切割檢查算法，創建了一種新的結果類型，專門用於處理崩裂（chipping）缺陷。只有在街道區域外緣的潛在缺陷才會被稱為崩裂缺陷。\n\n每個崩裂缺陷會接收幾個屬性：\n- 缺陷在晶片周圍的位置\n- 它所交叉的區域（zones）\n- 幾何形狀\n- GL統計數據\n\n最後一段提到，通過使用崩裂分類，可以創建規則來為每個缺陷分配不同的分類代碼。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_46/img/eeLarge/img_.jpg",
+        "title": "Defect Detection and Classification in Semiconductor Manufacturing",
+        "content": "The image is a slide titled \"DEFECT CLASSIFICATION\" from a presentation, likely related to semiconductor manufacturing or inspection processes. The slide contains text explaining the need for algorithms to detect defects in the \"Street zone.\" It mentions that Surface and Uniform Surface are supported by a new algorithm and additional classification filters. The text describes the addition of a Dicing Inspection algorithm, which creates a new result type for chipping defects. These defects are identified at the outer edge of the street zone.\n\nThe slide lists several attributes for each chipping defect:\n- Its position around the die\n- The regions (zones) it intersects\n- Geometry\n- GL statistics\n\nThe slide concludes by stating that using the chipping classification allows for the creation of rules that assign different bin codes to each defect.\n\nIn the top right corner, there is a logo for \"Camtek,\" which is likely the company or organization responsible for the presentation."
+      },
+      {
+        "path": "rdtd_result/page_46/img/eeMedian/img_.jpg",
+        "title": "新算法檢測街道區域崩裂缺陷",
+        "content": "這張圖片是一個關於缺陷分類的說明文件，標題為“DEFECT CLASSIFICATION”。圖片的右上角有一個Camtek的標誌，這可能是提供此技術或文件的公司。\n\n內容描述了一種新的算法用於檢測“街道區域”（Street zone）的缺陷。這個新算法支持表面和均勻表面，並使用了額外的豐富分類過濾器。通過添加切割檢查算法，創建了一種新的結果類型，專門用於處理崩裂（chipping）缺陷。只有在街道區域外緣的潛在缺陷才會被稱為崩裂缺陷。\n\n每個崩裂缺陷會接收幾個屬性：\n- 缺陷在晶片周圍的位置\n- 它所交叉的區域（zones）\n- 幾何形狀\n- GL統計數據\n\n最後一段提到，通過使用崩裂分類，可以創建規則來為每個缺陷分配不同的分類代碼。"
+      }
+    ]
+  },
+  "Page 48": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 48\nRTP EXAMPLE",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 48\nRTP 範例",
+    "image": "### 1. /rdtd_result/page_48/img/advlogo/img_.jpg\n這是一張包含文字的圖片，背景為淺色，文字為深藍色。圖片中有兩個單詞「RTP EXAMPLE」，這些字母是大寫的，字體粗體且清晰可見。這些文字可能用於標題或標識某個範例或示例。\n### 2. /rdtd_result/page_48/img/dsfig/img_.jpg\n這是一個流程圖，用於評估缺陷候選項目。流程圖包含以下步驟：\n\n1. **Defect Candidate**：開始評估缺陷候選項目。\n2. **Is defect length greater than 5μm?**：檢查缺陷的長度是否大於5微米。\n3. **Is the proximity of the defect smaller than 1.7μm?**：檢查缺陷的接近度是否小於1.7微米。\n4. **Does the defect have a region code of 13 (any die facet)?**：檢查缺陷是否具有區域代碼13（任何晶片面）。\n5. **Does the defect have a polarity of less than 25%?**：檢查缺陷的極性是否小於25%。\n\n每個步驟之間由箭頭連接，表示流程的順序。這個流程圖可能用於半導體製造或材料科學領域，以確定缺陷是否符合特定的標準。\n### 3. /rdtd_result/page_48/img/dstable/img_.jpg\n這張圖片展示了一個用於設定「Chipping Feature Filter」的介面，包含三個不同的過濾器選項：Filter Length、Filter Die Region Code 和 Filter Proximity。每個過濾器都有以下共同的元素：\n\n1. **Filter Type**：用綠色方塊表示。\n2. **Low Value (μ)**：用淺色方塊表示，旁邊有一個滑動條和數值框。Filter Length的低值為5.00，Filter Die Region Code的低值為9.00，Filter Proximity的低值為7.00。\n3. **High Value (μ)**：用更淺色方塊表示，旁邊有一個滑動條和數值框。Filter Length的高值為5.00，Filter Die Region Code的高值為13.00，Filter Proximity的高值為1.70。\n4. **Classification**：每個過濾器下方都有一個分類選項，預設值為「21-5」。\n\n此外，每個數值框旁邊都有一個問號圖示，可能用於提供幫助或更多資訊。這些過濾器似乎是用於調整某些特徵的篩選條件，可能與芯片設計或製造相關。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_48/img/advlogo/img_.jpg",
+        "title": "RTP範例圖片描述",
+        "content": "這是一張包含文字的圖片，背景為淺色，文字為深藍色。圖片中有兩個單詞「RTP EXAMPLE」，這些字母是大寫的，字體粗體且清晰可見。這些文字可能用於標題或標識某個範例或示例。"
+      },
+      {
+        "path": "rdtd_result/page_48/img/dsfig/img_.jpg",
+        "title": "半導體缺陷評估流程圖步骤解析",
+        "content": "這是一個流程圖，用於評估缺陷候選項目。流程圖包含以下步驟：\n\n1. **Defect Candidate**：開始評估缺陷候選項目。\n2. **Is defect length greater than 5μm?**：檢查缺陷的長度是否大於5微米。\n3. **Is the proximity of the defect smaller than 1.7μm?**：檢查缺陷的接近度是否小於1.7微米。\n4. **Does the defect have a region code of 13 (any die facet)?**：檢查缺陷是否具有區域代碼13（任何晶片面）。\n5. **Does the defect have a polarity of less than 25%?**：檢查缺陷的極性是否小於25%。\n\n每個步驟之間由箭頭連接，表示流程的順序。這個流程圖可能用於半導體製造或材料科學領域，以確定缺陷是否符合特定的標準。"
+      },
+      {
+        "path": "rdtd_result/page_48/img/dstable/img_.jpg",
+        "title": "芯片特徵過濾器設置介面解析",
+        "content": "這張圖片展示了一個用於設定「Chipping Feature Filter」的介面，包含三個不同的過濾器選項：Filter Length、Filter Die Region Code 和 Filter Proximity。每個過濾器都有以下共同的元素：\n\n1. **Filter Type**：用綠色方塊表示。\n2. **Low Value (μ)**：用淺色方塊表示，旁邊有一個滑動條和數值框。Filter Length的低值為5.00，Filter Die Region Code的低值為9.00，Filter Proximity的低值為7.00。\n3. **High Value (μ)**：用更淺色方塊表示，旁邊有一個滑動條和數值框。Filter Length的高值為5.00，Filter Die Region Code的高值為13.00，Filter Proximity的高值為1.70。\n4. **Classification**：每個過濾器下方都有一個分類選項，預設值為「21-5」。\n\n此外，每個數值框旁邊都有一個問號圖示，可能用於提供幫助或更多資訊。這些過濾器似乎是用於調整某些特徵的篩選條件，可能與芯片設計或製造相關。"
+      }
+    ]
+  },
+  "Page 49": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 49\nRICH CLASSIFICATION",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n49  \n豐富分類",
+    "image": "### 1. /rdtd_result/page_49/img/eeLarge/img_.jpg\n這張圖片展示了一個關於半導體晶片缺陷的示意圖和相關術語的解釋。左側是文字描述，右側是示意圖。\n\n左側文字描述：\n- **Penetration Length**：缺陷的大小，與晶片邊緣平行。\n- **Penetration Depth**：缺陷的大小，與晶片邊緣垂直。\n- **Proximity**：缺陷與晶片邊緣之間的垂直距離。\n- **Die Region Code**：缺陷所在的晶片區域的代碼。\n- **Dominant Zone**：缺陷最顯著的區域。\n- **Zone ID**：缺陷的區域識別碼。\n- **Area**：缺陷的面積。\n- **Polarity**：缺陷的極性，以百分比表示。0代表全黑，1代表全亮。\n- **GL Average**：整個缺陷的平均灰度級。\n\n右側示意圖：\n- 圖中顯示了一個黃色矩形，代表晶片的主要區域。\n- 灰色區域代表晶片的邊緣。\n- 黑色形狀代表缺陷，並標示了“Penetration Length”和“Penetration Depth”。\n- “Proximity”標示了缺陷與晶片邊緣的垂直距離。\n- “Seal Ring Penetration”指示了缺陷在密封環的穿透位置。\n### 2. /rdtd_result/page_49/img/eeMedian/img_.jpg\n這是一張示意圖，主要展示了與穿透相關的幾個概念。圖中有一個大的黃色矩形，背景是灰色的，這可能代表某種材料或結構。圖的下方和右側有幾個標註，分別是：\n\n1. **Proximity**：這個標註指向灰色區域，可能表示某種接近或鄰近的距離。\n\n2. **Penetration Depth**：這個標註指向一個黑色的形狀，這個形狀位於灰色區域內，可能表示穿透的深度。\n\n3. **Penetration Length**：這個標註指向黑色形狀的水平長度，可能表示穿透的長度。\n\n4. **Seal Ring Penetration**：這個標註指向右側的黑色尖形，可能表示密封環的穿透。\n\n整體來看，這張圖可能用於說明某種材料或結構的穿透特性，特別是與密封環相關的穿透。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_49/img/eeLarge/img_.jpg",
+        "title": "半導體晶片缺陷示意圖與術語解析",
+        "content": "這張圖片展示了一個關於半導體晶片缺陷的示意圖和相關術語的解釋。左側是文字描述，右側是示意圖。\n\n左側文字描述：\n- **Penetration Length**：缺陷的大小，與晶片邊緣平行。\n- **Penetration Depth**：缺陷的大小，與晶片邊緣垂直。\n- **Proximity**：缺陷與晶片邊緣之間的垂直距離。\n- **Die Region Code**：缺陷所在的晶片區域的代碼。\n- **Dominant Zone**：缺陷最顯著的區域。\n- **Zone ID**：缺陷的區域識別碼。\n- **Area**：缺陷的面積。\n- **Polarity**：缺陷的極性，以百分比表示。0代表全黑，1代表全亮。\n- **GL Average**：整個缺陷的平均灰度級。\n\n右側示意圖：\n- 圖中顯示了一個黃色矩形，代表晶片的主要區域。\n- 灰色區域代表晶片的邊緣。\n- 黑色形狀代表缺陷，並標示了“Penetration Length”和“Penetration Depth”。\n- “Proximity”標示了缺陷與晶片邊緣的垂直距離。\n- “Seal Ring Penetration”指示了缺陷在密封環的穿透位置。"
+      },
+      {
+        "path": "rdtd_result/page_49/img/eeMedian/img_.jpg",
+        "title": "材料穿透特性示意圖",
+        "content": "這是一張示意圖，主要展示了與穿透相關的幾個概念。圖中有一個大的黃色矩形，背景是灰色的，這可能代表某種材料或結構。圖的下方和右側有幾個標註，分別是：\n\n1. **Proximity**：這個標註指向灰色區域，可能表示某種接近或鄰近的距離。\n\n2. **Penetration Depth**：這個標註指向一個黑色的形狀，這個形狀位於灰色區域內，可能表示穿透的深度。\n\n3. **Penetration Length**：這個標註指向黑色形狀的水平長度，可能表示穿透的長度。\n\n4. **Seal Ring Penetration**：這個標註指向右側的黑色尖形，可能表示密封環的穿透。\n\n整體來看，這張圖可能用於說明某種材料或結構的穿透特性，特別是與密封環相關的穿透。"
+      }
+    ]
+  },
+  "Page 51": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 51\nOVERVIEW",
+    "translated_text": "概述",
+    "image": "### 1. /rdtd_result/page_51/img/eeLarge/img_.jpg\n這張圖片是一個名為“OVERVIEW”的幻燈片，來自Camtek公司。內容主要介紹了一種基於特徵的缺陷過濾和分類系統，用於檢測表面異常。以下是幻燈片的主要內容：\n\n- 這種方法也被稱為“豐富分類”（Rich Classification）。\n- 使用靈活的邏輯表達式來做出二元決策，以確定異常是否屬於某一特定類別。\n- 支持多種異常的大小、形狀、位置和顏色屬性。\n- 目前僅支持“AND”邏輯函數組合，但基礎設施支持任何邏輯函數定義。\n- 僅支持豐富事件異常（大多數表面檢測引擎）。\n- 豐富類別獨立於表面檢測算法的內在分類方案運作。注意：不禁用內在方案可能會導致重複缺陷。\n- 未來可以輕鬆添加更多異常特徵。\n- 計劃實施自動生成過濾/分類規則。\n\n幻燈片的右下角標註了版權信息：“Copyright of Camtek Ltd © 2017. All rights reserved”。\n### 2. /rdtd_result/page_51/img/eeLarge/img_2.jpg\n這張圖片是一個簡單的橫幅設計，背景是淺色的，左側有一個大寫字母的單詞“OVERVIEW”，字體顏色是深藍色。字母下方有一個橫條，呈現出從左到右的漸變色，從深藍色到綠色再到黃色。右側有一個標誌和文字“Camtek”，標誌是一個圓形的圖形，內部有綠色和藍色的漸變，文字“Camtek”是綠色的。這張圖片可能是某個報告或文件的封面或標題部分，提供了一個概覽的主題。\n### 3. /rdtd_result/page_51/img/eeMedian/img_.jpg\n這張圖片包含了一系列關於表面異常檢測和分類的特徵描述。以下是圖片中的文字內容：\n\n- 基於特徵的缺陷過濾和檢測到的表面異常分類。\n- 也被稱為豐富分類（Rich Classification）。\n- 利用靈活的邏輯表達式來做出二元決策，判斷異常是否屬於某一類。\n- 支援各種異常的大小、形狀、位置和顏色屬性。詳情請參見附錄。\n- 目前僅支援 AND 邏輯函數組合。基礎設施支援任何邏輯函數定義。\n- 僅支援豐富事件異常（大多數表面檢測引擎）。\n- 豐富類別獨立於表面檢測算法的內在分類方案運作。注意：不禁用內在方案可能導致重複缺陷。\n- 未來可以輕鬆添加更多異常特徵。\n- 計劃實施過濾/分類規則的自動生成。\n\n這些描述提供了關於系統如何處理和分類表面異常的詳細信息，並指出了系統的靈活性和未來擴展的可能性。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_51/img/eeLarge/img_.jpg",
+        "title": "Camtek表面異常檢測系統介紹",
+        "content": "這張圖片是一個名為“OVERVIEW”的幻燈片，來自Camtek公司。內容主要介紹了一種基於特徵的缺陷過濾和分類系統，用於檢測表面異常。以下是幻燈片的主要內容：\n\n- 這種方法也被稱為“豐富分類”（Rich Classification）。\n- 使用靈活的邏輯表達式來做出二元決策，以確定異常是否屬於某一特定類別。\n- 支持多種異常的大小、形狀、位置和顏色屬性。\n- 目前僅支持“AND”邏輯函數組合，但基礎設施支持任何邏輯函數定義。\n- 僅支持豐富事件異常（大多數表面檢測引擎）。\n- 豐富類別獨立於表面檢測算法的內在分類方案運作。注意：不禁用內在方案可能會導致重複缺陷。\n- 未來可以輕鬆添加更多異常特徵。\n- 計劃實施自動生成過濾/分類規則。\n\n幻燈片的右下角標註了版權信息：“Copyright of Camtek Ltd © 2017. All rights reserved”。"
+      },
+      {
+        "path": "rdtd_result/page_51/img/eeLarge/img_2.jpg",
+        "title": "簡約橫幅設計：概覽主題展示",
+        "content": "這張圖片是一個簡單的橫幅設計，背景是淺色的，左側有一個大寫字母的單詞“OVERVIEW”，字體顏色是深藍色。字母下方有一個橫條，呈現出從左到右的漸變色，從深藍色到綠色再到黃色。右側有一個標誌和文字“Camtek”，標誌是一個圓形的圖形，內部有綠色和藍色的漸變，文字“Camtek”是綠色的。這張圖片可能是某個報告或文件的封面或標題部分，提供了一個概覽的主題。"
+      },
+      {
+        "path": "rdtd_result/page_51/img/eeMedian/img_.jpg",
+        "title": "表面異常檢測與分類系統特徵描述",
+        "content": "這張圖片包含了一系列關於表面異常檢測和分類的特徵描述。以下是圖片中的文字內容：\n\n- 基於特徵的缺陷過濾和檢測到的表面異常分類。\n- 也被稱為豐富分類（Rich Classification）。\n- 利用靈活的邏輯表達式來做出二元決策，判斷異常是否屬於某一類。\n- 支援各種異常的大小、形狀、位置和顏色屬性。詳情請參見附錄。\n- 目前僅支援 AND 邏輯函數組合。基礎設施支援任何邏輯函數定義。\n- 僅支援豐富事件異常（大多數表面檢測引擎）。\n- 豐富類別獨立於表面檢測算法的內在分類方案運作。注意：不禁用內在方案可能導致重複缺陷。\n- 未來可以輕鬆添加更多異常特徵。\n- 計劃實施過濾/分類規則的自動生成。\n\n這些描述提供了關於系統如何處理和分類表面異常的詳細信息，並指出了系統的靈活性和未來擴展的可能性。"
+      }
+    ]
+  },
+  "Page 52": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 52\nGENERAL CLASSIFIER EXAMPLE",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n52  \n一般分類器範例",
+    "image": "### 1. /rdtd_result/page_52/img/dstable/img_.jpg\n這是一個表格，表格中列出了不同的評估選項及其對應的測試條件。表格分為三列：編號（#）、評估選項（Evaluation options）和測試條件（Test condition）。\n\n1. 編號1的評估選項是「In Range」，其測試條件是「Low <= Value <= High」，表示值在低值和高值之間。\n2. 編號2的評估選項是「Out of range」，其測試條件是「Low > Value 或 Value > High」，表示值低於低值或高於高值。\n3. 編號3的評估選項是「Equal」，其測試條件是「Value == Low」，表示值等於低值。\n4. 編號4的評估選項是「Greater」，其測試條件是「Value > Low」，表示值大於低值。\n5. 編號5的評估選項是「Greater or Equal」，其測試條件是「Value >= Low」，表示值大於或等於低值。\n6. 編號6的評估選項是「Less」，其測試條件是「Value < High」，表示值小於高值。\n7. 編號7的評估選項是「Less or Equal」，其測試條件是「Value <= High」，表示值小於或等於高值。\n8. 編號8的評估選項是「Not Equal」，其測試條件是「Value != Low」，表示值不等於低值。\n### 2. /rdtd_result/page_52/img/eeLarge/img_.jpg\n這張圖片展示了一個通用分類器的例子，分為兩部分：左側是表格，右側是邏輯圖。\n\n**左側表格：**\n表格列出了不同的評估選項及其對應的測試條件。表格有三列：編號（#）、評估選項（Evaluation options）、測試條件（Test condition）。具體內容如下：\n1. In Range: Low <= Value <= High\n2. Out of range: Low > Value 或 Value > High\n3. Equal: Value == Low\n4. Greater: Value > Low\n5. Greater or Equal: Value >= Low\n6. Less: Value < High\n7. Less or Equal: Value <= High\n8. Not Equal: Value != Low\n\n**右側邏輯圖：**\n邏輯圖展示了一個由特徵評估器和邏輯運算組成的結構。圖中包含：\n- 四個特徵評估器（Feature 1 Evaluator、Feature 2 Evaluator、Feature 's' Evaluator、Feature 'z' Evaluator）。\n- 兩個邏輯運算節點：兩個“AND”節點和一個“OR”節點。\n- 邏輯運算的結果會導出為“True”或“False”。\n- 圖片底部的文字說明此結構支持任何類型的邏輯表達式。\n\n圖片右上角有Camtek的標誌，背景為淺色。整體設計旨在展示如何使用邏輯運算和特徵評估來進行分類。\n### 3. /rdtd_result/page_52/img/eeLarge/img_2.jpg\n這張圖片展示了一個邏輯表達式的示意圖。圖中有四個綠色方框，分別標示為「Feature 1 Evaluator」、「Feature 2 Evaluator」、「Feature 's' Evaluator」和「Feature 'z' Evaluator」。這些方框代表不同的特徵評估器。\n\n每個特徵評估器都通過藍色箭頭連接到兩個黃色圓形，這些圓形分別標示為「And」。這意味著特徵評估器的結果需要通過「And」運算符進行邏輯運算。\n\n兩個「And」運算符的結果進一步通過藍色箭頭連接到一個標示為「Or」的黃色圓形。這表示「And」運算的結果需要通過「Or」運算符進行邏輯運算。\n\n最終，「Or」運算符的結果指向兩個文本，分別是「True」和「False」，用不同顏色標示（綠色和紅色），表示邏輯表達式的最終結果可以是「真」或「假」。\n\n圖片底部有一行文字：「Supports any kind of logic expression」，表示此邏輯結構支持任何類型的邏輯表達式。\n\n圖片右上角有一個標誌和文字「Camtek」，可能代表製作或提供此圖的公司或品牌。\n### 4. /rdtd_result/page_52/img/eeMedian/img_.jpg\n這張圖片展示了一個邏輯表達式的流程圖。圖中包含四個特徵評估器（Feature Evaluator），分別標記為「Feature 1 Evaluator」、「Feature 2 Evaluator」、「Feature 's' Evaluator」和「Feature 'z' Evaluator」。這些評估器的輸出通過邏輯運算符進行組合。\n\n- 「Feature 1 Evaluator」和「Feature 2 Evaluator」的輸出通過一個「And」運算符進行組合。\n- 「Feature 's' Evaluator」和「Feature 'z' Evaluator」的輸出也通過另一個「And」運算符進行組合。\n- 這兩個「And」運算符的結果進一步通過一個「Or」運算符進行組合。\n\n最終，這個「Or」運算符的結果會產生一個布爾值，可能是「True」或「False」。圖片底部有一行文字說明：「Supports any kind of logic expression」，表示這個流程圖支持任何形式的邏輯表達式。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_52/img/dstable/img_.jpg",
+        "title": "評估選項與測試條件對照表",
+        "content": "這是一個表格，表格中列出了不同的評估選項及其對應的測試條件。表格分為三列：編號（#）、評估選項（Evaluation options）和測試條件（Test condition）。\n\n1. 編號1的評估選項是「In Range」，其測試條件是「Low <= Value <= High」，表示值在低值和高值之間。\n2. 編號2的評估選項是「Out of range」，其測試條件是「Low > Value 或 Value > High」，表示值低於低值或高於高值。\n3. 編號3的評估選項是「Equal」，其測試條件是「Value == Low」，表示值等於低值。\n4. 編號4的評估選項是「Greater」，其測試條件是「Value > Low」，表示值大於低值。\n5. 編號5的評估選項是「Greater or Equal」，其測試條件是「Value >= Low」，表示值大於或等於低值。\n6. 編號6的評估選項是「Less」，其測試條件是「Value < High」，表示值小於高值。\n7. 編號7的評估選項是「Less or Equal」，其測試條件是「Value <= High」，表示值小於或等於高值。\n8. 編號8的評估選項是「Not Equal」，其測試條件是「Value != Low」，表示值不等於低值。"
+      },
+      {
+        "path": "rdtd_result/page_52/img/eeLarge/img_.jpg",
+        "title": "通用分類器示例：表格與邏輯圖展示",
+        "content": "這張圖片展示了一個通用分類器的例子，分為兩部分：左側是表格，右側是邏輯圖。\n\n**左側表格：**\n表格列出了不同的評估選項及其對應的測試條件。表格有三列：編號（#）、評估選項（Evaluation options）、測試條件（Test condition）。具體內容如下：\n1. In Range: Low <= Value <= High\n2. Out of range: Low > Value 或 Value > High\n3. Equal: Value == Low\n4. Greater: Value > Low\n5. Greater or Equal: Value >= Low\n6. Less: Value < High\n7. Less or Equal: Value <= High\n8. Not Equal: Value != Low\n\n**右側邏輯圖：**\n邏輯圖展示了一個由特徵評估器和邏輯運算組成的結構。圖中包含：\n- 四個特徵評估器（Feature 1 Evaluator、Feature 2 Evaluator、Feature 's' Evaluator、Feature 'z' Evaluator）。\n- 兩個邏輯運算節點：兩個“AND”節點和一個“OR”節點。\n- 邏輯運算的結果會導出為“True”或“False”。\n- 圖片底部的文字說明此結構支持任何類型的邏輯表達式。\n\n圖片右上角有Camtek的標誌，背景為淺色。整體設計旨在展示如何使用邏輯運算和特徵評估來進行分類。"
+      },
+      {
+        "path": "rdtd_result/page_52/img/eeLarge/img_2.jpg",
+        "title": "邏輯表達式示意圖：特徵評估與運算流程",
+        "content": "這張圖片展示了一個邏輯表達式的示意圖。圖中有四個綠色方框，分別標示為「Feature 1 Evaluator」、「Feature 2 Evaluator」、「Feature 's' Evaluator」和「Feature 'z' Evaluator」。這些方框代表不同的特徵評估器。\n\n每個特徵評估器都通過藍色箭頭連接到兩個黃色圓形，這些圓形分別標示為「And」。這意味著特徵評估器的結果需要通過「And」運算符進行邏輯運算。\n\n兩個「And」運算符的結果進一步通過藍色箭頭連接到一個標示為「Or」的黃色圓形。這表示「And」運算的結果需要通過「Or」運算符進行邏輯運算。\n\n最終，「Or」運算符的結果指向兩個文本，分別是「True」和「False」，用不同顏色標示（綠色和紅色），表示邏輯表達式的最終結果可以是「真」或「假」。\n\n圖片底部有一行文字：「Supports any kind of logic expression」，表示此邏輯結構支持任何類型的邏輯表達式。\n\n圖片右上角有一個標誌和文字「Camtek」，可能代表製作或提供此圖的公司或品牌。"
+      },
+      {
+        "path": "rdtd_result/page_52/img/eeMedian/img_.jpg",
+        "title": "邏輯表達式流程圖概述",
+        "content": "這張圖片展示了一個邏輯表達式的流程圖。圖中包含四個特徵評估器（Feature Evaluator），分別標記為「Feature 1 Evaluator」、「Feature 2 Evaluator」、「Feature 's' Evaluator」和「Feature 'z' Evaluator」。這些評估器的輸出通過邏輯運算符進行組合。\n\n- 「Feature 1 Evaluator」和「Feature 2 Evaluator」的輸出通過一個「And」運算符進行組合。\n- 「Feature 's' Evaluator」和「Feature 'z' Evaluator」的輸出也通過另一個「And」運算符進行組合。\n- 這兩個「And」運算符的結果進一步通過一個「Or」運算符進行組合。\n\n最終，這個「Or」運算符的結果會產生一個布爾值，可能是「True」或「False」。圖片底部有一行文字說明：「Supports any kind of logic expression」，表示這個流程圖支持任何形式的邏輯表達式。"
+      }
+    ]
+  },
+  "Page 53": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 53\nABNOMAL FEATURE PROPERTIES -1",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 53\n異常特徵屬性 -1",
+    "image": "### 1. /rdtd_result/page_53/img/dstable/img_.jpg\n這是一個表格，標題為「Shape Properties」，描述了與形狀相關的各種屬性及其定義。表格分為兩欄：「Name」和「Description」。\n\n1. **Width**: 描述物體的真實寬度，適用於某些物體類型。寬度是從周長(P)和面積(A)推導出來的，假設P = 2(長度 + 寬度)且A = 長度 x 寬度。通常對於細長的斑點是準確的。\n\n2. **Length**: 描述物體的真實長度，適用於某些物體類型。長度是從周長(P)和面積(A)推導出來的，假設P = 2(長度 + 寬度)且A = 長度 x 寬度。通常對於細長的斑點是準確的。\n\n3. **Area**: 確定異常中的像素數量（不計算孔洞）。\n\n4. **Dark Area**: 確定異常中低於LSL的暗像素數量（不計算孔洞）。\n\n5. **Bright Area**: 確定異常中高於USL的亮像素數量（不計算孔洞）。\n\n6. **Elongation**: 確定一個等於長度/寬度的值，應用於細長物體。\n\n7. **Major Axis Direction**: 確定斑點具有最小慣性矩的角度。對於細長斑點，它與最長軸對齊。結果始終在-90°和+90°之間，從正X軸逆時針測量。\n\n8. **BBox Width**: 確定在檢查一定數量的角度後找到的最短卡尺直徑。注意此特徵對於細長斑點可能不太準確。\n\n9. **BBox Length**: 確定在檢查一定數量的角度後找到的最長卡尺直徑。注意此特徵對於細長斑點可能不太準確。\n\n10. **BBox Elongation**: 確定斑點形狀的度量。等於BBox Length/BBox Width。對於合理緊湊的物體是準確的，但對於非常細長的物體則不太準確。\n\n11. **BBox Direction**: 確定達到BBox Length的角度，正值表示從正X軸逆時針位移。\n\n表格底部有一個註釋，說明「Elongation vs box elongation: 顯示的形狀被認為是細長的（Length >> width），但不被認為是盒子細長（BBoxLength==BBoxWidth）」。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_53/img/dstable/img_.jpg",
+        "title": "形狀屬性與定義概述表格",
+        "content": "這是一個表格，標題為「Shape Properties」，描述了與形狀相關的各種屬性及其定義。表格分為兩欄：「Name」和「Description」。\n\n1. **Width**: 描述物體的真實寬度，適用於某些物體類型。寬度是從周長(P)和面積(A)推導出來的，假設P = 2(長度 + 寬度)且A = 長度 x 寬度。通常對於細長的斑點是準確的。\n\n2. **Length**: 描述物體的真實長度，適用於某些物體類型。長度是從周長(P)和面積(A)推導出來的，假設P = 2(長度 + 寬度)且A = 長度 x 寬度。通常對於細長的斑點是準確的。\n\n3. **Area**: 確定異常中的像素數量（不計算孔洞）。\n\n4. **Dark Area**: 確定異常中低於LSL的暗像素數量（不計算孔洞）。\n\n5. **Bright Area**: 確定異常中高於USL的亮像素數量（不計算孔洞）。\n\n6. **Elongation**: 確定一個等於長度/寬度的值，應用於細長物體。\n\n7. **Major Axis Direction**: 確定斑點具有最小慣性矩的角度。對於細長斑點，它與最長軸對齊。結果始終在-90°和+90°之間，從正X軸逆時針測量。\n\n8. **BBox Width**: 確定在檢查一定數量的角度後找到的最短卡尺直徑。注意此特徵對於細長斑點可能不太準確。\n\n9. **BBox Length**: 確定在檢查一定數量的角度後找到的最長卡尺直徑。注意此特徵對於細長斑點可能不太準確。\n\n10. **BBox Elongation**: 確定斑點形狀的度量。等於BBox Length/BBox Width。對於合理緊湊的物體是準確的，但對於非常細長的物體則不太準確。\n\n11. **BBox Direction**: 確定達到BBox Length的角度，正值表示從正X軸逆時針位移。\n\n表格底部有一個註釋，說明「Elongation vs box elongation: 顯示的形狀被認為是細長的（Length >> width），但不被認為是盒子細長（BBoxLength==BBoxWidth）」。"
+      }
+    ]
+  },
+  "Page 54": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 54\nABNOMAL FEATURE PROPERTIES -2",
+    "translated_text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n54\n異常特徵屬性 -2",
+    "image": "### 1. /rdtd_result/page_54/img/dstable/img_.jpg\n這是一個表格，描述了三個形狀特徵的名稱、描述和計算公式。表格分為兩列：Name（名稱）和 Description（描述）。\n\n1. **Compactness (Reciprocal Form Factor)**:\n   - **描述**：用於確定形狀的緊湊程度。形狀越複雜，值越大。形狀越圓滑，緊湊性越低。完美圓形的最小值為1.0。\n   - **公式**：\\[ \\text{compactness} = \\frac{\\text{perimeter}^2}{4\\pi \\text{Area}} \\]\n\n2. **Roughness (Convexity)**:\n   - **描述**：用於測量斑點的粗糙程度。光滑的凸形物體將具有最小的粗糙度1.0。\n   - **公式**：\\[ \\text{Roughness} = \\frac{\\text{Perimeter}}{\\text{Convex Hull Perimeter}} \\]\n\n3. **Solidity**:\n   - **描述**：確定斑點面積與其凸包面積之間的比率。沒有孔的凸形物體將具有較高的實心度（最大1.0）。\n   - **公式**：\\[ \\text{solidity} = \\frac{\\text{Area}}{\\text{Convex Hull Area}} \\]\n\n這些特徵用於分析形狀的幾何特性，特別是在圖像處理和計算機視覺中。\n### 2. /rdtd_result/page_54/img/eeLarge/img_.jpg\n這張圖片是一個表格，標題為「ABNORMAL FEATURE PROPERTIES -2」，描述了三種異常特徵屬性：Compactness、Roughness (Convexity) 和 Solidity。表格分為兩欄，分別是「Name」和「Description」。\n\n1. **Compactness (Reciprocal Form Factor)**:\n   - **Description**: 描述了形狀的緊湊程度。形狀越複雜，值越大。形狀越圓滑，緊湊性越低。完美圓形缺陷的最小值為1.0。\n   - **公式**: compactness = (perimeter²) / (4πArea)\n\n2. **Roughness (Convexity)**:\n   - **Description**: 測量一個斑點的粗糙程度。平滑的凸形物體將具有最小的粗糙度，值為1.0。\n   - **公式**: Roughness = Perimeter / Convex Hull Perimeter\n\n3. **Solidity**:\n   - **Description**: 確定斑點面積與斑點凸包面積之間的比率。沒有孔的凸形物體將具有較高的實心度，最大值為1.0。\n   - **公式**: solidity = Area / Convex Hull Area\n\n圖片的右上角有一個標識，顯示為「Camt」，可能是製作這張圖片的軟體或公司名稱。整體設計簡潔，使用了淺色背景和深色文字，便於閱讀。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_54/img/dstable/img_.jpg",
+        "title": "形狀特徵分析：緊湊性、粗糙度與實心度",
+        "content": "這是一個表格，描述了三個形狀特徵的名稱、描述和計算公式。表格分為兩列：Name（名稱）和 Description（描述）。\n\n1. **Compactness (Reciprocal Form Factor)**:\n   - **描述**：用於確定形狀的緊湊程度。形狀越複雜，值越大。形狀越圓滑，緊湊性越低。完美圓形的最小值為1.0。\n   - **公式**：\\[ \\text{compactness} = \\frac{\\text{perimeter}^2}{4\\pi \\text{Area}} \\]\n\n2. **Roughness (Convexity)**:\n   - **描述**：用於測量斑點的粗糙程度。光滑的凸形物體將具有最小的粗糙度1.0。\n   - **公式**：\\[ \\text{Roughness} = \\frac{\\text{Perimeter}}{\\text{Convex Hull Perimeter}} \\]\n\n3. **Solidity**:\n   - **描述**：確定斑點面積與其凸包面積之間的比率。沒有孔的凸形物體將具有較高的實心度（最大1.0）。\n   - **公式**：\\[ \\text{solidity} = \\frac{\\text{Area}}{\\text{Convex Hull Area}} \\]\n\n這些特徵用於分析形狀的幾何特性，特別是在圖像處理和計算機視覺中。"
+      },
+      {
+        "path": "rdtd_result/page_54/img/eeLarge/img_.jpg",
+        "title": "異常特徵屬性表：緊湊性、粗糙度、實心度分析",
+        "content": "這張圖片是一個表格，標題為「ABNORMAL FEATURE PROPERTIES -2」，描述了三種異常特徵屬性：Compactness、Roughness (Convexity) 和 Solidity。表格分為兩欄，分別是「Name」和「Description」。\n\n1. **Compactness (Reciprocal Form Factor)**:\n   - **Description**: 描述了形狀的緊湊程度。形狀越複雜，值越大。形狀越圓滑，緊湊性越低。完美圓形缺陷的最小值為1.0。\n   - **公式**: compactness = (perimeter²) / (4πArea)\n\n2. **Roughness (Convexity)**:\n   - **Description**: 測量一個斑點的粗糙程度。平滑的凸形物體將具有最小的粗糙度，值為1.0。\n   - **公式**: Roughness = Perimeter / Convex Hull Perimeter\n\n3. **Solidity**:\n   - **Description**: 確定斑點面積與斑點凸包面積之間的比率。沒有孔的凸形物體將具有較高的實心度，最大值為1.0。\n   - **公式**: solidity = Area / Convex Hull Area\n\n圖片的右上角有一個標識，顯示為「Camt」，可能是製作這張圖片的軟體或公司名稱。整體設計簡潔，使用了淺色背景和深色文字，便於閱讀。"
+      }
+    ]
+  },
+  "Page 55": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 55\nABNOMAL FEATURE PROPERTIES -3",
+    "translated_text": "Camtek Ltd© 版權所有 2017。保留所有權利  \nCamtek Ltd© 版權所有 2017。保留所有權利  \nCamtek Ltd© 版權所有 2017。保留所有權利  \n55  \n異常特徵屬性 -3",
+    "image": "### 1. /rdtd_result/page_55/img/eeLarge/img_.jpg\n這張圖片的標題是「ABNOMAL FEATURE PROPERTIES -3」，顯示了一些與形狀相關的術語和概念。圖片的左上角標有「Shape Terms Explained」，表示這是一個解釋形狀術語的圖示。\n\n圖片中間有一個不規則的黑色曲線形狀，周圍標註了多個形狀屬性：\n\n1. **Convex Hull Area**：用紅色標註，位於形狀的上方，表示形狀的凸包面積。\n2. **Area**：用紅色標註，指向形狀的內部，表示形狀的面積。\n3. **Perimeter**：用紅色標註，指向形狀的邊界，表示形狀的周長。\n4. **Convex Hull Perimeter**：用紅色標註，位於形狀的上方，表示形狀的凸包周長。\n5. **Length** 和 **Width**：用紅色標註，分別指向形狀的長度和寬度。\n6. **Major axis direction**：用綠色標註，指示形狀的主軸方向。\n7. **BBox Length** 和 **BBox Width**：用黃色標註，分別指向形狀的邊界框的長度和寬度。\n\n圖片的右上角有Camtek公司的標誌，左下角有版權聲明「Copyright of Camtek Ltd © 2017. All rights reserved」。整體上，這張圖片用於解釋與形狀分析相關的不同屬性和術語。\n### 2. /rdtd_result/page_55/img/eeMedian/img_.jpg\n這張圖片標題為「Shape Terms Explained」，展示了與形狀相關的不同術語和概念。圖片中包含一個彎曲的形狀，並用不同的箭頭和標籤來指示各種測量和特徵：\n\n1. **Convex Hull Area**：用紅色填充區域表示，指的是包圍形狀的最小凸多邊形的面積。\n\n2. **Area**：用紅色曲線標示，指的是形狀本身的面積。\n\n3. **Perimeter**：用紅色曲線標示，指的是形狀的周長。\n\n4. **Convex Hull Perimeter**：用紅色曲線標示，指的是包圍形狀的最小凸多邊形的周長。\n\n5. **Length**：用紅色標示，指的是形狀的長度。\n\n6. **Width**：用紅色標示，指的是形狀的寬度。\n\n7. **Major axis direction**：用綠色箭頭表示，指示形狀的主要軸方向。\n\n8. **BBox Length**：用黃色箭頭表示，指的是包圍形狀的最小矩形的長度。\n\n9. **BBox Width**：用黃色箭頭表示，指的是包圍形狀的最小矩形的寬度。\n\n這些術語和概念通常用於計算機視覺和形狀分析中，以描述和量化形狀的特徵。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_55/img/eeLarge/img_.jpg",
+        "title": "形狀術語與屬性圖示解析",
+        "content": "這張圖片的標題是「ABNOMAL FEATURE PROPERTIES -3」，顯示了一些與形狀相關的術語和概念。圖片的左上角標有「Shape Terms Explained」，表示這是一個解釋形狀術語的圖示。\n\n圖片中間有一個不規則的黑色曲線形狀，周圍標註了多個形狀屬性：\n\n1. **Convex Hull Area**：用紅色標註，位於形狀的上方，表示形狀的凸包面積。\n2. **Area**：用紅色標註，指向形狀的內部，表示形狀的面積。\n3. **Perimeter**：用紅色標註，指向形狀的邊界，表示形狀的周長。\n4. **Convex Hull Perimeter**：用紅色標註，位於形狀的上方，表示形狀的凸包周長。\n5. **Length** 和 **Width**：用紅色標註，分別指向形狀的長度和寬度。\n6. **Major axis direction**：用綠色標註，指示形狀的主軸方向。\n7. **BBox Length** 和 **BBox Width**：用黃色標註，分別指向形狀的邊界框的長度和寬度。\n\n圖片的右上角有Camtek公司的標誌，左下角有版權聲明「Copyright of Camtek Ltd © 2017. All rights reserved」。整體上，這張圖片用於解釋與形狀分析相關的不同屬性和術語。"
+      },
+      {
+        "path": "rdtd_result/page_55/img/eeMedian/img_.jpg",
+        "title": "形狀術語與概念圖解",
+        "content": "這張圖片標題為「Shape Terms Explained」，展示了與形狀相關的不同術語和概念。圖片中包含一個彎曲的形狀，並用不同的箭頭和標籤來指示各種測量和特徵：\n\n1. **Convex Hull Area**：用紅色填充區域表示，指的是包圍形狀的最小凸多邊形的面積。\n\n2. **Area**：用紅色曲線標示，指的是形狀本身的面積。\n\n3. **Perimeter**：用紅色曲線標示，指的是形狀的周長。\n\n4. **Convex Hull Perimeter**：用紅色曲線標示，指的是包圍形狀的最小凸多邊形的周長。\n\n5. **Length**：用紅色標示，指的是形狀的長度。\n\n6. **Width**：用紅色標示，指的是形狀的寬度。\n\n7. **Major axis direction**：用綠色箭頭表示，指示形狀的主要軸方向。\n\n8. **BBox Length**：用黃色箭頭表示，指的是包圍形狀的最小矩形的長度。\n\n9. **BBox Width**：用黃色箭頭表示，指的是包圍形狀的最小矩形的寬度。\n\n這些術語和概念通常用於計算機視覺和形狀分析中，以描述和量化形狀的特徵。"
+      }
+    ]
+  },
+  "Page 56": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 56\nABNOMAL FEATURE PROPERTIES -4",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n56  \n異常特徵屬性 -4",
+    "image": "### 1. /rdtd_result/page_56/img/dsfig/img_.jpg\n這張圖片展示了不同形狀的圖形在四個不同屬性上的變化，這些屬性分別是粗糙度（Roughness）、緊湊度（Compactness）、實心度（Solidity）和邊界框拉伸度（BBox Elongation）。\n\n1. **粗糙度（Roughness）**：\n   - 圖片左上方的圖形從左到右依次排列，從圓形、五邊形、半圓形、花形到水滴形和五角星形。\n   - 這些形狀從左到右，粗糙度從低到高。\n\n2. **緊湊度（Compactness）**：\n   - 圖片左下方的圖形從左到右依次排列，從圓形、水滴形、五邊形、花形到五角星形。\n   - 這些形狀從左到右，緊湊度從低到高。\n\n3. **實心度（Solidity）**：\n   - 圖片左下方的圖形從左到右依次排列，從水滴形、五角星形、花形、五邊形到圓形。\n   - 這些形狀從左到右，實心度從低到高。\n\n4. **邊界框拉伸度（BBox Elongation）**：\n   - 圖片右上方的圖形從左到右依次排列，從圓形、五角星形、五邊形、花形到水滴形。\n   - 這些形狀從左到右，邊界框拉伸度從低到高。\n\n5. **拉伸度（Elongation）**：\n   - 圖片右下方的圖形從左到右依次排列，從圓形、五邊形、花形、水滴形到五角星形。\n   - 這些形狀從左到右，拉伸度從低到高。\n\n每個屬性都有一個箭頭指示，從低到高，並且屬性名稱用紅色字體標示。這些圖形的排列展示了不同形狀在這些屬性上的變化。\n### 2. /rdtd_result/page_56/img/dstable/img_.jpg\n這是一個箭頭圖示，箭頭從左向右指向。箭頭的顏色是淺藍色，並且在箭頭上有三個文字標示。從左到右依次是：\n\n1. \"Low\" - 這個詞是藍色的。\n2. \"Elongation\" - 這個詞是紅色的。\n3. \"High\" - 這個詞是藍色的。\n\n這個圖示可能用來表示某種性質或參數的變化範圍，從低到高，特別是與\"Elongation\"（延伸性）相關。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_56/img/dsfig/img_.jpg",
+        "title": "圖形屬性變化展示：粗糙度、緊湊度等",
+        "content": "這張圖片展示了不同形狀的圖形在四個不同屬性上的變化，這些屬性分別是粗糙度（Roughness）、緊湊度（Compactness）、實心度（Solidity）和邊界框拉伸度（BBox Elongation）。\n\n1. **粗糙度（Roughness）**：\n   - 圖片左上方的圖形從左到右依次排列，從圓形、五邊形、半圓形、花形到水滴形和五角星形。\n   - 這些形狀從左到右，粗糙度從低到高。\n\n2. **緊湊度（Compactness）**：\n   - 圖片左下方的圖形從左到右依次排列，從圓形、水滴形、五邊形、花形到五角星形。\n   - 這些形狀從左到右，緊湊度從低到高。\n\n3. **實心度（Solidity）**：\n   - 圖片左下方的圖形從左到右依次排列，從水滴形、五角星形、花形、五邊形到圓形。\n   - 這些形狀從左到右，實心度從低到高。\n\n4. **邊界框拉伸度（BBox Elongation）**：\n   - 圖片右上方的圖形從左到右依次排列，從圓形、五角星形、五邊形、花形到水滴形。\n   - 這些形狀從左到右，邊界框拉伸度從低到高。\n\n5. **拉伸度（Elongation）**：\n   - 圖片右下方的圖形從左到右依次排列，從圓形、五邊形、花形、水滴形到五角星形。\n   - 這些形狀從左到右，拉伸度從低到高。\n\n每個屬性都有一個箭頭指示，從低到高，並且屬性名稱用紅色字體標示。這些圖形的排列展示了不同形狀在這些屬性上的變化。"
+      },
+      {
+        "path": "rdtd_result/page_56/img/dstable/img_.jpg",
+        "title": "延伸性變化範圍圖示",
+        "content": "這是一個箭頭圖示，箭頭從左向右指向。箭頭的顏色是淺藍色，並且在箭頭上有三個文字標示。從左到右依次是：\n\n1. \"Low\" - 這個詞是藍色的。\n2. \"Elongation\" - 這個詞是紅色的。\n3. \"High\" - 這個詞是藍色的。\n\n這個圖示可能用來表示某種性質或參數的變化範圍，從低到高，特別是與\"Elongation\"（延伸性）相關。"
+      }
+    ]
+  },
+  "Page 57": {
+    "text": "Copyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\nCopyright of Camtek Ltd©  2017. All rights reserved\n 57\nABNOMAL FEATURE PROPERTIES -5",
+    "translated_text": "版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n版權屬於 Camtek Ltd© 2017。保留所有權利  \n57  \n異常特徵屬性 -5",
+    "image": "### 1. /rdtd_result/page_57/img/dsfig/img_.jpg\n這張圖片是一個區域示意圖，標題為「Zone Explained」。圖中有三個不同的區域，分別標示為Zone 1、Zone 2和Zone 3。\n\n- Zone 1：背景為綠色，覆蓋整個圖的底層。\n- Zone 2：位於Zone 1的上層，呈現紅色矩形形狀。\n- Zone 3：位於Zone 1的上層，呈現藍色橢圓形狀。\n\n此外，圖中還有一個「Defect outline」，以黑色虛線勾勒出來，部分覆蓋在Zone 2和Zone 3上。這個缺陷輪廓似乎表示某種不規則形狀的區域，可能用於指示Zone 2和Zone 3之間的交互或重疊部分。\n### 2. /rdtd_result/page_57/img/dsfig/img_2.jpg\n這是一個表格，包含兩列和兩欄。表格的標題行有兩個欄位，分別是「Feature」和「Value」。在「Feature」欄下，有兩個特徵：「DominantZone」和「Extra zones」。對應的「Value」欄中，「DominantZone」的值是「2」，而「Extra zones」的值是「1,3」。表格的背景色是淺藍色，標題行的背景色稍微深一些。\n### 3. /rdtd_result/page_57/img/dsfig/img_3.jpg\n這張圖片展示了一個由三個區域組成的示意圖。整個背景是綠色的，標記為「Zone 1」。在這個綠色背景上，有兩個不同顏色的區域：\n\n1. **Zone 2**：位於左側，呈紅色矩形形狀，並且在其內部有文字標記「Zone 2」。此外，Zone 2內部有一個不規則形狀的輪廓，標記為「Defect outline」，表示可能存在缺陷的區域。\n\n2. **Zone 3**：位於右側，呈藍色橢圓形狀，並且在其內部有文字標記「Zone 3」。\n\n「Defect outline」的輪廓部分延伸至Zone 3，顯示出缺陷可能影響到Zone 3的部分區域。整個圖示可能用於表示某種區域劃分或檢測系統，其中Zone 2和Zone 3是Zone 1的一部分，並且Zone 2中存在一個缺陷輪廓。\n### 4. /rdtd_result/page_57/img/dstable/img_.jpg\n這是一個表格，包含兩個欄位：Name（名稱）和 Description（描述）。表格列出了與異常像素位置相關的不同參數及其描述。以下是表格的詳細內容：\n\n1. **Dominant Zone**\n   - 描述：確定異常像素主要所在的區域（ID）。\n\n2. **Extra Zone**\n   - 描述：確定異常像素所在的最多4個附加區域（ID）。\n\n3. **Die Position X**\n   - 描述：確定異常的X方向中心位置，相對於晶片的左上角。\n\n4. **Die Position Y**\n   - 描述：確定異常的Y方向中心位置，相對於晶片的左上角。\n\n5. **Wafer Position Radial**\n   - 描述：確定異常的徑向中心位置，相對於晶圓中心。需要在晶圓對準後進行晶圓中心教學，否則結果可能會偏移或無意義。\n\n6. **Wafer Position Angular**\n   - 描述：確定異常的角度（切線）中心位置，相對於晶圓中心。需要在晶圓對準後進行晶圓中心教學，否則結果可能會偏移或無意義。\n\n表格中的每一行都交替使用了不同的背景顏色，以便更清晰地區分不同的參數。\n### 5. /rdtd_result/page_57/img/eeMedian/img_.jpg\n這張圖片顯示了一行文字，內容是「ABNOMAL FEATURE PROPERTIES -5」。文字使用大寫字母，顏色為深藍色，背景是淺色的。文字的字體較粗，可能是用於標題或強調某個主題。值得注意的是，「ABNOMAL」這個詞可能是「ABNORMAL」的拼寫錯誤。右側的「-5」可能表示某種數值或指標。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_57/img/dsfig/img_.jpg",
+        "title": "區域示意圖：三區域與缺陷輪廓分析",
+        "content": "這張圖片是一個區域示意圖，標題為「Zone Explained」。圖中有三個不同的區域，分別標示為Zone 1、Zone 2和Zone 3。\n\n- Zone 1：背景為綠色，覆蓋整個圖的底層。\n- Zone 2：位於Zone 1的上層，呈現紅色矩形形狀。\n- Zone 3：位於Zone 1的上層，呈現藍色橢圓形狀。\n\n此外，圖中還有一個「Defect outline」，以黑色虛線勾勒出來，部分覆蓋在Zone 2和Zone 3上。這個缺陷輪廓似乎表示某種不規則形狀的區域，可能用於指示Zone 2和Zone 3之間的交互或重疊部分。"
+      },
+      {
+        "path": "rdtd_result/page_57/img/dsfig/img_2.jpg",
+        "title": "表格顯示區域特徵和值",
+        "content": "這是一個表格，包含兩列和兩欄。表格的標題行有兩個欄位，分別是「Feature」和「Value」。在「Feature」欄下，有兩個特徵：「DominantZone」和「Extra zones」。對應的「Value」欄中，「DominantZone」的值是「2」，而「Extra zones」的值是「1,3」。表格的背景色是淺藍色，標題行的背景色稍微深一些。"
+      },
+      {
+        "path": "rdtd_result/page_57/img/dsfig/img_3.jpg",
+        "title": "三區域示意圖：缺陷影響分析",
+        "content": "這張圖片展示了一個由三個區域組成的示意圖。整個背景是綠色的，標記為「Zone 1」。在這個綠色背景上，有兩個不同顏色的區域：\n\n1. **Zone 2**：位於左側，呈紅色矩形形狀，並且在其內部有文字標記「Zone 2」。此外，Zone 2內部有一個不規則形狀的輪廓，標記為「Defect outline」，表示可能存在缺陷的區域。\n\n2. **Zone 3**：位於右側，呈藍色橢圓形狀，並且在其內部有文字標記「Zone 3」。\n\n「Defect outline」的輪廓部分延伸至Zone 3，顯示出缺陷可能影響到Zone 3的部分區域。整個圖示可能用於表示某種區域劃分或檢測系統，其中Zone 2和Zone 3是Zone 1的一部分，並且Zone 2中存在一個缺陷輪廓。"
+      },
+      {
+        "path": "rdtd_result/page_57/img/dstable/img_.jpg",
+        "title": "異常像素位置參數表格概述",
+        "content": "這是一個表格，包含兩個欄位：Name（名稱）和 Description（描述）。表格列出了與異常像素位置相關的不同參數及其描述。以下是表格的詳細內容：\n\n1. **Dominant Zone**\n   - 描述：確定異常像素主要所在的區域（ID）。\n\n2. **Extra Zone**\n   - 描述：確定異常像素所在的最多4個附加區域（ID）。\n\n3. **Die Position X**\n   - 描述：確定異常的X方向中心位置，相對於晶片的左上角。\n\n4. **Die Position Y**\n   - 描述：確定異常的Y方向中心位置，相對於晶片的左上角。\n\n5. **Wafer Position Radial**\n   - 描述：確定異常的徑向中心位置，相對於晶圓中心。需要在晶圓對準後進行晶圓中心教學，否則結果可能會偏移或無意義。\n\n6. **Wafer Position Angular**\n   - 描述：確定異常的角度（切線）中心位置，相對於晶圓中心。需要在晶圓對準後進行晶圓中心教學，否則結果可能會偏移或無意義。\n\n表格中的每一行都交替使用了不同的背景顏色，以便更清晰地區分不同的參數。"
+      },
+      {
+        "path": "rdtd_result/page_57/img/eeMedian/img_.jpg",
+        "title": "圖片中的文字錯誤與指標分析",
+        "content": "這張圖片顯示了一行文字，內容是「ABNOMAL FEATURE PROPERTIES -5」。文字使用大寫字母，顏色為深藍色，背景是淺色的。文字的字體較粗，可能是用於標題或強調某個主題。值得注意的是，「ABNOMAL」這個詞可能是「ABNORMAL」的拼寫錯誤。右側的「-5」可能表示某種數值或指標。"
+      }
+    ]
+  },
+  "Page 58": {
+    "text": "T H A N K\nY O U !",
+    "image": "### 1. /rdtd_result/page_58/img/dsfig/img_.jpg\n這張圖片展示了一個半導體晶圓的特寫。晶圓表面上排列著許多矩形的芯片，每個芯片之間有明顯的分隔線。整個晶圓呈現出規則的網格狀排列，芯片的形狀和大小一致。晶圓的顏色呈現出金黃色，這可能是由於光線的反射或是材料本身的顏色。晶圓的左下角有一個缺口，這通常是用來定位晶圓的方向。晶圓上的芯片可能是用於製造電子元件，如處理器或記憶體。這種晶圓通常在半導體製造業中使用，並且是電子設備的核心組成部分。\n### 2. /rdtd_result/page_58/img/eeMedian/img_.jpg\n這張圖片展示了Camtek公司的標誌和文字。標誌由一個藍色和灰色的圖形組成，圖形看起來像是兩個相互交疊的圓形或橢圓形。標誌下方是公司名稱“Camtek”，使用深藍色字體，字體設計簡潔現代。公司名稱下方有一行小字“See Beyond”，這可能是公司的口號或標語。\n\n在標誌和公司名稱下方，圖片中央有大寫字母的文字“THANK YOU!”。這些字母也使用深藍色字體，並且字體較大，顯示出感謝的訊息。整體設計簡潔，背景為淺色，突出文字和標誌。\n### 3. /rdtd_result/page_58/img/eeMedian/img_2.jpg\n這張圖片展示了Camtek公司的標誌和文字。標誌由一個深藍色和灰色組成的抽象形狀構成，形狀看起來像是兩個相互交疊的圓形或橢圓形。標誌下方是公司名稱“Camtek”，使用深藍色字體。公司名稱下方有一行小字“See Beyond”，同樣使用深藍色字體。圖片的下半部分有大寫字母“THANK YOU!”字樣，字體顏色也是深藍色。整體設計簡潔，背景為淺色，突出文字和標誌。",
+    "image_list": [
+      {
+        "path": "rdtd_result/page_58/img/dsfig/img_.jpg",
+        "title": "半導體晶圓特寫：芯片網格排列",
+        "content": "這張圖片展示了一個半導體晶圓的特寫。晶圓表面上排列著許多矩形的芯片，每個芯片之間有明顯的分隔線。整個晶圓呈現出規則的網格狀排列，芯片的形狀和大小一致。晶圓的顏色呈現出金黃色，這可能是由於光線的反射或是材料本身的顏色。晶圓的左下角有一個缺口，這通常是用來定位晶圓的方向。晶圓上的芯片可能是用於製造電子元件，如處理器或記憶體。這種晶圓通常在半導體製造業中使用，並且是電子設備的核心組成部分。"
+      },
+      {
+        "path": "rdtd_result/page_58/img/eeMedian/img_.jpg",
+        "title": "Camtek公司標誌與感謝訊息展示",
+        "content": "這張圖片展示了Camtek公司的標誌和文字。標誌由一個藍色和灰色的圖形組成，圖形看起來像是兩個相互交疊的圓形或橢圓形。標誌下方是公司名稱“Camtek”，使用深藍色字體，字體設計簡潔現代。公司名稱下方有一行小字“See Beyond”，這可能是公司的口號或標語。\n\n在標誌和公司名稱下方，圖片中央有大寫字母的文字“THANK YOU!”。這些字母也使用深藍色字體，並且字體較大，顯示出感謝的訊息。整體設計簡潔，背景為淺色，突出文字和標誌。"
+      },
+      {
+        "path": "rdtd_result/page_58/img/eeMedian/img_2.jpg",
+        "title": "Camtek公司標誌與感謝設計展示",
+        "content": "這張圖片展示了Camtek公司的標誌和文字。標誌由一個深藍色和灰色組成的抽象形狀構成，形狀看起來像是兩個相互交疊的圓形或橢圓形。標誌下方是公司名稱“Camtek”，使用深藍色字體。公司名稱下方有一行小字“See Beyond”，同樣使用深藍色字體。圖片的下半部分有大寫字母“THANK YOU!”字樣，字體顏色也是深藍色。整體設計簡潔，背景為淺色，突出文字和標誌。"
+      }
+    ]
+  }
+}

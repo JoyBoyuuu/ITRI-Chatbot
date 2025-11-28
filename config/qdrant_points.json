@@ -1,0 +1,45 @@
+{
+    "page": {
+        "type": "page",
+        "pdf_name": "datasheet_name",      
+        "page_name": "Page 12",
+        "text": "This is the original text on page 12...",
+        "content": "這是第12頁的翻譯內容..."
+    },
+    "image": {
+        "type": "image",
+        "pdf_name": "datasheet_name", 
+        "page_name": "Page 12",
+        "image_index": 0,
+        "path": "images/page_12_img_0.jpg",
+        "title": "System Overview Diagram",
+        "content": "This image shows the main components of the system."
+    },
+    "workflows": {
+        "type": "workflows",
+        "doc_name": "01.AC電池交換手順書(中)",
+        "workflow_id": "AC_BATTERY_REPLACEMENT_001",
+        "steps": [
+            {
+                "index": 1,
+                "content": "1.將AC後方的蓋板拆除",
+                "images": ["AC_BATTERY_REPLACEMENT_001/step1_01.png"]
+            },
+            {
+                "index": 2,
+                "content": "2.拆除之後往內看，把紅圈表示的breaker關閉(如果覺得不好關，可以拆前面的蓋板來關)",
+                "images": ["AC_BATTERY_REPLACEMENT_001/step2_01.png"]
+            }
+        ],
+        "tools": ["十字起子*1", "Servvo Amp電池*1"],
+        "remarks": ["*備註: ..."]
+    },
+    "workflow_steps": {
+        "type": "workflow_steps",
+        "doc_name": "01.AC電池交換手順書(中)",
+        "workflow_id": "AC_BATTERY_REPLACEMENT_001",
+        "step_index": 1,
+        "content": "1.將AC後方的蓋板拆除",
+        "images": ["AC_BATTERY_REPLACEMENT_001/step1_01.png"]
+    }
+}

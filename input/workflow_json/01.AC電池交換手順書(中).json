@@ -1,0 +1,46 @@
+{
+    "doc_id": "01.AC電池交換手順書(中)",
+    "sheets":[
+        {
+            "sheet_id": "工作表1",
+            "workflow_id": "AC_BATTERY_REPLACEMENT_001",
+            "steps": [
+                {
+                    "step_index": 1,
+                    "content": "1.將AC後方的蓋板拆除",
+                    "images": ["AC_BATTERY_REPLACEMENT_001/step1_01.png"]
+                },
+                {
+                    "step_index": 2,
+                    "content": "2.拆除之後往內看，把紅圈表示的breaker關閉(如果覺得不好關，可以拆前面的蓋板來關)",
+                    "images": ["AC_BATTERY_REPLACEMENT_001/step2_01.png"]
+                },
+                {
+                    "step_index": 3,
+                    "content": "3.等待15分鐘以上，等充電燈熄滅即可(通常燈都不會亮，保險起見等15分即可)",
+                    "images": ["AC_BATTERY_REPLACEMENT_001/step3_01.png"]
+                },
+                {
+                    "step_index": 4,
+                    "content": "4.電池分別在紅圈的地方有三個，正常情況下，上方的螢幕會顯示b01~b03，如果有顯示m09就代表沒電，需要更換",
+                    "images": ["AC_BATTERY_REPLACEMENT_001/step4_01.png"]
+                },
+                {
+                    "step_index": 5,
+                    "content": "5.把下圖紅圈地方的線先拔掉，然後把電池往自己的方向拉出，可稍微壓電池兩側慢慢往後拉會比較好作業",
+                    "images": ["AC_BATTERY_REPLACEMENT_001/step5_01.png"]
+                },
+                {
+                    "step_index": 6,
+                    "content": "6.按照步驟5到1反向順序把新電池裝回去，線接上，之後把breaker打開，蓋子鎖回去即可",
+                    "images": []
+                }
+            ],
+            "tools": ["十字起子*1", "Servvo Amp電池*1"],
+            "remarks": [
+                "景彥備註：欣興山鶯離廠，晚上七點多客戶反應PCB二樓E2(IP12)的上流跳AC伺服器異常(MEN-W-0118)，更換上、下流Servo Amp電池六顆後正常復歸。",
+                "*備註: 以前曾經發生過，即使照著手順書交換電池依然會發生手臂初始化位置異常的狀況。這次實驗發現，當AMP 15分鐘的charge lamp熄燈後，舊電池剛拔掉CN4時，會先跳9F(電池電量低下)接著要過約30秒~1分鐘以上後跳92(電池CN4連接異常)後再插入新電池的CN4->等一陣子他自己會跳回b0*->開斷路器，似乎就不會有異常的樣子。"
+            ]    
+        }
+    ]
+}
